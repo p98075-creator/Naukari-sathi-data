@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T12:10:55Z",
+ "generated_at": "2026-12-09T12:50:23Z",
  "categories": [
   "job",
   "admit_card",
@@ -41,6 +41,61 @@
  ],
  "items": [
   {
+   "id": "ce6d6864af853393",
+   "title": "पदनाम-कंप्यूटर प्रोग्रामर(Advt-74)की चयन संस्तुति(Recommadation List) की सूची",
+   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261203115518962.pdf",
+   "source": "uk_ukssc",
+   "source_name": "UKSSSC (Uttarakhand)",
+   "group": "State",
+   "category": "job",
+   "first_seen": "2026-12-09T12:50:23Z",
+   "seeded": false
+  },
+  {
+   "id": "89db3e55da6de549",
+   "title": "पदनाम- सहायक कृषि अधिकारी वर्ग(1&3) व चारा सहायक की उत्तरकुंजी(Answer Keys)",
+   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/10/202610231635461748.pdf",
+   "source": "uk_ukssc",
+   "source_name": "UKSSSC (Uttarakhand)",
+   "group": "State",
+   "category": "answer_key",
+   "first_seen": "2026-12-09T12:50:23Z",
+   "seeded": false
+  },
+  {
+   "id": "73d26e559a258eac",
+   "title": "पदनाम-स्केलर(वन विकास निगम) के पदों की सीधी भर्ती के विज्ञापन",
+   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/09/202609151072597881.pdf",
+   "source": "uk_ukssc",
+   "source_name": "UKSSSC (Uttarakhand)",
+   "group": "State",
+   "category": "job",
+   "first_seen": "2026-12-09T12:50:23Z",
+   "seeded": false
+  },
+  {
+   "id": "54c875b9120a96cc",
+   "title": "पदनाम-साहसिक खेल अधिकारी (Advt-74)की चयन संस्तुति(Recommadation List) की सूची",
+   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/2026120343779260.pdf",
+   "source": "uk_ukssc",
+   "source_name": "UKSSSC (Uttarakhand)",
+   "group": "State",
+   "category": "job",
+   "first_seen": "2026-12-09T12:50:23Z",
+   "seeded": false
+  },
+  {
+   "id": "4d5f1dc13822bdf0",
+   "title": "पदनाम-वाहन चालक(DRIVER)/प्रवर्तन चालक)Advt-75) की अभ्यर्थन निरस्तीकरण की सूची",
+   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/2026120332585193.pdf",
+   "source": "uk_ukssc",
+   "source_name": "UKSSSC (Uttarakhand)",
+   "group": "State",
+   "category": "job",
+   "first_seen": "2026-12-09T12:50:23Z",
+   "seeded": false
+  },
+  {
    "id": "ea26bf9eb5e6ffe7",
    "title": "Indian Forest Service (Main) Examination, 2026",
    "url": "https://www.upsc.gov.in/active-examinations/indian-forest-service-main-examination-2026/",
@@ -74,17 +129,6 @@
    "seeded": true
   },
   {
-   "id": "9e03c3ab018925ce",
-   "title": "View Exam DetailsEngineering Services (Preliminary) Examination, 2027Examination Notice No. 02/2027-ENGGDate of Commencement of Examination31 Jan 2027Last date for submission of Application6 Oct 2026, 06:00 PM",
-   "url": "https://www.upsc.gov.in/active-examinations/engineering-services-preliminary-examination-2027/",
-   "source": "upsc_active",
-   "source_name": "UPSC Active Exams",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
    "id": "9782503a041bc37c",
    "title": "Recruitment Cases kept on hold on account of Pending Litigations",
    "url": "https://www.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/",
@@ -96,53 +140,9 @@
    "seeded": true
   },
   {
-   "id": "7e4d4e32291943cf",
-   "title": "View Exam DetailsCombined Defence Services Examination (I), 2027Examination Notice No. 04/2027Date of Commencement of Examination11 Apr 2027Last date for submission of Application22 Dec 2026, 06:00 PM",
-   "url": "https://www.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027/",
-   "source": "upsc_active",
-   "source_name": "UPSC Active Exams",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
-   "id": "7b2a1e7bc003f65d",
-   "title": "View Exam DetailsCivil Services (Main) Examination, 2026Examination Notice No. 4-2026Date of Commencement of Examination24 Jul 2026",
-   "url": "https://www.upsc.gov.in/active-examinations/civil-services-main-examination-2026/",
-   "source": "upsc_active",
-   "source_name": "UPSC Active Exams",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
    "id": "5e8936a821da9cc1",
    "title": "Civil Services (Main) Examination, 2026",
    "url": "https://www.upsc.gov.in/active-examinations/civil-services-main-examination-2026/",
-   "source": "upsc_active",
-   "source_name": "UPSC Active Exams",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
-   "id": "4cfc47c13f11c375",
-   "title": "View Exam DetailsIndian Forest Service (Main) Examination, 2026Examination Notice No. 06/2026-IFoSEDate of Commencement of Examination22 Nov 2026",
-   "url": "https://www.upsc.gov.in/active-examinations/indian-forest-service-main-examination-2026/",
-   "source": "upsc_active",
-   "source_name": "UPSC Active Exams",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
-   "id": "469b7b6cd24a6912",
-   "title": "View Exam DetailsNational Defence Academy and Naval Academy Examination (I), 2027Examination Notice No. 03/2027Date of Commencement of Examination11 Apr 2027Last date for submission of Application22 Dec 2026, 06:00 PM",
-   "url": "https://www.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027/",
    "source": "upsc_active",
    "source_name": "UPSC Active Exams",
    "group": "UPSC",
@@ -165,17 +165,6 @@
    "id": "3cc12c8aa9ccb8fd",
    "title": "Recruitment Cases kept on hold on account of Pending Litigations",
    "url": "https://www.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/",
-   "source": "upsc_active",
-   "source_name": "UPSC Active Exams",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
-   "id": "377ea479efec521d",
-   "title": "View Exam DetailsCombined Geo-Scientist (Preliminary) Examination, 2027Examination Notice No. 01/2027-GEOLDate of Commencement of Examination10 Jan 2027Last date for submission of Application22 Sep 2026, 06:00 PM",
-   "url": "https://www.upsc.gov.in/active-examinations/combined-geo-scientist-preliminary-examination-2027-2/",
    "source": "upsc_active",
    "source_name": "UPSC Active Exams",
    "group": "UPSC",
@@ -209,17 +198,6 @@
    "id": "0cdab3a4faaef902",
    "title": "Engineering Services (Preliminary) Examination, 2027",
    "url": "https://www.upsc.gov.in/active-examinations/engineering-services-preliminary-examination-2027/",
-   "source": "upsc_active",
-   "source_name": "UPSC Active Exams",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
-   "id": "06f8be8462c5f9f7",
-   "title": "View Exam DetailsCombined Defence Services Examination (II), 2026Examination Notice No. 11/2026-CDS-IIDate of Commencement of Examination13 Sep 2026Last date for submission of Application11 Jun 2026, 06:00 PM",
-   "url": "https://www.upsc.gov.in/active-examinations/combined-defence-services-examination-ii-2026/",
    "source": "upsc_active",
    "source_name": "UPSC Active Exams",
    "group": "UPSC",
@@ -426,17 +404,6 @@
    "seeded": true
   },
   {
-   "id": "fe21f8d6618f772d",
-   "title": "Important Notice: Regarding Date of Exam and release of Admit Card for Constable in Bihar Police.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-13-09-2017.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "admit_card",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "fd8afc655c3c8fb2",
    "title": "पदनाम-पशुधन प्रसार अधिकारी/सर्वेक्षक/लाइनमैन/मनोवैज्ञानिक/प्रशिक्षक अनुदेशक/पर्यटक अधिकारी की उत्तरकुंजी हेतु क्लिक करें",
    "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611051440070328.pdf",
@@ -444,17 +411,6 @@
    "source_name": "UKSSSC (Uttarakhand)",
    "group": "State",
    "category": "answer_key",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "fd59756821fb3e67",
-   "title": "Important Info: Centre of Candidates according to their Roll Numbers for the post of Bihar Police Constable Exam scheduled on 01.10.2023 (Sunday), 07.10.2023 (Saturday) and 15.10.2023 (Sunday)",
-   "url": "https://csbc.bihar.gov.in/Advt/NB-2023-09-12-01.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -470,28 +426,6 @@
    "seeded": true
   },
   {
-   "id": "fcc0cb06898dfe83",
-   "title": "Corrigendum for various posts of Group-25 against Advt. No. 08/2024 of various Departments, Haryana",
-   "url": "https://hssc.gov.in/file/ac1f23cd-9fda-137e-81a1-81a619850014/result",
-   "source": "haryana_hssc",
-   "source_name": "HSSC (Haryana)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "fc2807f348efb9cd",
-   "title": "Important Notice: Regarding Discrepancies found in Photographs of Candidates who have applied under Advt. No. 02/2019.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-15-11-2019.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "fba0ac7f29478269",
    "title": "Results: Final Selection List of Candidates for the Post of Constable in Bihar Police.",
    "url": "https://csbc.bihar.gov.in/Advt/Results-01-2025-Final-27-05-2026.pdf",
@@ -499,17 +433,6 @@
    "source_name": "CSBC Bihar Police",
    "group": "State",
    "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "fb35feea73dc0bcb",
-   "title": "Important Notice: Regarding Written Exam scheduled on 03.01.2021, e-Admit Card and Specimen OMR for convenience of candidates.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-05-12-2020-02.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "admit_card",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -602,17 +525,6 @@
    "seeded": true
   },
   {
-   "id": "eed865a06f520cc9",
-   "title": "Important Notice: Regarding Bihar Police Constable Written Exam scheduled on 07.08.2024, 11.08.2024, 18.08.2024, 21.08.2024, 25.08.2024 & 28.08.2024 e-Admit Card and Instruction of OMR for convenience of candidates.",
-   "url": "https://csbc.bihar.gov.in/Advt/NB-2024-07-11-01.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "admit_card",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "eeb784233461db99",
    "title": "OBJECTION LINK FOR VARIOUS POST CODES",
    "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/102944/9dlmYL0z4WFsfsU6zM/login.html",
@@ -620,17 +532,6 @@
    "source_name": "DSSSB (Delhi)",
    "group": "State",
    "category": "answer_key",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "ee96d26498b82b33",
-   "title": "Important Notice: Regarding PET date and release of e-Admit Cards for Driver Constable in Bihar Police & Fireman Driver in Bihar Fire Services.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-15-09-2018.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "admit_card",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -657,28 +558,6 @@
    "seeded": true
   },
   {
-   "id": "ed6faa3e524432e9",
-   "title": "Extension of time for receipt of applications to the post of Group-A and Group-B in DOS Secretariat, Bengaluru, on deputation basis - Advertisement No : A.26011/1/2025-I (Vol.II) dated 09.10.2026 Read More",
-   "url": "https://www.isro.gov.in/DOSRecruitment10.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "ed040bce02f68cf9",
-   "title": "Results: Written Examination for Bihar Swabhiman Police Battalion Constable.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-22-10-2020.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "eca6b89a0c2b8caa",
    "title": "Procedure for Duplicate Score Card",
    "url": "https://nta.ac.in/Download/Notice/Duplicate_Score_Card.pdf",
@@ -686,50 +565,6 @@
    "source_name": "NTA",
    "group": "NTA",
    "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "ec6083391630cf9a",
-   "title": "Results: Finally selected candidates for the post of Driver Constable in Bihar Police organization.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-10-01-2022.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "ec09212797d195e2",
-   "title": "ADVT NO. ISTRAC:02:2026 dated 27.06.2026: - Revised Answer Key and Post-Objection Response Sheets Read More",
-   "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "answer_key",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "ebc71da8e8ecddb0",
-   "title": "Results: Written Examination conducted for selection of candidates for PET of Bihar Police Constable.",
-   "url": "https://csbc.bihar.gov.in/Advt/Results-01-2017-Written-Exam-for-PET.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "ea9988924b2cbad7",
-   "title": "Question Bank Online Exam 2019",
-   "url": "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2019",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
-   "group": "State",
-   "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -767,28 +602,6 @@
    "seeded": true
   },
   {
-   "id": "e80ddc3d31aa807f",
-   "title": "ADVT NO. ISRO:ICRB:01(A-JPA):2026 Dated 27.07.2026: - Final/Revised Response Sheets for the CBT Held on 21-09-2026 for Assistant/UDC and JPA/Stenographer Posts and Redressal of Objections Received Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment11.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "answer_key",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "e5ad47048b05be23",
-   "title": "Important Notice: Regarding Gorkha Candidates of Advt. No. 05/2019.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-26-03-2021.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "e3a13cd0cfffbe7a",
    "title": "पदनाम-लेखाकार/सहायक लेखाकार/कार्यालय सहायक तृतीय(लेखा)/कैशियर कम सहायक लेखाकार(Advt-79) की लिखित परीक्षा की तिथि हेतु विज्ञप्ति",
    "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261203979874631.pdf",
@@ -796,17 +609,6 @@
    "source_name": "UKSSSC (Uttarakhand)",
    "group": "State",
    "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "e35c5e8be9478016",
-   "title": "Important Notice: Regarding written exam scheduled on 18.10.2020, e-Admit Card and Specimen OMR for convenience of candidates.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-25-09-2020-02.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "admit_card",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -844,28 +646,6 @@
    "seeded": true
   },
   {
-   "id": "e0820960864dde21",
-   "title": "CLICK HERE TO APPLY FOR ADVT.NO. A-5/E-1/2026,ASSISTANT ARCHITECT PLANNER EXAMINATION-2026 / SPORTS OFFICER EXAMINATION-2026 / PROGRAMMER GRADE-2 EXAMINATION-2026.",
-   "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
-   "source": "up_uppsc",
-   "source_name": "UPPSC (UP)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "e06a4555892e5e0e",
-   "title": "Advt. No. 01/2023: For selection of Constables in Bihar Police, Bihar Special Armed Police and other units.",
-   "url": "https://csbc.bihar.gov.in/Advt/Advt-01-2023-Constables.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "e06213587ec6632b",
    "title": "Important Notice 26: Regarding 35% Horizontal Reservation to only the Female Residents of the State in Direct Appointments in all types of Posts of all Government Services of the State Bihar.",
    "url": "https://csbc.bihar.gov.in/Orders/Notice-26-02-09-2025.pdf",
@@ -877,28 +657,6 @@
    "seeded": true
   },
   {
-   "id": "dfdf948a940fc99a",
-   "title": "Important Notice: List of Rejected Applications related with Driver Constable Recruitment.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-15-05-2018.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "dfb151d40e4f73cc",
-   "title": "Important Notice: Regarding Written Exam scheduled on 04.10.2020, e-Admit Card and Specimen OMR for convenience of candidates of Advt. 01/2020.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-07-09-2020.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "admit_card",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "dea9b740edd76ca1",
    "title": "Objection Link for DSSSB Examination – Post Code: 804/26, (Grade - II (GNCTDSS) / Assistant Section Officer)",
    "url": "https://www.digialm.com:443//EForms/configuredHtml/1258/102404/login.html",
@@ -906,17 +664,6 @@
    "source_name": "DSSSB (Delhi)",
    "group": "State",
    "category": "answer_key",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "de76105b963c401b",
-   "title": "Important Notice: List of Invalid Applications for the reason mentioned against Applicant's name related with Advt. No. 02/2018 for the post of Constable in Bihar Police & Bihar Fireman in Bihar Fire Services.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-31-10-2018-2.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -987,39 +734,6 @@
    "seeded": true
   },
   {
-   "id": "d7a3b6d5da684efd",
-   "title": "Important Notice: Regarding schedule of Physical Efficiency Test (PET) of Bihar Police Driver Constable.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-20-10-2021.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "d76fc55ee081822c",
-   "title": "Results: Written Examination for PET of Bihar Police Constable.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-06-12-2021.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "d757351f2c66768d",
-   "title": "Advt No.ISRO:ICRB:02(EMC-CEPO):2026 dated 28.07.2026 - Selection Panel for the post of Scientist/Engineer 'SC' (Electronics) Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment12.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "d73d39ca9f90de97",
    "title": "Important Notice: Regarding Physical Efficiency Test (PET) and Document Verification, for the Post of Constable in Bihar Police.",
    "url": "https://csbc.bihar.gov.in/Advt/Notice - 18-11-2025-PET.pdf",
@@ -1038,50 +752,6 @@
    "source_name": "CSBC Bihar Police",
    "group": "State",
    "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "d61432a0ec570961",
-   "title": "Results: For written examination for PET of Bihar Police Constable.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-08-06-2020.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "d5d10871f55b21b2",
-   "title": "Notice: Apply Online for the post of Constables for Bihar Police, Bihar Special Armed Police and other units.",
-   "url": "https://apply-csbc.com/CSBC_CT_V3_01_2023/",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "d4ec81b62b302746",
-   "title": "Question Bank Online Exam 2018",
-   "url": "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2018",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "d3b86214ebfd9b62",
-   "title": "Notice: Regarding postponement of PET scheduled on 28th January-4th February, 2022 for Bihar Police Constable.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-18-01-2022.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -1163,45 +833,12 @@
    "seeded": true
   },
   {
-   "id": "cd3e5ca683918fc5",
-   "title": "Important Notice: Regarding Written Examination scheduled on 08.03.2020 for Bihar Police Constable.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-10-02-2020.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "cd38858d2bbf1b53",
-   "title": "Important Notice: Regarding Postponement of Written Exam scheduled on 20.01.2020 for Bihar Police Constable.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-15-01-2020.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "cbbfb986d5b66231",
    "title": "Vacancy announcement by the United Nations post of Police Reform Coordinator, P-5 in the United Nations Multidimensional Integrated Stabilization Mission in the Central African Republic (MINUSCA), atBangui - reg.",
    "url": "https://www.mha.gov.in/files/whats_new_documents/SecondmentPolice2_25112026.pdf",
    "source": "capf",
    "source_name": "CAPF / MHA",
    "group": "Defence",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "c9e716cec9e08a50",
-   "title": "Regarding Syllabus of Advt. No. 01/2017 for the post of Constables in Bihar Police.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-07-08-2017.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
    "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
@@ -1251,17 +888,6 @@
    "seeded": true
   },
   {
-   "id": "c4ce1260a4e33bff",
-   "title": "Important Notice: Regarding Date of Joining and Allotment of Districts/Units to finally selected candidates as Constables in Bihar Police.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-02-09-2022B.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "c36cf35af8ca34ea",
    "title": "ADVT NO. SDSC SHAR/RMT/03/2026 Dated 19.10.2026 Recruitment to the post of Technical Assistant, Scientific Assistant, Library Assistant ‘A’, Nurse ‘B’, Technician ‘B’/Draughtsman ‘B’, Fireman ‘A’, LVD ‘A’ & HVD ‘A’, Multi-Tasking Staff in SDSC SHAR. Read More",
    "url": "https://www.isro.gov.in/SDSCRecruitment26.html",
@@ -1284,50 +910,6 @@
    "seeded": true
   },
   {
-   "id": "c217084667aa9534",
-   "title": "Notice: List of Invalid Applications with reason of Rejection related to Driver Constable recruitment.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-01-13-02-2020.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "c0b154317bad174a",
-   "title": "Important Notice: Partial Correction of Examination Centre Code 2724, Centre Name JAGLAL CHOUDHARY COLLEGE, CHAPRA, SARAN for exam scheduled on 01.10.2023(Sunday), 07.10.2023(Saturday) & 15.10.2023 (Sunday)",
-   "url": "https://csbc.bihar.gov.in/Advt/NB-2023-09-19-01.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "bed29cc991d5cbd4",
-   "title": "Important Notice: Regarding Written Exam scheduled on 14.03.2021 & 21.03.2021, e-Admit-Card and Specimen OMR for convenience of Candidates.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-12-02-2021.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "admit_card",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "bdc2b72ab6a74583",
-   "title": "Advt. No. ISRO:ICRB:03(EMC):2026 Dated 27-08-2026 - Date of conducting CBT - 19th October, 2026 Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "bd4d521defa48808",
    "title": "Apply for Advt no. 06/2026",
    "url": "https://adv062026.hryssc.com",
@@ -1346,17 +928,6 @@
    "source_name": "IBPS",
    "group": "Banking",
    "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "bb2dd05208a42afb",
-   "title": "Important Notice: Regarding Postponement of PET scheduled on 7th May, 2021 for Driver Constable.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-22-04-2021.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -1405,17 +976,6 @@
    "seeded": true
   },
   {
-   "id": "b64351e99d3755c3",
-   "title": "Important Notice: Regarding Application Submitted by the Candidates after Publication of Written Exam Results of Constable in Bihar Police",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-29-11-2024.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "b58d359c5a15195f",
    "title": "26 Dec 2026 RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) / PROFESSOR ANESTHESIOLOGY, S-08/31...",
    "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+RiaMqghqkqTy",
@@ -1423,17 +983,6 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "b58d22cebd2f42e0",
-   "title": "Advt. No. ISTRAC:02:2026 dated 27.06.2026 - Download Admit Card for Computer Based Test (CBT) Read More",
-   "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "admit_card",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -1493,39 +1042,6 @@
    "seeded": true
   },
   {
-   "id": "b31947f19b769beb",
-   "title": "Important Notice: Regarding Postponement of PET of CSBC Advt. No. 02/2019, 03/2019 & 04/2019.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-30-06-2020.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "b2bb62b52b7e27be",
-   "title": "Important Notice: Regarding schedule of Physical Efficiency Test (PET) of Bihar Police Driver Constable.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-20-04-2021.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "b2291a52fa949912",
-   "title": "Admit Card Download Link – CBT For Recruitment Of Assistants, Junior Personal Assistants, Upper Division Clerks & Stenographers (Advertisement No.: ISRO:ICRB:01(A-JPA):2026 dated 27-07-2026 & Corrigendum dated 11-08-2026) Scheduled to be Held on 21-09-2026. Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment11.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "admit_card",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "afaf391d8d74b604",
    "title": "Important Notice: Apply Online for the Post of Constables (General Duty Close Cadre) in Special Branch of Bihar Police.",
    "url": "https://apply-csbc.com/CSBC_CT_01_2026_V1/applicationIndex",
@@ -1559,17 +1075,6 @@
    "seeded": true
   },
   {
-   "id": "ab518952466e0e19",
-   "title": "Important Notice: Regarding schedule of Physical Efficiency Test (PET) of Bihar Police Constable.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-20-06-2020.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "ab31e2ca0cce1455",
    "title": "Important Notice: Regarding Written Examination for the Post of Driver Constable in Bihar Police.",
    "url": "https://csbc.bihar.gov.in/Advt/Notice-25-02-09-2025.pdf",
@@ -1588,17 +1093,6 @@
    "source_name": "CSBC Bihar Police",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "aa33faa9284ff973",
-   "title": "Schedule of Interview for the post of Sci/ Eng.- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026. Read More",
-   "url": "https://www.isro.gov.in/URSCRecruitment2026_1.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "exam_date",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -1642,17 +1136,6 @@
    "source": "uk_ukssc",
    "source_name": "UKSSSC (Uttarakhand)",
    "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "a57f29fe27217eb4",
-   "title": "Advt. No. ISRO:ICRB:02(EMC-CEPO):2026 dated 28-07-2026 - List of candidates screened in for interview Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment12.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
    "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
@@ -1753,28 +1236,6 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "9b0baf9b46fcc730",
-   "title": "Declaration of waiting list for the post of Primary Teacher (Mewat Cadre) against Advt. No. 05/2024, Cat. No. 01 of Elementary Education Department, Haryana.",
-   "url": "https://hssc.gov.in/file/ac1f23cd-9fda-137e-819f-e719b1920001/result",
-   "source": "haryana_hssc",
-   "source_name": "HSSC (Haryana)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "9a9cd74abb1b1594",
-   "title": "Advt. No. 01/2020: Invitation of Online Application for selection of Lady Constable for Bihar Police Swabhiman Battalion.",
-   "url": "https://csbc.bihar.gov.in/Advt/Advt-01-2020-LC.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -1911,28 +1372,6 @@
    "seeded": true
   },
   {
-   "id": "913a4d17267a6ef8",
-   "title": "Question Bank Online Exam 2021",
-   "url": "https://dsssb.delhi.gov.in/doit/tab-content/dsssb-previous-year-paper-2021",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "90d0243f64ac1886",
-   "title": "Advt No.ISTRAC:02:2026 dated 27.06.2026 - Download Skill Test Admit Card for shortlisted candidates Read More",
-   "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "admit_card",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "90a84c7b0f9c0b0b",
    "title": "Advt. No. A.26011/1/2025-I, Dated:15.10.2026 - Inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
    "url": "https://www.isro.gov.in/DOSRecruitment10.html",
@@ -1944,34 +1383,12 @@
    "seeded": true
   },
   {
-   "id": "907cae1488f7fb66",
-   "title": "Results: Candidates fit to appear for DET (Driving Efficiency Test) of Driver Constable & Fireman Driver.",
-   "url": "https://csbc.bihar.gov.in/Advt/Results-Advt-01-2018-DET.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "902e33462d9ca341",
    "title": "पदनाम-कनिष्ठ सहायक/कंप्यूटर सहायक/निबंधक लिपिक व अन्य पदों की सीधी भर्ती के विज्ञापन के सापेक्ष ऑनलाइन आवेदन पत्र भरने(Fill Online Application Form)हेतु क्लिक करें",
    "url": "https://sssc.uk.gov.in/document/%e0%a4%aa%e0%a4%a6%e0%a4%a8%e0%a4%be%e0%a4%ae-%e0%a4%95%e0%a4%a8%e0%a4%bf%e0%a4%b7%e0%a5%8d%e0%a4%a0-%e0%a4%b8%e0%a4%b9%e0%a4%be%e0%a4%af%e0%a4%95-%e0%a4%95%e0%a4%82%e0%a4%aa%e0%a5%8d%e0%a4%af-2/",
    "source": "uk_ukssc",
    "source_name": "UKSSSC (Uttarakhand)",
    "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "902b1687d143908c",
-   "title": "ADVT NO. ISRO:ICRB:01(A-JPA):2026 DATED 27.07.2026 - Date of conducting the Skill Test: 01st November, 2026 Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment11.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
    "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
@@ -1999,17 +1416,6 @@
    "seeded": true
   },
   {
-   "id": "8f5bd04ab0e90217",
-   "title": "Revised: Advt. No. DS_8C-12012/1/2026-Sec.VIII dated 30/09/2026 - Inviting applications for the post of Director. Read More",
-   "url": "https://www.isro.gov.in/NESACRecruitment24.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "8f360bf70dba1b11",
    "title": "ADVT NO. ISRO:ICRB:01(A-JPA):2026 Dated 27.07.2026: - REVISED ANSWER KEYS Read More",
    "url": "https://www.isro.gov.in/ICRB_Recruitment11.html",
@@ -2028,28 +1434,6 @@
    "source_name": "CSBC Bihar Police",
    "group": "State",
    "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "8c3b7f3350cfadff",
-   "title": "Important Notice: Regarding Bihar Police Constable Written Exam Scheduled on 01.10.2023 (Sunday), 07.10.2023 (Saturday), 15.10.2023 (Sunday) e-Admit Card and Instruction of OMR for Convenience of Candidates of Advt. No. 01/2023.",
-   "url": "https://csbc.bihar.gov.in/Advt/NB-2023-09-11-01.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "admit_card",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "8b78f729656e0d35",
-   "title": "Important Notice: Regarding Cancellation and Postponement of Written Exam for the post of Bihar Police Constable",
-   "url": "https://csbc.bihar.gov.in/Advt/NB-2023-10-03-01.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -2098,39 +1482,6 @@
    "seeded": true
   },
   {
-   "id": "886d279f075df610",
-   "title": "ADVT NO. ISRO:ICRB:01(A-JPA):2026 DATED 27.07.2026 - Candidates Response Sheet and Objection Management Portal – CBT Held on 21-09-2026 Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment11.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "answer_key",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "88257c429f2f4c6b",
-   "title": "List of Invalid Applications related to Bihar Police Constable Recruitment.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-10-10-2017.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "87fd3ee7d511ad96",
-   "title": "Important Notice: List of Centres according to Candidate's Roll Number for the exam scheduled on 3rd January, 2021 for post of Driver Constable with Bihar Police and other units.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-11-12-2020.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "87d8f4e0c85feec5",
    "title": "Important Notice: Download e-Admit-Card of Driving Efficiency Test (DET) for the Post of Driver Constable in Bihar Police.",
    "url": "https://apply-csbc.com/csbc_det_admitcards/applicationIndex",
@@ -2160,50 +1511,6 @@
    "source_name": "NTA",
    "group": "NTA",
    "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "862bc33b05202d3e",
-   "title": "Results: Finally selected candidates for the post of Driver Constable & Fireman Driver in Bihar Police/Bihar Fire Services.",
-   "url": "https://csbc.bihar.gov.in/Advt/Results-01-2018-Final.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "84c2bb52b9c5fe7c",
-   "title": "Advt No. ISRO:ICRB:02(EMC):2025 dated 27.05.2025 - Schedule of Interview for the post of Scientist/Engineer ‘SC’ [Mechanical] - BE002 - Phase-IV Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment9.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "exam_date",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "8350ed2391a1d649",
-   "title": "Advt. No. 01/2018: Selection of Driver Constables in Bihar Police and Fireman Driver in Bihar Fire Services.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-20-02-2018.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "82157c37fefb2e38",
-   "title": "Notice: Regarding DET (Driving Efficiency Test) and release of Admit Cards of Driver Constable in Bihar Police & Fireman Driver in Bihar Fire Services.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-04-12-2018.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "admit_card",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -2248,28 +1555,6 @@
    "source_name": "CSBC Bihar Police",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "7fdde6224f623f37",
-   "title": "Important Notice: Regarding Specimen OMR of Written Exam dated 10th June, 2018.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-28-05-2018.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "7f170dba413f5a90",
-   "title": "Important Notice: Regarding schedule of Driving Efficiency Test (DET) of Bihar Police Driver Constable.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-15-11-2021.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -2384,17 +1669,6 @@
    "seeded": true
   },
   {
-   "id": "77e96f4e032f6b9b",
-   "title": "Advertisement No. URSC:01:2026 dated 21.03.2026 -Answer keys for the written test to the post of Scientist/Engineer - 'SC' (Industrial Engineering) held on 27.09.2026. Read More",
-   "url": "https://www.isro.gov.in/URSCRecruitment2026_1.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "answer_key",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "77379d51ccca568c",
    "title": "Engagement of Chief Financial Officer- on contract basis",
    "url": "https://licindia.in/engagement-of-chief-financial-officer-on-contract-basis",
@@ -2402,17 +1676,6 @@
    "source_name": "LIC India",
    "group": "Banking",
    "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "75bdf90b49f108c8",
-   "title": "Notice: Regarding postponement of PET scheduled on 9th-22nd February, 2022 for Bihar Police Constable.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-21-01-2022.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -2435,17 +1698,6 @@
    "source_name": "CSBC Bihar Police",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "747b2e99aed61161",
-   "title": "Important Notice: Regarding discrepancies found in Candidates' Photo and Signature, who have applied under Advt. No. 01/2020.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-26-08-2020.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -2494,28 +1746,6 @@
    "seeded": true
   },
   {
-   "id": "70829edbd48c89c9",
-   "title": "Duplicate Certificate and Marksheet of CTET Examination upto 2016",
-   "url": "https://ctet.nic.in/duplicate-marks-sheet-and-certificate/",
-   "source": "ctet",
-   "source_name": "CTET",
-   "group": "Teaching",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "6fde54b777b5113c",
-   "title": "Advt. No. 05/2020: For selection of Constables in Bihar Police.",
-   "url": "https://csbc.bihar.gov.in/Advt/Advt-05-2020-Constables.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "6fc46992f2c48e9a",
    "title": "Interview Call Letter for CRP-PO/MTs-XVI",
    "url": "http://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
@@ -2533,28 +1763,6 @@
    "source": "isro",
    "source_name": "ISRO",
    "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "6d4ef63156d91ad0",
-   "title": "Important Notice: Regarding schedule of Physical Efficiency Test (PET) of Constable in Bihar Police.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-22-12-2021.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "6caee1f566a7e271",
-   "title": "Notice: List of Invalid Applications with reason of Rejection related to Bihar Police Constable Recruitment.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-13-12-2019.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
    "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
@@ -2582,64 +1790,9 @@
    "seeded": true
   },
   {
-   "id": "6ad7d337b8ab2f33",
-   "title": "Marks of the candidates for the post of Primary Teacher (Mewat Cadre) against Advt. No. 05/2024, Cat. No. 01 of Elementary Education Department, Haryana.",
-   "url": "https://hssc.gov.in/file/ac1f23cd-9f7f-1923-819f-9e104a82000c/result",
-   "source": "haryana_hssc",
-   "source_name": "HSSC (Haryana)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "6ab73845ab00f6d4",
-   "title": "Declaration of final result for various posts of Group-25 against Advt. No. 08/2024 of various Departments, Haryana",
-   "url": "https://hssc.gov.in/file/ac1f23cd-9fda-137e-81a1-6827b6770011/result",
-   "source": "haryana_hssc",
-   "source_name": "HSSC (Haryana)",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "6a893c0ca3ce8c85",
-   "title": "ADVT NO. ISRO:ICRB:01(A-JPA):2026 DATED 27.07.2026 - Link for change of Post & Zone preference Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment11.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "6a2612ff7643a81a",
-   "title": "Important Notice: Regarding schedule of Physical Efficiency Test (PET) of Constable in Bihar Police.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-PET-21-11-2024.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "690219a0588c9ac6",
    "title": "Important Notice: Regarding Applications Received from Candidates, Placed Below the Merit List, for the Preparation of a Waiting List or Reconsideration of Their Selection.",
    "url": "https://csbc.bihar.gov.in/Advt/Notice-01-2025-BM&WL-04-07-2026.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "68f30dd115abe778",
-   "title": "Corrigendum Letter: Regarding result of Written Examination for the post of Driver Constable in Bihar Police.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-15-07-2021.pdf",
    "source": "bihar_police",
    "source_name": "CSBC Bihar Police",
    "group": "State",
@@ -2670,50 +1823,6 @@
    "seeded": true
   },
   {
-   "id": "677ffbf28849f345",
-   "title": "Important Notice: Last opportunity for verification of original documents on 25th April, 2018 related to Advt. No. 01/2017.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-21-04-2018.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "66b8ca2744afecd8",
-   "title": "Notice: List of Invalid Applications with reason of Rejection related to Bihar Swabhiman Police Battalion Constable Recruitment.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-10-09-2020.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "6693d2c74a79b4b4",
-   "title": "Question Bank Online Exam 2023",
-   "url": "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2023",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "64ea5dd0a86b506e",
-   "title": "Notice: Regarding Joining Date and Allotment of Districts and Units of finally selected Candidates.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-11-01-2022.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "64aa160f92138f2a",
    "title": "पदनाम-वैयत्तिक सहायक,आशुलिपिक व अन्य पदों की सीधी भर्ती के विज्ञापन के सापेक्ष ऑनलाइन आवेदन पत्र भरने(Fill Online Application Form)हेतु क्लिक करें",
    "url": "https://sssc.uk.gov.in/document/%e0%a4%aa%e0%a4%a6%e0%a4%a8%e0%a4%be%e0%a4%ae-%e0%a4%b5%e0%a5%88%e0%a4%af%e0%a4%a4%e0%a5%8d%e0%a4%a4%e0%a4%bf%e0%a4%95-%e0%a4%b8%e0%a4%b9%e0%a4%be%e0%a4%af%e0%a4%95%e0%a4%86%e0%a4%b6%e0%a5%81-6/",
@@ -2721,17 +1830,6 @@
    "source_name": "UKSSSC (Uttarakhand)",
    "group": "State",
    "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "614934a8f5b22da9",
-   "title": "Results: Written Examination for the post of Driver Constable in Bihar Police organization.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-15-04-2021.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "result",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -2776,39 +1874,6 @@
    "source_name": "HSSC (Haryana)",
    "group": "State",
    "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "5cea1262bd72f3ab",
-   "title": "उत्तराखण्ड के विभिन्न विभागों के अंतर्गत वर्दीधारी सिपाही के रिक्त पदों के विज्ञापन के सापेक्ष ऑनलाइन आवेदन(Fill Online Application)हेतु क्लिक करें",
-   "url": "https://ukssscrecruitment.in/",
-   "source": "uk_ukssc",
-   "source_name": "UKSSSC (Uttarakhand)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "5b60dba67cf6de18",
-   "title": "ADVT NO. ISRO:ICRB:01(A-JPA):2026 Dated 27.07.2026: - Revised Document Verification Schedule Ahead of Skill Test Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment11.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "5b5ff8c7fa2ae72e",
-   "title": "Important Notice: Regarding announcement of Written Examination dates as 14th & 21st March, 2021.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-25-11-2020.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -2868,28 +1933,6 @@
    "seeded": true
   },
   {
-   "id": "58a7387c72b3588a",
-   "title": "CORRIGENDUM 2: ADVT. NO. ISRO:ICRB:01(A-JPA):2026 dated 27-07-2026 - Recruitment to the post of Assistants, Junior Personal Assistants, Upper Division Clerk and Stenographers Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment11.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "56a34b8058de79e0",
-   "title": "OBJECTION LINK FOR POST CODES 41/26, 71/25 & 72/25",
-   "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/102944/9dlmYL0z4WFsfsU6zM/login.html",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
-   "group": "State",
-   "category": "answer_key",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "5617720dbfd935ec",
    "title": "26 Dec 2026 RESULT OF ADVT. NO:-D-5/E-1/2025, PLANNING DEPARTMENT UTTAR PRADESH / JOINT DIRECTOR (EVALUATION), S-02/06...",
    "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+RtDGhuRgiyAL",
@@ -2897,17 +1940,6 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "52b48c0d7e7b91ed",
-   "title": "Important Notice: Regarding Extension of Online Application Window for Advt. No. 02/2019.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-28-10-2019.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -2934,64 +1966,9 @@
    "seeded": true
   },
   {
-   "id": "5196eb79ef3457b2",
-   "title": "Important Notice: Supplementary Result for selection of Sri Ajay Newar for the post of Constable in Bihar Police.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-23-11-2022.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "5192a5471988fe2d",
    "title": "Selection Panel for the post of Medical Officer- 'SC' against Advertisement No. URSC:01:2026 dated 21.03.2026. Read More",
    "url": "https://www.isro.gov.in/URSCRecruitment2026_1.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "5131edc2fe9fcfcf",
-   "title": "Notice: Centre List of Candidates according to Roll No. for Bihar Police Constable Exam scheduled on 08.03.2020, 1st Sitting.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-18-02-2020-01.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "501e7ff064cec4d5",
-   "title": "पदनाम-तकनीशियन ग्रेड-II (विद्युत/याँत्रिक)(पावर ट्राँसमिशन कारपोरेशन ऑफ उत्तराखण्ड लि0 एवं उत्तराखण्ड जल विद्युत निगम लि0) के ऑनलाइन आवेदन हेतु क्लिक करें",
-   "url": "https://ukssscrecruitment.in/",
-   "source": "uk_ukssc",
-   "source_name": "UKSSSC (Uttarakhand)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "4ff375758e9bc2f9",
-   "title": "Important Notice: Centre-List for candidates appearing in Constable Exam scheduled on 15th & 22nd Oct, 2017.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-28-09-2017.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "4ff2ebf59191de7d",
-   "title": "Extension of time for receipt of applications to the post of Medical Officer 'SD' - HSFC Advt. No.HSFC:02:RMT:2026 dated 09.10.2026 Read More",
-   "url": "https://www.isro.gov.in/HSFCRecruitment2026_2.html",
    "source": "isro",
    "source_name": "ISRO",
    "group": "Science",
@@ -3018,50 +1995,6 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "4aa542d3eb7a6cab",
-   "title": "Extension of time for receipt of applications to the post of Accounts Officer (Finance) - Advt No. A.26012/1/2023-I (Vol.II) Dated 26.10.2026 Read More",
-   "url": "https://www.isro.gov.in/DOSRecruitment11.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "4a966b07ce26000c",
-   "title": "Advertisement No. ISTRAC:02:2026 dated 27.06.2026 - The Computer Based Test (CBT) was successfully conducted on 25.09.2026. Candidates may now access their response sheets and can object to the published QP/Answer Key. Read More",
-   "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "answer_key",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "49fbad7fdfe5dfbf",
-   "title": "Revised Result: Final selection of Neha Singh for the post of Fireman Driver in Bihar Fire Services.",
-   "url": "https://csbc.bihar.gov.in/Advt/Revised-Result-01-2018.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "49b53f2d49112aad",
-   "title": "Results: Finally selected candidates for the post of Constable in Bihar Police.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-11-06-2018.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "result",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -3093,28 +2026,6 @@
    "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagn3Lnqaz4gdq9A2tZjX6yGV",
    "source": "up_uppsc",
    "source_name": "UPPSC (UP)",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "4602bdf499628b42",
-   "title": "Advt No.ISTRAC:02:2026 dated 27.06.2026,Date of conducting the Skill Test: 07-16 December 2026. Read More",
-   "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "45f6302b1c3dd26a",
-   "title": "Important Notice: Regarding 235 provisionally selected candidates under Advt. No. 01/2017.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-27-11-2018.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
    "group": "State",
    "category": "result",
    "first_seen": "2026-12-09T11:05:23Z",
@@ -3154,17 +2065,6 @@
    "seeded": true
   },
   {
-   "id": "41f72e3a8cec78ff",
-   "title": "Important Notice: List of Invalid Applications with Reason of Rejection related to Bihar Police Constable Recruitment.",
-   "url": "https://csbc.bihar.gov.in/Advt/NB-2023-09-01-01.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "40426cbfae567ddf",
    "title": "Important Notice: List of Invalid Applications with Reason of Rejection for the Post of Constable (Operator) in Bihar Police.",
    "url": "https://csbc.bihar.gov.in/Advt/Notice-02-2026-Reject-List-12-05-2026.pdf",
@@ -3172,28 +2072,6 @@
    "source_name": "CSBC Bihar Police",
    "group": "State",
    "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "401f2f87382edcb8",
-   "title": "Important Notice: Regarding Written Exam scheduled on 14.10.2020, e-Admit Card and Specimen OMR for Convenience of Candidates.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-18-09-2020.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "admit_card",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "3dccc5ccc97f6259",
-   "title": "Notice: Centre List of Candidates according to Roll No. for Bihar Police Constable Exam scheduled on 08.03.2020, 2nd Sitting.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-18-02-2020-02.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -3209,17 +2087,6 @@
    "seeded": true
   },
   {
-   "id": "3c0adde37d6cc465",
-   "title": "NOTICE REGARDING ADVT. NO. D-2/E-1/2024, ASSISTANT ARCHITECT, S-06/01 (PUBLIC WO..",
-   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagktt06NhTTxwivFUuvsdMCE",
-   "source": "up_uppsc",
-   "source_name": "UPPSC (UP)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "3afd7b3445288296",
    "title": "Question Bank Online Exam 2025",
    "url": "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2025",
@@ -3227,17 +2094,6 @@
    "source_name": "DSSSB (Delhi)",
    "group": "State",
    "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "39eaff1fe8601656",
-   "title": "Notice: Centre List of Candidates according to Roll No. for Bihar Police Constable Exam scheduled on 12.01.2020.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-06-01-2019.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -3275,28 +2131,6 @@
    "seeded": true
   },
   {
-   "id": "3825851623628a46",
-   "title": "Advt. No. 05/2019: For selection of Driver Constable in Bihar Police.",
-   "url": "https://csbc.bihar.gov.in/Advt/Advt-05-2019-Driver-Constable.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "37d90410dc0e9638",
-   "title": "Advt. No. ISRO:ICRB:03(EMC):2026 Dated 27-08-2026 - Date of conduct of Computer Based Test (CBT) is postponed to 29.10.2026 (Thursday) Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "exam_date",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "37b613f1021a36ae",
    "title": "Important Notice: Regarding Driving Efficiency Test (DET) and Document Verification (DV) for the Post of Driver Constable in Bihar Police.",
    "url": "https://csbc.bihar.gov.in/Advt/Notice-02-2025-DET & DV-31-07-2026.pdf",
@@ -3314,17 +2148,6 @@
    "source": "ctet",
    "source_name": "CTET",
    "group": "Teaching",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "36eb570fcee42eae",
-   "title": "Important Notice: Regarding corrections made in the Centre Name for Constable Exam.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-03-10-2017.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
    "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
@@ -3352,61 +2175,6 @@
    "seeded": true
   },
   {
-   "id": "35b8f8ea82819b5c",
-   "title": "Important Notice: List of Invalid Applications with Reason of Rejection related to Constable Recruitment in Bihar Police.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-18-02-2021.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "35474eefdc40045a",
-   "title": "Advt. No. 02/2018: Selection of Constables in Bihar Police and Fireman in Bihar Fire Services.",
-   "url": "https://csbc.bihar.gov.in/Advt/Advt-02-2018-CF-Final.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "34e1d74feac1cfbb",
-   "title": "Notice: List of Invalid Applications related with Advt. No. 01/2018 for the post of Driver Constable & Fireman Driver.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-31-05-2018.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "3472199a38ff93df",
-   "title": "Notice: Centre of candidates according to Roll Number for the post of Constable in Bihar Police, Written Exam scheduled on 14.03.2021 & 21.03.2021.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-24-02-2021.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "34354a089877d692",
-   "title": "Important Notice: List of Centres according to Candidate's Roll Number for the exam scheduled on 4th October, 2020 for posts with Bihar Swabhiman Police Battalion.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-25-09-2020-01.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "33c023e807cdde35",
    "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
    "url": "https://ibpsreg.ibps.in/dpaaaesep26/",
@@ -3414,28 +2182,6 @@
    "source_name": "IBPS",
    "group": "Banking",
    "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "33b00d90d94cf275",
-   "title": "Results: Written Examination Result for Shortlisting of Candidates for PET",
-   "url": "https://csbc.bihar.gov.in/Advt/Results-01-2023-Written-Exam-for-PET.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "3277988b86db533b",
-   "title": "Advertisement No. URSC:01:2026 dated 21.03.2026 - Final Answer keys for the written test to the post of Scientist/Engineer - 'SC' (Industrial Engineering) held on 27.09.2026. Read More",
-   "url": "https://www.isro.gov.in/URSCRecruitment2026_1.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "answer_key",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -3454,28 +2200,6 @@
    "id": "303c8e6b842a5da5",
    "title": "Results: Final Selection List of Candidates for the Post of Constable (General Duty Close Cadre) in Special Branch of Bihar Police .",
    "url": "https://csbc.bihar.gov.in/Advt/Results-01-2026-Final-09-10-2026.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "301e777b7081d1c0",
-   "title": "Notice: Regarding joining date and allotment of districts and units of finally selected candidates.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-12-04-2021-02.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "2f370f711ecd477b",
-   "title": "Results: Written Examination for PET of Driver Constable in Bihar Police and Fireman Driver in Bihar Fire Services.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-20-08-2018.pdf",
    "source": "bihar_police",
    "source_name": "CSBC Bihar Police",
    "group": "State",
@@ -3539,17 +2263,6 @@
    "seeded": true
   },
   {
-   "id": "28a4a60a6c7e51e5",
-   "title": "Important Notice: Regarding Postponement of Written Exam scheduled on 14.10.2020 & 18.10.2020 respectively under Advt. No. 05/2019 & Advt. No. 02/2020.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-30-09-2020.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "2803e4ce7cc09ba5",
    "title": "NOTICE REGARDING ADVT. NO. D-6/E-1/2025, FOOD SAFETY AND DRUG ADMINISTRATION UTT..",
    "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldpN1/ndg4XQJWpYXr4Ud3",
@@ -3557,28 +2270,6 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "27b6b5e7f626d39b",
-   "title": "Click on this Link to download e-Admit Card",
-   "url": "https://apply-csbc.com/CSBC_01_2023_WEAdmitcards/applicationIndex",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "admit_card",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "27adabd1ace72e0f",
-   "title": "Important Notice: Regarding specimen OMR of Written Exam scheduled on 25.11.2018 & 02.12.2018.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-23-10-2018.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -3616,17 +2307,6 @@
    "seeded": true
   },
   {
-   "id": "23967a24e1ca4c2f",
-   "title": "Results: Final Result of Bihar Swabhiman Police Battalion Constable.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-19-02-2021.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "2325f5a9ba87d7e5",
    "title": "Important Notice: Regarding Fake News Related to Driver Constable Recruitment",
    "url": "https://csbc.bihar.gov.in/Advt/Notice-09-04-2026-Reg. Fake News.pdf",
@@ -3649,44 +2329,11 @@
    "seeded": true
   },
   {
-   "id": "229884d158a8343b",
-   "title": "Important Notice: Regarding Exam Date & Release of e-Admit Card for Driver Constable in Bihar Police.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-16-05-2018.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "admit_card",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "229304c5a5df0d06",
-   "title": "उत्तराखण्ड के विभिन्न विभागों के अंतर्गत वर्दीधारी उपनिरीक्षक के रिक्त पदों के विज्ञापन के सापेक्ष ऑनलाइन आवेदन(Fill Online Application)हेतु क्लिक करें",
-   "url": "https://ukssscrecruitment.in/",
-   "source": "uk_ukssc",
-   "source_name": "UKSSSC (Uttarakhand)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "225222ae562d5e4b",
    "title": "VACANCY NOTICE/ ADVERTISEMENT NO. 03/2026",
    "url": "https://dsssb.delhi.gov.in/dsssb/vacancy-notice-advertisement-no-032026-various-posts-post-code-2126-4526-closing-date-0",
    "source": "delhi_dsssb",
    "source_name": "DSSSB (Delhi)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "213984b7ed421d72",
-   "title": "Important Notice: Regarding extension of PET date for Lady Candidates as per requests received, related to Advt. 01/2017.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-21-03-2018.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
    "group": "State",
    "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
@@ -3711,28 +2358,6 @@
    "source_name": "CAPF / MHA",
    "group": "Defence",
    "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "1f9312acc580b908",
-   "title": "Declaration of final result for the posts of Forest Ranger (Category No. 102) and Deputy Ranger (Category No. 295) against Advt. No. 09/2024 and 11/2024 respectively of Forest Department, Haryana",
-   "url": "https://hssc.gov.in/file/ac1f23cd-9fda-137e-81a1-64139825000e/result",
-   "source": "haryana_hssc",
-   "source_name": "HSSC (Haryana)",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "1e510e946b3f8078",
-   "title": "Notice: Centre List of Candidates according to Roll No. for Bihar Police Constable Exam scheduled on 20.01.2020.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-08-01-2020.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -3770,28 +2395,6 @@
    "seeded": true
   },
   {
-   "id": "180cf5067e0db555",
-   "title": "Advt. No. 02/2019: Selection of Constables in Bihar Police, Bihar Military Police (BMP), Special India Reserve Battalion (SIRB) and Bihar State Industrial Security Battalion (BSISB.",
-   "url": "https://csbc.bihar.gov.in/Advt/Advt-02-2019-for-Constable.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "17e5999122ce19ab",
-   "title": "Notice: Regarding written exam scheduled on 12.01.2020 & 20.01.2020, e-Admit Card and Specimen OMR for convenience of candidates.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-27-12-2019.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "admit_card",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "16f47a7c20c9cf02",
    "title": "Important Notice: Regarding Application Submitted by the Candidates after Publication of Written Exam Results and Related to Physical Efficiency Test (PET) for the Post of Constable in Bihar Police",
    "url": "https://csbc.bihar.gov.in/Advt/Notice-30-01-2025-01-2025.pdf",
@@ -3814,55 +2417,11 @@
    "seeded": true
   },
   {
-   "id": "0fa25f631fc18c24",
-   "title": "Question Bank Online Exam 2024",
-   "url": "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2024",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "0f855557518ec930",
-   "title": "Important Info: Partial Correction of Examination Centre Code 2417, Centre Name S.A.N.S. COLLEGE, EAST CHAMPARAN (MOTIHARI) for the exam scheduled on 01.10.2023 (Sunday), 07.10.2023 (Saturday) & 15.10.2023 (Sunday)",
-   "url": "https://csbc.bihar.gov.in/Advt/NB-2023-09-14-01.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "0f4d96d8d58cd5ef",
    "title": "31 Dec 2026 NOTICE REGARDING ADVT. NO. D-6/E-1/2025, MEDICAL HEALTH AND FAMILY WELFARE DEPARTMENT UTTAR PRADESH, DENTAL SURGEON S-8/02",
    "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagkIY3nIrO0zxAYQ8Jqy3+nN",
    "source": "up_uppsc",
    "source_name": "UPPSC (UP)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "0f485d5fc9adeb49",
-   "title": "Results: Finally selected candidates for the post of Constable in Bihar Police, Bihar Military Police, Special India Reserve Battalion and Bihar State Industrial Security Battalion.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-12-04-2021-01.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "0ed3ca917f42e2e6",
-   "title": "Important Notice: List of Invalid Applications due to non-payment of Application Fees related with Advt. No. 02/2018 for the post of Constable in Bihar Police & Bihar Fireman in Bihar Fire Services.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-31-10-2018.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
    "group": "State",
    "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
@@ -3875,17 +2434,6 @@
    "source": "up_uppsc",
    "source_name": "UPPSC (UP)",
    "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "0c40022476440ef3",
-   "title": "ADVT NO. ISRO:ICRB:01(A-JPA):2026 DATED 27.07.2026: - List of candidates short-listed for Skill Test [Results of Computer Based Test conducted on 21.09.2026], zone-wise for the post of Assistant and JPA Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment11.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
    "category": "result",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
@@ -3957,39 +2505,6 @@
    "seeded": true
   },
   {
-   "id": "06c49eafe04a8405",
-   "title": "Results: Final result for the post of Constable in Bihar Police.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-02-09-2022.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "05bc461eb6e5d15e",
-   "title": "Important Notice: List of Invalid Applications with Reason of Rejection related to Constable Recruitment in Bihar Police.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-08-02-2021.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "05bba398816405d9",
-   "title": "Important Notice: Regarding Cancellation of Advt. No. 02/2018.",
-   "url": "https://csbc.bihar.gov.in/Advt/Notice-09-11-2018.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "0499c0ad64c4ef9f",
    "title": "Answer Keys & Online Objection Link",
    "url": "https://sssc.uk.gov.in/document-category/answer-keys-online-objection-link/",
@@ -4012,17 +2527,6 @@
    "seeded": true
   },
   {
-   "id": "03a05a16cc04e450",
-   "title": "Office Memorandum, dated 19 Aug 2018 : Guidelines for conducting written examination for Persons with Benchmark Disabilities",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2022/03/2022032515.pdf",
-   "source": "ctet",
-   "source_name": "CTET",
-   "group": "Teaching",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "0345f303df6daa81",
    "title": "16 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-6/E-1/2025,INSPECTOR OF DRUGS (SCREENING) EXAM- 2025",
    "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+RofQbbMEYPWR",
@@ -4030,28 +2534,6 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "01f457c4d95c1101",
-   "title": "Question Bank Online Exam 2022",
-   "url": "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2022",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "00738ddfb61f794b",
-   "title": "Important Notice: Partial Correction of Examination Centre Code 2617, Centre Name D.V.M. PUBLIC SCHOOL, SIWAN for exam scheduled on 01.10.2023 (Sunday), 07.10.2023 (Saturday) & 15.10.2023 (Sunday)",
-   "url": "https://csbc.bihar.gov.in/Advt/NB-2023-09-24-01.pdf",
-   "source": "bihar_police",
-   "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "exam_date",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   }
