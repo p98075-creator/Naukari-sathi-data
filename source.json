@@ -1,0 +1,335 @@
+{
+ "_note": "Add a source by adding one more line. type 'rss' only if the url is an RSS feed.",
+ "sources": [
+  {
+   "id": "ssc",
+   "name": "SSC",
+   "group": "SSC",
+   "url": "https://ssc.gov.in/"
+  },
+  {
+   "id": "upsc",
+   "name": "UPSC",
+   "group": "UPSC",
+   "url": "https://upsc.gov.in/"
+  },
+  {
+   "id": "upsc_whatsnew",
+   "name": "UPSC Examination",
+   "group": "UPSC",
+   "url": "https://upsc.gov.in/examinations/active-examinations"
+  },
+  {
+   "id": "nta",
+   "name": "NTA",
+   "group": "NTA",
+   "url": "https://nta.ac.in/"
+  },
+  {
+   "id": "ibps",
+   "name": "IBPS",
+   "group": "Banking",
+   "url": "https://www.ibps.in/"
+  },
+  {
+   "id": "sbi",
+   "name": "SBI Careers",
+   "group": "Banking",
+   "url": "https://sbi.co.in/web/careers/current-openings"
+  },
+  {
+   "id": "rbi",
+   "name": "RBI Recruitment",
+   "group": "Banking",
+   "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx"
+  },
+  {
+   "id": "nabard",
+   "name": "NABARD",
+   "group": "Banking",
+   "url": "https://www.nabard.org/careers-notices.aspx"
+  },
+  {
+   "id": "lic",
+   "name": "LIC India",
+   "group": "Banking",
+   "url": "https://licindia.in/Bottom-Links/careers"
+  },
+  {
+   "id": "rrb_cdg",
+   "name": "RRB Chandigarh",
+   "group": "Railways",
+   "url": "https://www.rrbcdg.gov.in/"
+  },
+  {
+   "id": "rrb_ald",
+   "name": "RRB Prayagraj",
+   "group": "Railways",
+   "url": "https://www.rrbald.gov.in/"
+  },
+  {
+   "id": "rrb_mum",
+   "name": "RRB Mumbai",
+   "group": "Railways",
+   "url": "https://www.rrbmumbai.gov.in/"
+  },
+  {
+   "id": "rrb_pat",
+   "name": "RRB Patna",
+   "group": "Railways",
+   "url": "https://www.rrbpatna.gov.in/"
+  },
+  {
+   "id": "rrb_ranchi",
+   "name": "RRB Ranchi",
+   "group": "Railways",
+   "url": "https://www.rrbranchi.gov.in/"
+  },
+  {
+   "id": "rrb_bpl",
+   "name": "RRB Bhopal",
+   "group": "Railways",
+   "url": "https://www.rrbbhopal.gov.in/"
+  },
+  {
+   "id": "rrb_kol",
+   "name": "RRB Kolkata",
+   "group": "Railways",
+   "url": "https://www.rrbkolkata.gov.in/"
+  },
+  {
+   "id": "rrb_ajmer",
+   "name": "RRB Ajmer",
+   "group": "Railways",
+   "url": "https://www.rrbajmer.gov.in/"
+  },
+  {
+   "id": "rrb_gkp",
+   "name": "RRB Gorakhpur",
+   "group": "Railways",
+   "url": "https://www.rrbgkp.gov.in/"
+  },
+  {
+   "id": "rrc_er",
+   "name": "Railway RRC",
+   "group": "Railways",
+   "url": "https://indianrailways.gov.in/"
+  },
+  {
+   "id": "agniveer_air",
+   "name": "Agniveer Vayu (Air Force)",
+   "group": "Defence",
+   "url": "https://agnipathvayu.cdac.in/"
+  },
+  {
+   "id": "airforce",
+   "name": "Indian Air Force",
+   "group": "Defence",
+   "url": "https://careerindianairforce.cdac.in/"
+  },
+  {
+   "id": "navy",
+   "name": "Indian Navy",
+   "group": "Defence",
+   "url": "https://www.joinindiannavy.gov.in/"
+  },
+  {
+   "id": "army",
+   "name": "Join Indian Army",
+   "group": "Defence",
+   "url": "https://joinindianarmy.nic.in/"
+  },
+  {
+   "id": "coastguard",
+   "name": "Indian Coast Guard",
+   "group": "Defence",
+   "url": "https://joinindiancoastguard.cdac.in/"
+  },
+  {
+   "id": "drdo",
+   "name": "DRDO",
+   "group": "Defence",
+   "url": "https://www.drdo.gov.in/"
+  },
+  {
+   "id": "ordnance",
+   "name": "Ordnance Factory / AVNL",
+   "group": "Defence",
+   "url": "https://avnl.co.in/"
+  },
+  {
+   "id": "capf",
+   "name": "CAPF / MHA",
+   "group": "Defence",
+   "url": "https://www.mha.gov.in/"
+  },
+  {
+   "id": "isro",
+   "name": "ISRO",
+   "group": "Science",
+   "url": "https://www.isro.gov.in/Careers.html"
+  },
+  {
+   "id": "epfo",
+   "name": "EPFO",
+   "group": "PSU",
+   "url": "https://www.epfindia.gov.in/"
+  },
+  {
+   "id": "esic",
+   "name": "ESIC",
+   "group": "PSU",
+   "url": "https://www.esic.gov.in/recruitments"
+  },
+  {
+   "id": "fci",
+   "name": "FCI",
+   "group": "PSU",
+   "url": "https://fci.gov.in/"
+  },
+  {
+   "id": "indiapost",
+   "name": "India Post GDS",
+   "group": "PSU",
+   "url": "https://indiapostgdsonline.gov.in/"
+  },
+  {
+   "id": "up_upsssc",
+   "name": "UPSSSC (UP)",
+   "group": "State",
+   "url": "https://upsssc.gov.in/"
+  },
+  {
+   "id": "up_uppsc",
+   "name": "UPPSC (UP)",
+   "group": "State",
+   "url": "https://uppsc.up.nic.in/"
+  },
+  {
+   "id": "up_police",
+   "name": "UP Police Board",
+   "group": "State",
+   "url": "https://uppbpb.gov.in/"
+  },
+  {
+   "id": "bihar_bpsc",
+   "name": "BPSC (Bihar)",
+   "group": "State",
+   "url": "https://www.bpsc.bih.nic.in/"
+  },
+  {
+   "id": "bihar_bssc",
+   "name": "BSSC (Bihar)",
+   "group": "State",
+   "url": "https://bssc.bihar.gov.in/"
+  },
+  {
+   "id": "bihar_police",
+   "name": "CSBC Bihar Police",
+   "group": "State",
+   "url": "https://csbc.bihar.gov.in/"
+  },
+  {
+   "id": "raj_rpsc",
+   "name": "RPSC (Rajasthan)",
+   "group": "State",
+   "url": "https://rpsc.rajasthan.gov.in/"
+  },
+  {
+   "id": "raj_rssb",
+   "name": "RSSB (Rajasthan)",
+   "group": "State",
+   "url": "https://rssb.rajasthan.gov.in/"
+  },
+  {
+   "id": "mp_esb",
+   "name": "MPESB (MP)",
+   "group": "State",
+   "url": "https://esb.mp.gov.in/"
+  },
+  {
+   "id": "mp_psc",
+   "name": "MPPSC (MP)",
+   "group": "State",
+   "url": "https://mppsc.mp.gov.in/"
+  },
+  {
+   "id": "haryana_hssc",
+   "name": "HSSC (Haryana)",
+   "group": "State",
+   "url": "https://hssc.gov.in/"
+  },
+  {
+   "id": "haryana_hpsc",
+   "name": "HPSC (Haryana)",
+   "group": "State",
+   "url": "https://hpsc.gov.in/"
+  },
+  {
+   "id": "delhi_dsssb",
+   "name": "DSSSB (Delhi)",
+   "group": "State",
+   "url": "https://dsssb.delhi.gov.in/"
+  },
+  {
+   "id": "uk_ukpsc",
+   "name": "UKPSC (Uttarakhand)",
+   "group": "State",
+   "url": "https://psc.uk.gov.in/"
+  },
+  {
+   "id": "uk_ukssc",
+   "name": "UKSSSC (Uttarakhand)",
+   "group": "State",
+   "url": "https://sssc.uk.gov.in/"
+  },
+  {
+   "id": "jh_jssc",
+   "name": "JSSC (Jharkhand)",
+   "group": "State",
+   "url": "https://www.jssc.nic.in/"
+  },
+  {
+   "id": "cg_vyapam",
+   "name": "CG Vyapam",
+   "group": "State",
+   "url": "https://vyapam.cgstate.gov.in/"
+  },
+  {
+   "id": "pb_pspcl",
+   "name": "Punjab PSSSB",
+   "group": "State",
+   "url": "https://sssb.punjab.gov.in/"
+  },
+  {
+   "id": "hp_hpsc",
+   "name": "HPPSC (Himachal)",
+   "group": "State",
+   "url": "https://www.hppsc.hp.gov.in/"
+  },
+  {
+   "id": "ctet",
+   "name": "CTET",
+   "group": "Teaching",
+   "url": "https://ctet.nic.in/"
+  },
+  {
+   "id": "nsp",
+   "name": "National Scholarship Portal",
+   "group": "Scholarship",
+   "url": "https://scholarships.gov.in/"
+  },
+  {
+   "id": "pib",
+   "name": "PIB (Press Info Bureau)",
+   "group": "General",
+   "url": "https://pib.gov.in/"
+  },
+  {
+   "id": "empnews",
+   "name": "Employment News",
+   "group": "General",
+   "url": "https://employmentnews.gov.in/"
+  }
+ ]
+   }
