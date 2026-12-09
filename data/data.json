@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T14:48:04Z",
+ "generated_at": "2026-12-09T16:35:12Z",
  "categories": [
   "job",
   "admit_card",
@@ -40,6 +40,50 @@
   "upsc_whatsnew"
  ],
  "items": [
+  {
+   "id": "882845e1d6564434",
+   "title": "Admit Card: CTET Dec-2026 (link2)",
+   "url": "https://ctet.nic.in/admit-card-ctet-dec-2026-link2/",
+   "source": "ctet",
+   "source_name": "CTET",
+   "group": "Teaching",
+   "category": "admit_card",
+   "first_seen": "2026-12-09T16:35:12Z",
+   "seeded": false
+  },
+  {
+   "id": "729c4447b413b565",
+   "title": "Admit Card: CTET Dec-2026 (link1)",
+   "url": "https://examinationservices.nic.in/examsysctet/downloadadmitcard/LoginCTET.aspx?enc=Ei4cajBkK1gZSfgr53ImFfEytN2I3LFrLvNrMJcZJNmO/XE3+xNuu3rFt9agQvt0",
+   "source": "ctet",
+   "source_name": "CTET",
+   "group": "Teaching",
+   "category": "admit_card",
+   "first_seen": "2026-12-09T16:35:12Z",
+   "seeded": false
+  },
+  {
+   "id": "2a03deaa368bdfd3",
+   "title": "Admit Card: CTET Dec-2026 (link1)",
+   "url": "https://ctet.nic.in/admit-card-ctet-dec-2026-link1/",
+   "source": "ctet",
+   "source_name": "CTET",
+   "group": "Teaching",
+   "category": "admit_card",
+   "first_seen": "2026-12-09T16:35:12Z",
+   "seeded": false
+  },
+  {
+   "id": "01556e7cb4a6cc38",
+   "title": "Admit Card: CTET Dec-2026 (link2)",
+   "url": "https://cnr.nic.in/emsadmitcard/downloadadmitcard/LoginCTET.aspx?enc=Ei4cajBkK1gZSfgr53ImFfEytN2I3LFrLvNrMJcZJNmO/XE3+xNuu3rFt9agQvt0",
+   "source": "ctet",
+   "source_name": "CTET",
+   "group": "Teaching",
+   "category": "admit_card",
+   "first_seen": "2026-12-09T16:35:12Z",
+   "seeded": false
+  },
   {
    "id": "ce6d6864af853393",
    "title": "पदनाम-कंप्यूटर प्रोग्रामर(Advt-74)की चयन संस्तुति(Recommadation List) की सूची",
