@@ -177,10 +177,31 @@ def valid(title, cat):
     return True
 
 
+YEAR_RE = re.compile(r"(?<!\d)(20\d\d)(?!\d)")
+CLICK_JUNK = re.compile(r"\s*(हेतु\s*)?क्लिक\s*करें\s*$|\s*click\s*here\s*(to\s*\w+)?\s*$", re.I)
+
+
+def is_recent(title, url, year):
+    """Drop old archive notices: newest year mentioned must be this or last year."""
+    years = [int(y) for y in YEAR_RE.findall(title + " " + url)]
+    return (not years) or max(years) >= year - 1
+
+
+def dedupe_by_url(items):
+    """Same link with several titles (menu text + clean text): keep the shortest."""
+    best = {}
+    for it in items:
+        key = (it["source"], it["url"].split("#")[0].rstrip("/"))
+        if key not in best or len(it["title"]) < len(best[key]["title"]):
+            best[key] = it
+    return list(best.values())
+
+
 def norm_title(t):
     t = UI_JUNK.sub(" ", t)
     t = re.sub(r"\s+", " ", t).strip(" -–|:•·\u00a0")
     t = re.sub(r"\b(new|latest)\b\s*$", "", t, flags=re.I).strip(" -–|:•·")
+    t = CLICK_JUNK.sub("", t).strip(" -–|:•·")
     return t
 
 
@@ -211,13 +232,15 @@ def scrape(src):
         cat = classify(title)
         if not cat or not valid(title, cat):
             continue
+        if not is_recent(title, url, datetime.now(timezone.utc).year):
+            continue
         iid = make_id(src["id"], url, title)
         if iid in seen:
             continue
         seen.add(iid)
         out.append({"id": iid, "title": title, "url": url, "source": src["id"],
                     "source_name": src["name"], "group": src["group"], "category": cat})
-    return out, note
+    return dedupe_by_url(out), note
 
 
 def main():
@@ -238,8 +261,10 @@ def main():
         except Exception:
             pass
 
-    known = {i["id"]: i for i in old.get("items", [])
-             if valid(i["title"], i["category"])}
+    year = now.year
+    kept = [i for i in old.get("items", [])
+            if valid(i["title"], i["category"]) and is_recent(i["title"], i["url"], year)]
+    known = {i["id"]: i for i in dedupe_by_url(kept)}
     seen_sources = set(old.get("seen_sources", []))
 
     def run(src):
