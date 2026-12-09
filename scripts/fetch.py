@@ -26,7 +26,7 @@ STATUS_FILE = ROOT / "data" / "status.json"
 
 MAX_ITEMS = 800            # keep the newest N items
 KEEP_DAYS = 90             # drop items older than this
-TIMEOUT = 25
+TIMEOUT = 15
 WORKERS = 8
 UA = ("Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36")
@@ -143,6 +143,8 @@ def fetch(url):
             if not verify:
                 ctx.check_hostname = False
                 ctx.verify_mode = ssl.CERT_NONE
+                # many old government servers need legacy TLS renegotiation
+                ctx.options |= getattr(ssl, "OP_LEGACY_SERVER_CONNECT", 0x4)
             req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=TIMEOUT, context=ctx) as r:
                 raw = r.read(3_000_000)
