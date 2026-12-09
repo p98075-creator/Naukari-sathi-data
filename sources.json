@@ -2,12 +2,6 @@
  "_note": "Add a source by adding one more line. type 'rss' only if the url is an RSS feed.",
  "sources": [
   {
-   "id": "ssc",
-   "name": "SSC",
-   "group": "SSC",
-   "url": "https://ssc.gov.in/"
-  },
-  {
    "id": "upsc",
    "name": "UPSC",
    "group": "UPSC",
@@ -15,9 +9,21 @@
   },
   {
    "id": "upsc_whatsnew",
-   "name": "UPSC Examination",
+   "name": "UPSC What's New",
    "group": "UPSC",
-   "url": "https://upsc.gov.in/examinations/active-examinations"
+   "url": "https://www.upsc.gov.in/whats-new"
+  },
+  {
+   "id": "upsc_active",
+   "name": "UPSC Active Exams",
+   "group": "UPSC",
+   "url": "https://www.upsc.gov.in/examinations/active-exams"
+  },
+  {
+   "id": "ssc",
+   "name": "SSC",
+   "group": "SSC",
+   "url": "https://ssc.gov.in/"
   },
   {
    "id": "nta",
@@ -54,66 +60,6 @@
    "name": "LIC India",
    "group": "Banking",
    "url": "https://licindia.in/Bottom-Links/careers"
-  },
-  {
-   "id": "rrb_cdg",
-   "name": "RRB Chandigarh",
-   "group": "Railways",
-   "url": "https://www.rrbcdg.gov.in/"
-  },
-  {
-   "id": "rrb_ald",
-   "name": "RRB Prayagraj",
-   "group": "Railways",
-   "url": "https://www.rrbald.gov.in/"
-  },
-  {
-   "id": "rrb_mum",
-   "name": "RRB Mumbai",
-   "group": "Railways",
-   "url": "https://www.rrbmumbai.gov.in/"
-  },
-  {
-   "id": "rrb_pat",
-   "name": "RRB Patna",
-   "group": "Railways",
-   "url": "https://www.rrbpatna.gov.in/"
-  },
-  {
-   "id": "rrb_ranchi",
-   "name": "RRB Ranchi",
-   "group": "Railways",
-   "url": "https://www.rrbranchi.gov.in/"
-  },
-  {
-   "id": "rrb_bpl",
-   "name": "RRB Bhopal",
-   "group": "Railways",
-   "url": "https://www.rrbbhopal.gov.in/"
-  },
-  {
-   "id": "rrb_kol",
-   "name": "RRB Kolkata",
-   "group": "Railways",
-   "url": "https://www.rrbkolkata.gov.in/"
-  },
-  {
-   "id": "rrb_ajmer",
-   "name": "RRB Ajmer",
-   "group": "Railways",
-   "url": "https://www.rrbajmer.gov.in/"
-  },
-  {
-   "id": "rrb_gkp",
-   "name": "RRB Gorakhpur",
-   "group": "Railways",
-   "url": "https://www.rrbgkp.gov.in/"
-  },
-  {
-   "id": "rrc_er",
-   "name": "Railway RRC",
-   "group": "Railways",
-   "url": "https://indianrailways.gov.in/"
   },
   {
    "id": "agniveer_air",
@@ -330,6 +276,42 @@
    "name": "Employment News",
    "group": "General",
    "url": "https://employmentnews.gov.in/"
+  },
+  {
+   "id": "rrb_portal",
+   "name": "Railway RRB (all regions)",
+   "group": "Railways",
+   "url": "https://rrb.indianrailways.gov.in/"
+  },
+  {
+   "id": "rrb_cdg",
+   "name": "RRB Chandigarh",
+   "group": "Railways",
+   "url": "https://www.rrbcdg.gov.in/"
+  },
+  {
+   "id": "rrb_mum",
+   "name": "RRB Mumbai",
+   "group": "Railways",
+   "url": "https://www.rrbmumbai.gov.in/"
+  },
+  {
+   "id": "rrb_ald",
+   "name": "RRB Prayagraj",
+   "group": "Railways",
+   "url": "https://rrbald.gov.in/"
+  },
+  {
+   "id": "rrb_patna",
+   "name": "RRB Patna",
+   "group": "Railways",
+   "url": "https://www.rrbpatna.gov.in/"
+  },
+  {
+   "id": "rrb_bhopal",
+   "name": "RRB Bhopal",
+   "group": "Railways",
+   "url": "https://rrbbhopal.gov.in/"
   }
  ]
-   }
+}
