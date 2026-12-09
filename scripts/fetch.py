@@ -163,8 +163,23 @@ def fetch(url):
     raise RuntimeError(last or "unknown error")
 
 
+UI_JUNK = re.compile(r"(open_in_new|new_window|opens? in (a )?new (window|tab)|\(opens[^)]*\))", re.I)
+
+
+def valid(title, cat):
+    """Reject website menu labels that only look like notices."""
+    words = len(title.split())
+    has_digit = bool(re.search(r"\d", title))
+    if words < 4 and not has_digit:
+        return False
+    if cat == "job" and not (has_digit or words >= 7):
+        return False
+    return True
+
+
 def norm_title(t):
-    t = re.sub(r"\s+", " ", t).strip(" -–|:•· ")
+    t = UI_JUNK.sub(" ", t)
+    t = re.sub(r"\s+", " ", t).strip(" -–|:•·\u00a0")
     t = re.sub(r"\b(new|latest)\b\s*$", "", t, flags=re.I).strip(" -–|:•·")
     return t
 
@@ -194,7 +209,7 @@ def scrape(src):
         if len(title) < 12 or len(title) > 300 or JUNK.match(title):
             continue
         cat = classify(title)
-        if not cat:
+        if not cat or not valid(title, cat):
             continue
         iid = make_id(src["id"], url, title)
         if iid in seen:
@@ -223,7 +238,8 @@ def main():
         except Exception:
             pass
 
-    known = {i["id"]: i for i in old.get("items", [])}
+    known = {i["id"]: i for i in old.get("items", [])
+             if valid(i["title"], i["category"])}
     seen_sources = set(old.get("seen_sources", []))
 
     def run(src):
@@ -307,4 +323,4 @@ def main():
 
 if __name__ == "__main__":
     main()
-              
+      
