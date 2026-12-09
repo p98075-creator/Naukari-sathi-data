@@ -1,0 +1,495 @@
+{
+ "checked_at": "2026-12-09T11:05:23Z",
+ "sources_ok": 24,
+ "sources_total": 55,
+ "sources": {
+  "ssc": {
+   "name": "SSC",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 0,
+   "new": 0,
+   "note": ""
+  },
+  "upsc": {
+   "name": "UPSC",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 13,
+   "new": 13,
+   "note": ""
+  },
+  "upsc_whatsnew": {
+   "name": "UPSC Examination",
+   "ok": false,
+   "error": "HTTP 404",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "nta": {
+   "name": "NTA",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 14,
+   "new": 14,
+   "note": ""
+  },
+  "ibps": {
+   "name": "IBPS",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 17,
+   "new": 17,
+   "note": ""
+  },
+  "sbi": {
+   "name": "SBI Careers",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 0,
+   "new": 0,
+   "note": ""
+  },
+  "rbi": {
+   "name": "RBI Recruitment",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 0,
+   "new": 0,
+   "note": ""
+  },
+  "nabard": {
+   "name": "NABARD",
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "lic": {
+   "name": "LIC India",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 2,
+   "new": 2,
+   "note": ""
+  },
+  "rrb_cdg": {
+   "name": "RRB Chandigarh",
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "rrb_ald": {
+   "name": "RRB Prayagraj",
+   "ok": false,
+   "error": "HTTP 404",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "rrb_mum": {
+   "name": "RRB Mumbai",
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "rrb_pat": {
+   "name": "RRB Patna",
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "rrb_ranchi": {
+   "name": "RRB Ranchi",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 0,
+   "new": 0,
+   "note": "ssl-fallback"
+  },
+  "rrb_bpl": {
+   "name": "RRB Bhopal",
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "rrb_kol": {
+   "name": "RRB Kolkata",
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "rrb_ajmer": {
+   "name": "RRB Ajmer",
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "rrb_gkp": {
+   "name": "RRB Gorakhpur",
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "rrc_er": {
+   "name": "Railway RRC",
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "agniveer_air": {
+   "name": "Agniveer Vayu (Air Force)",
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "airforce": {
+   "name": "Indian Air Force",
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "navy": {
+   "name": "Indian Navy",
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "army": {
+   "name": "Join Indian Army",
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "coastguard": {
+   "name": "Indian Coast Guard",
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "drdo": {
+   "name": "DRDO",
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno 111] Connection refused>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "ordnance": {
+   "name": "Ordnance Factory / AVNL",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 2,
+   "new": 2,
+   "note": ""
+  },
+  "capf": {
+   "name": "CAPF / MHA",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 10,
+   "new": 10,
+   "note": ""
+  },
+  "isro": {
+   "name": "ISRO",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 43,
+   "new": 43,
+   "note": ""
+  },
+  "epfo": {
+   "name": "EPFO",
+   "ok": false,
+   "error": "HTTP 403",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "esic": {
+   "name": "ESIC",
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "fci": {
+   "name": "FCI",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 0,
+   "new": 0,
+   "note": ""
+  },
+  "indiapost": {
+   "name": "India Post GDS",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 2,
+   "new": 2,
+   "note": ""
+  },
+  "up_upsssc": {
+   "name": "UPSSSC (UP)",
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "up_uppsc": {
+   "name": "UPPSC (UP)",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 44,
+   "new": 44,
+   "note": ""
+  },
+  "up_police": {
+   "name": "UP Police Board",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 5,
+   "new": 5,
+   "note": ""
+  },
+  "bihar_bpsc": {
+   "name": "BPSC (Bihar)",
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "bihar_bssc": {
+   "name": "BSSC (Bihar)",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 0,
+   "new": 0,
+   "note": "ssl-fallback"
+  },
+  "bihar_police": {
+   "name": "CSBC Bihar Police",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 153,
+   "new": 153,
+   "note": ""
+  },
+  "raj_rpsc": {
+   "name": "RPSC (Rajasthan)",
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "raj_rssb": {
+   "name": "RSSB (Rajasthan)",
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "mp_esb": {
+   "name": "MPESB (MP)",
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "mp_psc": {
+   "name": "MPPSC (MP)",
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "haryana_hssc": {
+   "name": "HSSC (Haryana)",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 14,
+   "new": 14,
+   "note": ""
+  },
+  "haryana_hpsc": {
+   "name": "HPSC (Haryana)",
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "delhi_dsssb": {
+   "name": "DSSSB (Delhi)",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 29,
+   "new": 29,
+   "note": ""
+  },
+  "uk_ukpsc": {
+   "name": "UKPSC (Uttarakhand)",
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "uk_ukssc": {
+   "name": "UKSSSC (Uttarakhand)",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 32,
+   "new": 32,
+   "note": ""
+  },
+  "jh_jssc": {
+   "name": "JSSC (Jharkhand)",
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "cg_vyapam": {
+   "name": "CG Vyapam",
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "pb_pspcl": {
+   "name": "Punjab PSSSB",
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "hp_hpsc": {
+   "name": "HPPSC (Himachal)",
+   "ok": false,
+   "error": "URLError: <urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegot",
+   "fails": 1,
+   "last_ok": null,
+   "found": 0
+  },
+  "ctet": {
+   "name": "CTET",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 8,
+   "new": 8,
+   "note": ""
+  },
+  "nsp": {
+   "name": "National Scholarship Portal",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 3,
+   "new": 3,
+   "note": ""
+  },
+  "pib": {
+   "name": "PIB (Press Info Bureau)",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 0,
+   "new": 0,
+   "note": ""
+  },
+  "empnews": {
+   "name": "Employment News",
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-09T11:05:23Z",
+   "found": 0,
+   "new": 0,
+   "note": "ssl-fallback"
+  }
+ }
+}
