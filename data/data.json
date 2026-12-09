@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T11:22:58Z",
+ "generated_at": "2026-12-09T12:10:55Z",
  "categories": [
   "job",
   "admit_card",
@@ -52,61 +52,6 @@
    "seeded": true
   },
   {
-   "id": "e962918c7d46df4d",
-   "title": "Previous Exam Details",
-   "url": "https://www.upsc.gov.in/previous-exam-details/",
-   "source": "upsc_whatsnew",
-   "source_name": "UPSC What's New",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
-   "id": "e510f1ec0f874691",
-   "title": "Online Recruitment Application (ORA)open_in_new",
-   "url": "https://upsconline.nic.in/",
-   "source": "upsc_active",
-   "source_name": "UPSC Active Exams",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
-   "id": "d9f10cf3b484637f",
-   "title": "Apply Online",
-   "url": "https://upsconline.nic.in",
-   "source": "upsc_active",
-   "source_name": "UPSC Active Exams",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
-   "id": "d507d1b8d484be22",
-   "title": "Schedule for Recruitment Tests and Interviews",
-   "url": "https://www.upsc.gov.in/recruitment-tests/schedule-for-recruitment-tests-and-interviews/",
-   "source": "upsc_active",
-   "source_name": "UPSC Active Exams",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
-   "id": "cc7971a31aed9534",
-   "title": "Examination Calendar",
-   "url": "https://www.upsc.gov.in/examination-calendar/",
-   "source": "upsc_whatsnew",
-   "source_name": "UPSC What's New",
-   "group": "UPSC",
-   "category": "exam_date",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
    "id": "bcf047a9e2e544e2",
    "title": "Combined Defence Services Examination (II), 2026",
    "url": "https://www.upsc.gov.in/active-examinations/combined-defence-services-examination-ii-2026/",
@@ -118,33 +63,11 @@
    "seeded": true
   },
   {
-   "id": "bcafbd9f4c181455",
-   "title": "e-admit Cardopen_in_new",
-   "url": "https://upsconline.nic.in/",
-   "source": "upsc_whatsnew",
-   "source_name": "UPSC What's New",
-   "group": "UPSC",
-   "category": "admit_card",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
    "id": "b5bc5d8f2120a2d3",
    "title": "National Defence Academy and Naval Academy Examination (I), 2027",
    "url": "https://www.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027/",
    "source": "upsc_active",
    "source_name": "UPSC Active Exams",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
-   "id": "a6acc397211ef8b5",
-   "title": "Online Recruitment Application (ORA)open_in_new",
-   "url": "https://upsconline.nic.in/",
-   "source": "upsc_whatsnew",
-   "source_name": "UPSC What's New",
    "group": "UPSC",
    "category": "job",
    "first_seen": "2026-12-09T11:22:58Z",
@@ -162,66 +85,11 @@
    "seeded": true
   },
   {
-   "id": "9cd430c79e86cd37",
-   "title": "Advertisements",
-   "url": "https://www.upsc.gov.in/advertisements/",
-   "source": "upsc_active",
-   "source_name": "UPSC Active Exams",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
-   "id": "99d5ca9238f15dba",
-   "title": "Advertisements",
-   "url": "https://www.upsc.gov.in/advertisements/",
-   "source": "upsc_whatsnew",
-   "source_name": "UPSC What's New",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
-   "id": "999da3e687ce5b67",
-   "title": "Recruitment Representation on Question Papers",
-   "url": "https://www.upsc.gov.in/recruitment-representation-on-question-papers/",
-   "source": "upsc_active",
-   "source_name": "UPSC Active Exams",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
    "id": "9782503a041bc37c",
    "title": "Recruitment Cases kept on hold on account of Pending Litigations",
    "url": "https://www.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/",
    "source": "upsc_whatsnew",
    "source_name": "UPSC What's New",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
-   "id": "8cf610180dd41af3",
-   "title": "Provisional Answer Key",
-   "url": "https://www.upsc.gov.in/recruitment-tests/provisional-answer-key/",
-   "source": "upsc_active",
-   "source_name": "UPSC Active Exams",
-   "group": "UPSC",
-   "category": "answer_key",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
-   "id": "8b6fdd64da8b5b8f",
-   "title": "Recruitment Representation on Question Papersopen_in_new",
-   "url": "https://upsconline.nic.in/",
-   "source": "upsc_active",
-   "source_name": "UPSC Active Exams",
    "group": "UPSC",
    "category": "job",
    "first_seen": "2026-12-09T11:22:58Z",
@@ -250,17 +118,6 @@
    "seeded": true
   },
   {
-   "id": "7048ea1aa076483b",
-   "title": "Examination Calendar",
-   "url": "https://www.upsc.gov.in/examination-calendar/",
-   "source": "upsc_active",
-   "source_name": "UPSC Active Exams",
-   "group": "UPSC",
-   "category": "exam_date",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
    "id": "5e8936a821da9cc1",
    "title": "Civil Services (Main) Examination, 2026",
    "url": "https://www.upsc.gov.in/active-examinations/civil-services-main-examination-2026/",
@@ -268,28 +125,6 @@
    "source_name": "UPSC Active Exams",
    "group": "UPSC",
    "category": "job",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
-   "id": "5e6e25c45b599447",
-   "title": "Result Details",
-   "url": "https://www.upsc.gov.in/recruitment-tests/result-details/",
-   "source": "upsc_active",
-   "source_name": "UPSC Active Exams",
-   "group": "UPSC",
-   "category": "result",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
-   "id": "56749ff3defcf72b",
-   "title": "Cut-off Marks",
-   "url": "https://www.upsc.gov.in/recruitment-tests/cut-off-marks/",
-   "source": "upsc_whatsnew",
-   "source_name": "UPSC What's New",
-   "group": "UPSC",
-   "category": "result",
    "first_seen": "2026-12-09T11:22:58Z",
    "seeded": true
   },
@@ -310,17 +145,6 @@
    "url": "https://www.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027/",
    "source": "upsc_active",
    "source_name": "UPSC Active Exams",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
-   "id": "45f704e5a019aa20",
-   "title": "Apply Online",
-   "url": "https://upsconline.nic.in",
-   "source": "upsc_whatsnew",
-   "source_name": "UPSC What's New",
    "group": "UPSC",
    "category": "job",
    "first_seen": "2026-12-09T11:22:58Z",
@@ -349,55 +173,11 @@
    "seeded": true
   },
   {
-   "id": "37818a17a84de4e6",
-   "title": "Schedule for Recruitment Tests and Interviews",
-   "url": "https://www.upsc.gov.in/recruitment-tests/schedule-for-recruitment-tests-and-interviews/",
-   "source": "upsc_whatsnew",
-   "source_name": "UPSC What's New",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
    "id": "377ea479efec521d",
    "title": "View Exam DetailsCombined Geo-Scientist (Preliminary) Examination, 2027Examination Notice No. 01/2027-GEOLDate of Commencement of Examination10 Jan 2027Last date for submission of Application22 Sep 2026, 06:00 PM",
    "url": "https://www.upsc.gov.in/active-examinations/combined-geo-scientist-preliminary-examination-2027-2/",
    "source": "upsc_active",
    "source_name": "UPSC Active Exams",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
-   "id": "33b7f548a4e9f4de",
-   "title": "Provisional Answer Key",
-   "url": "https://www.upsc.gov.in/recruitment-tests/provisional-answer-key/",
-   "source": "upsc_whatsnew",
-   "source_name": "UPSC What's New",
-   "group": "UPSC",
-   "category": "answer_key",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
-   "id": "3094aba16f88527d",
-   "title": "Result Details",
-   "url": "https://www.upsc.gov.in/recruitment-tests/result-details/",
-   "source": "upsc_whatsnew",
-   "source_name": "UPSC What's New",
-   "group": "UPSC",
-   "category": "result",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
-   "id": "2891d63d376991ce",
-   "title": "Recruitment Representation on Question Papers",
-   "url": "https://www.upsc.gov.in/recruitment-representation-on-question-papers/",
-   "source": "upsc_whatsnew",
-   "source_name": "UPSC What's New",
    "group": "UPSC",
    "category": "job",
    "first_seen": "2026-12-09T11:22:58Z",
@@ -426,28 +206,6 @@
    "seeded": true
   },
   {
-   "id": "171861224ff781ba",
-   "title": "Previous Exam Details",
-   "url": "https://www.upsc.gov.in/previous-exam-details/",
-   "source": "upsc_active",
-   "source_name": "UPSC Active Exams",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
-   "id": "0d1698b8428b478e",
-   "title": "Cut-off Marks",
-   "url": "https://www.upsc.gov.in/recruitment-tests/cut-off-marks/",
-   "source": "upsc_active",
-   "source_name": "UPSC Active Exams",
-   "group": "UPSC",
-   "category": "result",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
    "id": "0cdab3a4faaef902",
    "title": "Engineering Services (Preliminary) Examination, 2027",
    "url": "https://www.upsc.gov.in/active-examinations/engineering-services-preliminary-examination-2027/",
@@ -470,33 +228,11 @@
    "seeded": true
   },
   {
-   "id": "06c533a3bdbf34b1",
-   "title": "e-admit Cardopen_in_new",
-   "url": "https://upsconline.nic.in/",
-   "source": "upsc_active",
-   "source_name": "UPSC Active Exams",
-   "group": "UPSC",
-   "category": "admit_card",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
    "id": "0699f4cb42a666f4",
    "title": "Combined Defence Services Examination (I), 2027",
    "url": "https://www.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027/",
    "source": "upsc_active",
    "source_name": "UPSC Active Exams",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:22:58Z",
-   "seeded": true
-  },
-  {
-   "id": "0159dc69a055d028",
-   "title": "Recruitment Representation on Question Papersopen_in_new",
-   "url": "https://upsconline.nic.in/",
-   "source": "upsc_whatsnew",
-   "source_name": "UPSC What's New",
    "group": "UPSC",
    "category": "job",
    "first_seen": "2026-12-09T11:22:58Z",
@@ -602,17 +338,6 @@
    "seeded": false
   },
   {
-   "id": "8984c88793524462",
-   "title": "Call Letters",
-   "url": "https://opportunities.rbi.org.in/Scripts/CallLetters.aspx",
-   "source": "rbi",
-   "source_name": "RBI Recruitment",
-   "group": "Banking",
-   "category": "admit_card",
-   "first_seen": "2026-12-09T11:13:25Z",
-   "seeded": false
-  },
-  {
    "id": "83a69f1d6c9f009a",
    "title": "Application for Engagement of Medical consultant On contract basis with fixed hourly remuneration at RBI, Jammu",
    "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5173",
@@ -635,17 +360,6 @@
    "seeded": false
   },
   {
-   "id": "48e7c25a12b1a200",
-   "title": "Scholarships",
-   "url": "https://opportunities.rbi.org.in/Scripts/Scholarships.aspx",
-   "source": "rbi",
-   "source_name": "RBI Recruitment",
-   "group": "Banking",
-   "category": "scholarship",
-   "first_seen": "2026-12-09T11:13:25Z",
-   "seeded": false
-  },
-  {
    "id": "3a09bb673777e973",
    "title": "Extension of last date for submission of Application - Engagement of Medical Consultant (MC) in the Bank on Contract Basis with Fixed Hourly Remuneration, Patna",
    "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5184",
@@ -660,17 +374,6 @@
    "id": "3592ba3018bb762f",
    "title": "Engagement of Part-Time Bank’s Medical Consultant (BMC) on contract basis with fixed hourly remuneration at Reserve Bank of India, Ahmedabad",
    "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5231",
-   "source": "rbi",
-   "source_name": "RBI Recruitment",
-   "group": "Banking",
-   "category": "job",
-   "first_seen": "2026-12-09T11:13:25Z",
-   "seeded": false
-  },
-  {
-   "id": "262dac56e67eb502",
-   "title": "Recruitment Calendar",
-   "url": "https://opportunities.rbi.org.in/downloads/Class_I_(Officers)_Annual_Recruitment_Calendar_2027.pdf",
    "source": "rbi",
    "source_name": "RBI Recruitment",
    "group": "Banking",
@@ -888,28 +591,6 @@
    "seeded": true
   },
   {
-   "id": "f29b176a7af76c9e",
-   "title": "RECRUITMENT EXAMS",
-   "url": "https://www.ibps.in/index.php/recruitment/",
-   "source": "ibps",
-   "source_name": "IBPS",
-   "group": "Banking",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "f04c29ad14369e81",
-   "title": "Previous Exam Details",
-   "url": "https://upsc.gov.in/previous-exam-details/",
-   "source": "upsc",
-   "source_name": "UPSC",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "ef0ebafc23e79305",
    "title": "Filling up of two (02) posts of Assistant Custodian of Enemy Property (ACEP) on deputation basis in the Office of the Custodian of Enemy Property for India (0/o CEPI) at the Kolkata and Mumbai Branch Offices — regarding.",
    "url": "https://www.mha.gov.in/files/vacancies_documents/VacanciesenmyPro_03122026.PDF",
@@ -1042,17 +723,6 @@
    "seeded": true
   },
   {
-   "id": "eb620f9908010f0b",
-   "title": "Sanction Posts",
-   "url": "https://sssc.uk.gov.in/about-department/sanction-post-in/",
-   "source": "uk_ukssc",
-   "source_name": "UKSSSC (Uttarakhand)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "ea9988924b2cbad7",
    "title": "Question Bank Online Exam 2019",
    "url": "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2019",
@@ -1114,17 +784,6 @@
    "source": "bihar_police",
    "source_name": "CSBC Bihar Police",
    "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "e41cd40a7426af12",
-   "title": "Recruitment Representation on Question Papers",
-   "url": "https://upsc.gov.in/recruitment-representation-on-question-papers/",
-   "source": "upsc",
-   "source_name": "UPSC",
-   "group": "UPSC",
    "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
@@ -1306,17 +965,6 @@
    "seeded": true
   },
   {
-   "id": "d9c19abfada07966",
-   "title": "ICAR's All India Entrance Examination (ICAR-AIEEA/AICE-JRF/SRF-Ph.D.)",
-   "url": "https://exams.nta.nic.in/icar/",
-   "source": "nta",
-   "source_name": "NTA",
-   "group": "NTA",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "d91a29166418073b",
    "title": "Rashtriya Indian Military College Entrance Examination (RIMCEE)",
    "url": "https://exams.nta.nic.in/rimcee/",
@@ -1423,17 +1071,6 @@
    "source_name": "DSSSB (Delhi)",
    "group": "State",
    "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "d45420b5a4c12996",
-   "title": "Cut-off Marks",
-   "url": "https://upsc.gov.in/recruitment-tests/cut-off-marks/",
-   "source": "upsc",
-   "source_name": "UPSC",
-   "group": "UPSC",
-   "category": "result",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -1625,34 +1262,12 @@
    "seeded": true
   },
   {
-   "id": "c380a7f315de3c07",
-   "title": "Recruitment Rules",
-   "url": "https://www.mha.gov.in/gazette-notifications",
-   "source": "capf",
-   "source_name": "CAPF / MHA",
-   "group": "Defence",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "c36cf35af8ca34ea",
    "title": "ADVT NO. SDSC SHAR/RMT/03/2026 Dated 19.10.2026 Recruitment to the post of Technical Assistant, Scientific Assistant, Library Assistant ‘A’, Nurse ‘B’, Technician ‘B’/Draughtsman ‘B’, Fireman ‘A’, LVD ‘A’ & HVD ‘A’, Multi-Tasking Staff in SDSC SHAR. Read More",
    "url": "https://www.isro.gov.in/SDSCRecruitment26.html",
    "source": "isro",
    "source_name": "ISRO",
    "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "c2eb511bef0b44c6",
-   "title": "Recruitments",
-   "url": "https://dsssb.delhi.gov.in/recruitment",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
-   "group": "State",
    "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
@@ -1691,28 +1306,6 @@
    "seeded": true
   },
   {
-   "id": "c08d9ef4a006a531",
-   "title": "{{'ApplyOnline_HM' | translate }}",
-   "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
-   "source": "up_uppsc",
-   "source_name": "UPPSC (UP)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "bf21a85cbfac5ac9",
-   "title": "New Examination and Interview Scheme",
-   "url": "https://dsssb.delhi.gov.in/dsssb/new-examination-and-interview-scheme",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "bed29cc991d5cbd4",
    "title": "Important Notice: Regarding Written Exam scheduled on 14.03.2021 & 21.03.2021, e-Admit-Card and Specimen OMR for convenience of Candidates.",
    "url": "https://csbc.bihar.gov.in/Advt/Notice-12-02-2021.pdf",
@@ -1720,17 +1313,6 @@
    "source_name": "CSBC Bihar Police",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "be2598d5acf1f50c",
-   "title": "Advertisements",
-   "url": "https://hssc.gov.in/advertisement",
-   "source": "haryana_hssc",
-   "source_name": "HSSC (Haryana)",
-   "group": "State",
-   "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -1753,17 +1335,6 @@
    "source_name": "HSSC (Haryana)",
    "group": "State",
    "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "bbdb90bc7244e16d",
-   "title": "Examination Calendar",
-   "url": "https://upsc.gov.in/examination-calendar/",
-   "source": "upsc",
-   "source_name": "UPSC",
-   "group": "UPSC",
-   "category": "exam_date",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -1900,17 +1471,6 @@
    "seeded": true
   },
   {
-   "id": "b3de1503ed0661ea",
-   "title": "All OMs Related to Combined Exam",
-   "url": "https://dsssb.delhi.gov.in/dsssb/all-oms-related-combined-exam",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "b3d7edae524c543e",
    "title": "Important Notice: Regarding Written Examination e-Admit-Card for the Post of Driver Constable in Bihar Police.",
    "url": "https://csbc.bihar.gov.in/Advt/Notice -02-12-2025.pdf",
@@ -1971,17 +1531,6 @@
    "url": "https://apply-csbc.com/CSBC_CT_01_2026_V1/applicationIndex",
    "source": "bihar_police",
    "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "ae592c0d40a8485e",
-   "title": "Direct Recruitment",
-   "url": "https://uppbpb.gov.in/Home/DirectRecruitment",
-   "source": "up_police",
-   "source_name": "UP Police Board",
    "group": "State",
    "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
@@ -2087,17 +1636,6 @@
    "seeded": true
   },
   {
-   "id": "a6ec6320eec34d56",
-   "title": "Notifications",
-   "url": "https://hssc.gov.in/notifications",
-   "source": "haryana_hssc",
-   "source_name": "HSSC (Haryana)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "a6876fefb8a3f898",
    "title": "उत्तराखण्ड के विभिन्न विभागों के अंतर्गत वर्दीधारी सिपाही के विज्ञापन में आयु(पदनाम-वन आरक्षी/स्पेशल टाइगर गॉर्डस)से सम्बंधित संशोधन हेतु क्लिक करें",
    "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf",
@@ -2175,17 +1713,6 @@
    "seeded": true
   },
   {
-   "id": "a0c5ea3c5b4179fc",
-   "title": "Advertisements",
-   "url": "https://upsc.gov.in/advertisements/",
-   "source": "upsc",
-   "source_name": "UPSC",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "9fd6a88c2d93a47a",
    "title": "पदनाम-साहसिक खेल अधिकारी (Advt-74)की चयन संस्तुति(Recommadation List) की सूची हेतु क्लिक करें",
    "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/2026120343779260.pdf",
@@ -2224,28 +1751,6 @@
    "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rl+QyhCPiGTx",
    "source": "up_uppsc",
    "source_name": "UPPSC (UP)",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "9c73409f831745fc",
-   "title": "Vacancy Advertised",
-   "url": "https://dsssb.delhi.gov.in/dsssb-vacancies",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "9c316800bb5b5b2e",
-   "title": "Result & Recommendation",
-   "url": "https://sssc.uk.gov.in/document-category/result-answer-keys/",
-   "source": "uk_ukssc",
-   "source_name": "UKSSSC (Uttarakhand)",
    "group": "State",
    "category": "result",
    "first_seen": "2026-12-09T11:05:23Z",
@@ -2406,17 +1911,6 @@
    "seeded": true
   },
   {
-   "id": "918d43c55f167e08",
-   "title": "Old Vacancies",
-   "url": "https://dsssb.delhi.gov.in/dsssb/archived-vacancies",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "913a4d17267a6ef8",
    "title": "Question Bank Online Exam 2021",
    "url": "https://dsssb.delhi.gov.in/doit/tab-content/dsssb-previous-year-paper-2021",
@@ -2538,17 +2032,6 @@
    "seeded": true
   },
   {
-   "id": "8d3bba88cc7f1a6b",
-   "title": "Recruitment Rules of Combined Exam",
-   "url": "https://dsssb.delhi.gov.in/dsssb/recruitment-rules-combined-exam",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "8c3b7f3350cfadff",
    "title": "Important Notice: Regarding Bihar Police Constable Written Exam Scheduled on 01.10.2023 (Sunday), 07.10.2023 (Saturday), 15.10.2023 (Sunday) e-Admit Card and Instruction of OMR for Convenience of Candidates of Advt. No. 01/2023.",
    "url": "https://csbc.bihar.gov.in/Advt/NB-2023-09-11-01.pdf",
@@ -2577,28 +2060,6 @@
    "source": "uk_ukssc",
    "source_name": "UKSSSC (Uttarakhand)",
    "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "8b31dcf4eb0eba69",
-   "title": "Provisional Answer Key",
-   "url": "https://upsc.gov.in/recruitment-tests/provisional-answer-key/",
-   "source": "upsc",
-   "source_name": "UPSC",
-   "group": "UPSC",
-   "category": "answer_key",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "8ad47e5ef5ea2095",
-   "title": "Recruitment Representation on Question Papersopen_in_new",
-   "url": "https://upsconline.nic.in/",
-   "source": "upsc",
-   "source_name": "UPSC",
-   "group": "UPSC",
    "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
@@ -2725,17 +2186,6 @@
    "seeded": true
   },
   {
-   "id": "842841dc56d2ac0a",
-   "title": "Apply Online",
-   "url": "https://hssc.gov.in/applyOnline",
-   "source": "haryana_hssc",
-   "source_name": "HSSC (Haryana)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "8350ed2391a1d649",
    "title": "Advt. No. 01/2018: Selection of Driver Constables in Bihar Police and Fireman Driver in Bihar Fire Services.",
    "url": "https://csbc.bihar.gov.in/Advt/Notice-20-02-2018.pdf",
@@ -2846,17 +2296,6 @@
    "seeded": true
   },
   {
-   "id": "7d05d957ebe8e33f",
-   "title": "Online Recruitment Application (ORA)open_in_new",
-   "url": "https://upsconline.nic.in/",
-   "source": "upsc",
-   "source_name": "UPSC",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "7c832aaad12fc19a",
    "title": "Results: Written Examination Results for Shortlisting of Candidates for PET for Post of Driver Constable in Bihar Police.",
    "url": "https://csbc.bihar.gov.in/Advt/Results-02-2025-Written-Exam-for-PET.pdf",
@@ -2873,28 +2312,6 @@
    "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RunOQcqYfW9K",
    "source": "up_uppsc",
    "source_name": "UPPSC (UP)",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "7c42e7620b35f4ce",
-   "title": "Exam Calendar",
-   "url": "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf",
-   "source": "nta",
-   "source_name": "NTA",
-   "group": "NTA",
-   "category": "exam_date",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "7c389793fcce15ae",
-   "title": "Latest Result",
-   "url": "https://dsssb.delhi.gov.in/doit/dsssb/latest-result",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
    "group": "State",
    "category": "result",
    "first_seen": "2026-12-09T11:05:23Z",
@@ -2923,17 +2340,6 @@
    "seeded": true
   },
   {
-   "id": "7a8131fa8f67ae52",
-   "title": "Final Results",
-   "url": "https://hssc.gov.in/result",
-   "source": "haryana_hssc",
-   "source_name": "HSSC (Haryana)",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "7a6b73cddbd4b2cb",
    "title": "Important Notice: Click here to download e-Admit Card and Exam details.",
    "url": "https://apply-csbc.com/v1_23_we_admit/applicationIndex",
@@ -2952,17 +2358,6 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "78ea2ed15c3209cf",
-   "title": "FINAL ANSWER KEY",
-   "url": "https://ctet.nic.in/previous-year-final-answer-key/",
-   "source": "ctet",
-   "source_name": "CTET",
-   "group": "Teaching",
-   "category": "answer_key",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -3110,17 +2505,6 @@
    "seeded": true
   },
   {
-   "id": "706d7ad37249e77c",
-   "title": "Joint Entrance Examination (JEE)",
-   "url": "https://jeemain.nta.nic.in",
-   "source": "nta",
-   "source_name": "NTA",
-   "group": "NTA",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "6fde54b777b5113c",
    "title": "Advt. No. 05/2020: For selection of Constables in Bihar Police.",
    "url": "https://csbc.bihar.gov.in/Advt/Advt-05-2020-Constables.pdf",
@@ -3154,17 +2538,6 @@
    "seeded": true
   },
   {
-   "id": "6e874bcc12bdbb91",
-   "title": "Recruitment & Notification",
-   "url": "https://sssc.uk.gov.in/recruitment-notification/",
-   "source": "uk_ukssc",
-   "source_name": "UKSSSC (Uttarakhand)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "6d4ef63156d91ad0",
    "title": "Important Notice: Regarding schedule of Physical Efficiency Test (PET) of Constable in Bihar Police.",
    "url": "https://csbc.bihar.gov.in/Advt/Notice-22-12-2021.pdf",
@@ -3187,17 +2560,6 @@
    "seeded": true
   },
   {
-   "id": "6c43e26868041eff",
-   "title": "Apply For Scholarship",
-   "url": "https://scholarships.gov.in/ApplicationForm/",
-   "source": "nsp",
-   "source_name": "National Scholarship Portal",
-   "group": "Scholarship",
-   "category": "scholarship",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "6c23b0ffccb6a279",
    "title": "Important Notice: Regarding Physical Efficiency Test (PET) and Document Verification, for the Post of Constable in Bihar Police.",
    "url": "https://csbc.bihar.gov.in/Advt/Notice-24-02-09-2025.pdf",
@@ -3214,17 +2576,6 @@
    "url": "https://csbc.bihar.gov.in/Advt/Notice -Rejected App- 06-06-2025.pdf",
    "source": "bihar_police",
    "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "6b17ea7dd3aefab3",
-   "title": "Notice of Exam and Circulars",
-   "url": "https://dsssb.delhi.gov.in/notice-of-exam",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
    "group": "State",
    "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
@@ -3259,17 +2610,6 @@
    "source": "isro",
    "source_name": "ISRO",
    "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "6a2c9cb842a749f6",
-   "title": "Recruitment Rules",
-   "url": "https://uppbpb.gov.in/Home/Manual",
-   "source": "up_police",
-   "source_name": "UP Police Board",
-   "group": "State",
    "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
@@ -3330,17 +2670,6 @@
    "seeded": true
   },
   {
-   "id": "681361716622d0cd",
-   "title": "Instructions to Exam Functionaries",
-   "url": "https://dsssb.delhi.gov.in/dsssb/instructions-exam-functionary",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "677ffbf28849f345",
    "title": "Important Notice: Last opportunity for verification of original documents on 25th April, 2018 related to Advt. No. 01/2017.",
    "url": "https://csbc.bihar.gov.in/Advt/Notice-21-04-2018.pdf",
@@ -3374,17 +2703,6 @@
    "seeded": true
   },
   {
-   "id": "660001af878a1f75",
-   "title": "संवाद(लिखित परीक्षा व विज्ञापन से सम्बंधित)",
-   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117782938234.pdf",
-   "source": "uk_ukssc",
-   "source_name": "UKSSSC (Uttarakhand)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "64ea5dd0a86b506e",
    "title": "Notice: Regarding Joining Date and Allotment of Districts and Units of finally selected Candidates.",
    "url": "https://csbc.bihar.gov.in/Advt/Notice-11-01-2022.pdf",
@@ -3403,17 +2721,6 @@
    "source_name": "UKSSSC (Uttarakhand)",
    "group": "State",
    "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "61c8e6eb49396953",
-   "title": "General Merit List",
-   "url": "https://sssc.uk.gov.in/document-category/general-merit-list/",
-   "source": "uk_ukssc",
-   "source_name": "UKSSSC (Uttarakhand)",
-   "group": "State",
-   "category": "result",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -3462,17 +2769,6 @@
    "seeded": true
   },
   {
-   "id": "5e4a170e8911c858",
-   "title": "Exam Centres Empanelment",
-   "url": "https://eoi.nta.gov.in/",
-   "source": "nta",
-   "source_name": "NTA",
-   "group": "NTA",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "5dd2488e6f5a3e7b",
    "title": "NOTICE TO THE CANDIDATES FOR PHYSICAL SCREENING TEST (PST) FOR THE VARIOUS POSTS AGAINST ADVT. NOS. 13/2024, 02/2026 and 04/2026 | 2026-11-19",
    "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a1-f2fb4f520008/publicNotice",
@@ -3489,28 +2785,6 @@
    "url": "https://ukssscrecruitment.in/",
    "source": "uk_ukssc",
    "source_name": "UKSSSC (Uttarakhand)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "5bab92615d895062",
-   "title": "Engineering Joint Entrance Examination - (Main)",
-   "url": "https://nta.ac.in/Engineeringexam",
-   "source": "nta",
-   "source_name": "NTA",
-   "group": "NTA",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "5b78c78d6e813f38",
-   "title": "{{'Recruitment_HM' | translate }}",
-   "url": "https://uppsc.up.nic.in/",
-   "source": "up_uppsc",
-   "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
@@ -3556,17 +2830,6 @@
    "source": "bihar_police",
    "source_name": "CSBC Bihar Police",
    "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "598c8b1e0dce3b3b",
-   "title": "Hotel Management Joint Entrance Examination (NCHM-JEE)",
-   "url": "https://exams.nta.nic.in/nchm-jee/",
-   "source": "nta",
-   "source_name": "NTA",
-   "group": "NTA",
    "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
@@ -3634,28 +2897,6 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "5521d1649c392fd0",
-   "title": "Schedule for Recruitment Tests and Interviews",
-   "url": "https://upsc.gov.in/recruitment-tests/schedule-for-recruitment-tests-and-interviews/",
-   "source": "upsc",
-   "source_name": "UPSC",
-   "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "52db7d5b8fb131ca",
-   "title": "Apply Online",
-   "url": "https://upsconline.nic.in",
-   "source": "upsc",
-   "source_name": "UPSC",
-   "group": "UPSC",
-   "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -3770,28 +3011,6 @@
    "seeded": true
   },
   {
-   "id": "4d6d13978b4d2886",
-   "title": "Circlewise Posts Notified",
-   "url": "https://indiapostgdsonline.cept.gov.in",
-   "source": "indiapost",
-   "source_name": "India Post GDS",
-   "group": "PSU",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "4bc2f8d692e4d32a",
-   "title": "Exam Prep Karo",
-   "url": "https://examprepkaro.nta.gov.in/login",
-   "source": "nta",
-   "source_name": "NTA",
-   "group": "NTA",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "4b5b1465f754338f",
    "title": "Advt. No. LPSC/03/2026 dated 26.09.2026 - Recruitment to the post of Scientist / Engineer 'SC' Read More",
    "url": "https://www.isro.gov.in/LPSCRecruitment14.html",
@@ -3821,17 +3040,6 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "answer_key",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "4a0fbd8fe88a925a",
-   "title": "{{'OnlineNotifications_HM' | translate }}",
-   "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
-   "source": "up_uppsc",
-   "source_name": "UPPSC (UP)",
-   "group": "State",
-   "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -3869,34 +3077,12 @@
    "seeded": true
   },
   {
-   "id": "48aec708d9b22e68",
-   "title": "Current Vacancies",
-   "url": "https://dsssb.delhi.gov.in/dsssb-vacancies",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "480ea97c99a93a73",
    "title": "पदनाम-वैयत्तिक सहायक,आशुलिपिक की चयन संस्तुति हेतु क्लिक करें(3rd List)(Advt 61/UKSSSC/2024)",
    "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261130943692816.pdf",
    "source": "uk_ukssc",
    "source_name": "UKSSSC (Uttarakhand)",
    "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "46db63f9626444b0",
-   "title": "Career(Advertisements)",
-   "url": "https://avnl.co.in/careers-vacancies",
-   "source": "ordnance",
-   "source_name": "Ordnance Factory / AVNL",
-   "group": "Defence",
    "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
@@ -4023,17 +3209,6 @@
    "seeded": true
   },
   {
-   "id": "3c6f8d0b8a770f1d",
-   "title": "Archived Vacancies",
-   "url": "https://dsssb.delhi.gov.in/dsssb/archived-vacancies",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "3c0adde37d6cc465",
    "title": "NOTICE REGARDING ADVT. NO. D-2/E-1/2024, ASSISTANT ARCHITECT, S-06/01 (PUBLIC WO..",
    "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagktt06NhTTxwivFUuvsdMCE",
@@ -4095,28 +3270,6 @@
    "source": "bihar_police",
    "source_name": "CSBC Bihar Police",
    "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "38d1fe461d43c6e4",
-   "title": "Report Performas for Exam Functionaries",
-   "url": "https://dsssb.delhi.gov.in/dsssb/report-performas-exam-functionaries",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "387ff2f59a48c566",
-   "title": "Acts, Rules and Notifications",
-   "url": "https://www.mha.gov.in/acts-policies",
-   "source": "capf",
-   "source_name": "CAPF / MHA",
-   "group": "Defence",
    "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
@@ -4243,28 +3396,6 @@
    "seeded": true
   },
   {
-   "id": "344a44a49cf1c1cb",
-   "title": "Descriptive Notification",
-   "url": "https://indiapostgdsonline.cept.gov.in",
-   "source": "indiapost",
-   "source_name": "India Post GDS",
-   "group": "PSU",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "343fab19ec9dfa2d",
-   "title": "e-admit Cardopen_in_new",
-   "url": "https://upsconline.nic.in/",
-   "source": "upsc",
-   "source_name": "UPSC",
-   "group": "UPSC",
-   "category": "admit_card",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "34354a089877d692",
    "title": "Important Notice: List of Centres according to Candidate's Roll Number for the exam scheduled on 4th October, 2020 for posts with Bihar Swabhiman Police Battalion.",
    "url": "https://csbc.bihar.gov.in/Advt/Notice-25-09-2020-01.pdf",
@@ -4272,17 +3403,6 @@
    "source_name": "CSBC Bihar Police",
    "group": "State",
    "category": "exam_date",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "33c8a4c47ae32e2a",
-   "title": "Examination Controller",
-   "url": "https://sssc.uk.gov.in/examination-controller/",
-   "source": "uk_ukssc",
-   "source_name": "UKSSSC (Uttarakhand)",
-   "group": "State",
-   "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -4397,28 +3517,6 @@
    "seeded": true
   },
   {
-   "id": "2a01e9d7dc6bb18d",
-   "title": "LINK FOR ONLINE APPLICATION REGISTRATION SYSTEM(OARS)",
-   "url": "https://dsssbonline.nic.in/",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "29ab60414956a996",
-   "title": "Scholarship Eligibility",
-   "url": "https://scholarships.gov.in/scholarshipEligibility",
-   "source": "nsp",
-   "source_name": "National Scholarship Portal",
-   "group": "Scholarship",
-   "category": "scholarship",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "2974d2bd6f2568a5",
    "title": "Advt. No. ISTRAC:02:2026 dated 27.06.2026 - The Computer Based Test (CBT) is scheduled on 25.09.2026.",
    "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
@@ -4452,17 +3550,6 @@
    "seeded": true
   },
   {
-   "id": "282645d0153ed028",
-   "title": "Result Details",
-   "url": "https://upsc.gov.in/recruitment-tests/result-details/",
-   "source": "upsc",
-   "source_name": "UPSC",
-   "group": "UPSC",
-   "category": "result",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "2803e4ce7cc09ba5",
    "title": "NOTICE REGARDING ADVT. NO. D-6/E-1/2025, FOOD SAFETY AND DRUG ADMINISTRATION UTT..",
    "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldpN1/ndg4XQJWpYXr4Ud3",
@@ -4492,17 +3579,6 @@
    "source_name": "CSBC Bihar Police",
    "group": "State",
    "category": "exam_date",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "26c8a31938c7565b",
-   "title": "LINK FOR ONLINE EXAM MOCK TEST",
-   "url": "https://www.digialm.com//OnlineAssessment/index.html?1258@@M37",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
-   "group": "State",
-   "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
@@ -4661,33 +3737,11 @@
    "seeded": true
   },
   {
-   "id": "1ce5197a4d9c10dc",
-   "title": "Today's Exam",
-   "url": "https://dsssb.delhi.gov.in/todays-exam",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
    "id": "1cd9426c7e3d47a9",
    "title": "Important Notice: Regarding the Correction Letter Related to the Notice Published on 25-04-2026 for Advt.No.-01/2025 for the Post of Constable in Bihar Police.",
    "url": "https://csbc.bihar.gov.in/Advt/Notice-01-2025-27-04-2026.pdf",
    "source": "bihar_police",
    "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "1c8a164e8b5888b5",
-   "title": "Exam Calender",
-   "url": "https://sssc.uk.gov.in/exam-calender/",
-   "source": "uk_ukssc",
-   "source_name": "UKSSSC (Uttarakhand)",
    "group": "State",
    "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
@@ -4930,17 +3984,6 @@
    "url": "https://csbc.bihar.gov.in/Advt/Notice-09-11-2018.pdf",
    "source": "bihar_police",
    "source_name": "CSBC Bihar Police",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "05590c86105ddcfc",
-   "title": "Apply Online",
-   "url": "https://dsssbonline.nic.in",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
    "group": "State",
    "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
