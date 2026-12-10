@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T09:47:39Z",
+ "generated_at": "2026-12-10T13:14:40Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,7 +48,29 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-10T09:47:39Z",
+   "first_seen": "2026-12-10T13:14:40Z",
+   "seeded": false
+  },
+  {
+   "id": "6ec9920933b3cfb0",
+   "title": "19 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO: D-6/E-1/2025,MEDICAL OFFICER COMMUNITY HEALTH (AYURVEDIC AND UNANI, S-09/06",
+   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdYJzrHu4vNjy",
+   "source": "up_uppsc",
+   "source_name": "UPPSC (UP)",
+   "group": "State",
+   "category": "admit_card",
+   "first_seen": "2026-12-10T13:14:40Z",
+   "seeded": false
+  },
+  {
+   "id": "62fbe90e9578a908",
+   "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO: D-6/E-1/2025..",
+   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXTix3EUgE4v",
+   "source": "up_uppsc",
+   "source_name": "UPPSC (UP)",
+   "group": "State",
+   "category": "admit_card",
+   "first_seen": "2026-12-10T13:14:40Z",
    "seeded": false
   },
   {
