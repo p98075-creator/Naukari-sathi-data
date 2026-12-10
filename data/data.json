@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T07:40:28Z",
+ "generated_at": "2026-12-10T09:47:39Z",
  "categories": [
   "job",
   "admit_card",
@@ -40,6 +40,28 @@
   "upsc_whatsnew"
  ],
  "items": [
+  {
+   "id": "d1eee3bed4c53d7b",
+   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Schedule of Interview for the post of Scientist Engineer 'SC' Computer Science Read More",
+   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "exam_date",
+   "first_seen": "2026-12-10T09:47:39Z",
+   "seeded": false
+  },
+  {
+   "id": "2ca33397ccbee9a6",
+   "title": "CLICK HERE TO DOWNLOAD EXAM DISTRICT SLIP FOR ADVT. NO.-D-2/E-1/2024, ASSISTANT ARCHITECT (PUBLIC WORKS DEPARTMENT)(SCREENING) EXAM-2024 DATED-17/12/2026....",
+   "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
+   "source": "up_uppsc",
+   "source_name": "UPPSC (UP)",
+   "group": "State",
+   "category": "job",
+   "first_seen": "2026-12-10T09:47:39Z",
+   "seeded": false
+  },
   {
    "id": "66653c21b3d19fac",
    "title": "LATEST NOTICE: उ०प्र० पुलिस में आरक्षी नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती-2026 के सम्बन्ध में सूचना / विज्ञप्ति",
@@ -851,17 +873,6 @@
    "source_name": "Ordnance Factory / AVNL",
    "group": "Defence",
    "category": "admit_card",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "f2fc28d01dbbbb0f",
-   "title": "LATEST NOTICE: उपनिरीक्षक नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती -2026 की विज्ञप्ति का प्रकाशन ।",
-   "url": "https://uppbpb.gov.in/FilesUploaded/Notice/1- Application Form Vigyapti Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
-   "source": "up_police",
-   "source_name": "UP Police Board",
-   "group": "State",
-   "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
