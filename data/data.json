@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T13:14:40Z",
+ "generated_at": "2026-12-11T02:57:53Z",
  "categories": [
   "job",
   "admit_card",
@@ -42,13 +42,46 @@
  "items": [
   {
    "id": "d1eee3bed4c53d7b",
-   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Schedule of Interview for the post of Scientist Engineer 'SC' Computer Science Read More",
+   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Schedule of Interview for the post of Scientist Engineer 'SC' Mechanical Read More",
    "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
    "source": "isro",
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-10T13:14:40Z",
+   "first_seen": "2026-12-11T02:57:53Z",
+   "seeded": false
+  },
+  {
+   "id": "96d33e1b9a1653a9",
+   "title": "APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)",
+   "url": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-35/apply",
+   "source": "sbi",
+   "source_name": "SBI Careers",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-11T02:57:53Z",
+   "seeded": false
+  },
+  {
+   "id": "46976232bcea212a",
+   "title": "DOWNLOAD CALL LETTER FOR INTERVIEW",
+   "url": "http://ibpsreg.ibps.in/sbiscojun26/intclea_dece26/login.php?appid=7cf0b1f5e3a4635ac910a7b9a527d739",
+   "source": "sbi",
+   "source_name": "SBI Careers",
+   "group": "Banking",
+   "category": "admit_card",
+   "first_seen": "2026-12-11T02:57:53Z",
+   "seeded": false
+  },
+  {
+   "id": "3143ee797c503c5d",
+   "title": "APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)",
+   "url": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-33/apply",
+   "source": "sbi",
+   "source_name": "SBI Careers",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-11T02:57:53Z",
    "seeded": false
   },
   {
