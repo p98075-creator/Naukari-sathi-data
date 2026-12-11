@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T06:20:11Z",
+ "generated_at": "2026-12-11T13:17:24Z",
  "categories": [
   "job",
   "admit_card",
@@ -41,6 +41,39 @@
  ],
  "items": [
   {
+   "id": "f025e373194f44b7",
+   "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2026..",
+   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdT0mxBhStGXU",
+   "source": "up_uppsc",
+   "source_name": "UPPSC (UP)",
+   "group": "State",
+   "category": "admit_card",
+   "first_seen": "2026-12-11T13:17:24Z",
+   "seeded": false
+  },
+  {
+   "id": "e2bf7dd72e3ad527",
+   "title": "19 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2026, MEDICAL OFFICER COMMUNITY HEALTH (AYURVEDIC AND UNANI) (SCREENING) .....",
+   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdYJzrHu4vNjy",
+   "source": "up_uppsc",
+   "source_name": "UPPSC (UP)",
+   "group": "State",
+   "category": "admit_card",
+   "first_seen": "2026-12-11T13:17:24Z",
+   "seeded": false
+  },
+  {
+   "id": "e159170888e4ed37",
+   "title": "Result Status of Online Preliminary Examination for CRP-RRBs-XV-Officer Scale-I",
+   "url": "http://ibpsreg.ibps.in/rrbxvaug26/resopcla_dec26/login.php?appid=6755cebf3df3eeb9aeb3ee39c0173a02",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "result",
+   "first_seen": "2026-12-11T13:17:24Z",
+   "seeded": false
+  },
+  {
    "id": "d1eee3bed4c53d7b",
    "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Schedule of Interview for the post of Scientist Engineer 'SC' Mechanical Read More",
    "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
@@ -48,7 +81,51 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-11T06:20:11Z",
+   "first_seen": "2026-12-11T13:17:24Z",
+   "seeded": false
+  },
+  {
+   "id": "80880aa380805b2f",
+   "title": "20 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2026, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025, DATED:-20/12/20.....",
+   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdSKBHxcde6Zz",
+   "source": "up_uppsc",
+   "source_name": "UPPSC (UP)",
+   "group": "State",
+   "category": "admit_card",
+   "first_seen": "2026-12-11T13:17:24Z",
+   "seeded": false
+  },
+  {
+   "id": "6b1e1275b8dc1e1c",
+   "title": "CLICK HERE TO DOWNLOAD EXAM DISTRICT SLIP FOR ADVT. NO.-D-6/E-1/2026, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025, DATED-20/12/2026....",
+   "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
+   "source": "up_uppsc",
+   "source_name": "UPPSC (UP)",
+   "group": "State",
+   "category": "job",
+   "first_seen": "2026-12-11T13:17:24Z",
+   "seeded": false
+  },
+  {
+   "id": "1821ab97870db7c0",
+   "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2026..",
+   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXTix3EUgE4v",
+   "source": "up_uppsc",
+   "source_name": "UPPSC (UP)",
+   "group": "State",
+   "category": "admit_card",
+   "first_seen": "2026-12-11T13:17:24Z",
+   "seeded": false
+  },
+  {
+   "id": "016174adee3fec76",
+   "title": "मा० उच्च न्यायालय नैनीताल,उत्तराखण्ड के अंतर्गत पदनाम-कनिष्ठ सहायक/आशुलिपिक ग्रेड-1(सिविल न्यायालय/कुटुंब न्यायालय) के प्रवेश पत्र(Admit Card) से सम्बंधित विज्ञप्ति",
+   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612111233926644.pdf",
+   "source": "uk_ukssc",
+   "source_name": "UKSSSC (Uttarakhand)",
+   "group": "State",
+   "category": "admit_card",
+   "first_seen": "2026-12-11T13:17:24Z",
    "seeded": false
   },
   {
