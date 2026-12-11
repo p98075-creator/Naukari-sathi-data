@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T02:57:53Z",
+ "generated_at": "2026-12-11T06:20:11Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,7 +48,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-11T02:57:53Z",
+   "first_seen": "2026-12-11T06:20:11Z",
+   "seeded": false
+  },
+  {
+   "id": "820c8d0fa2ee8625",
+   "title": "Admit Card link for the exam scheduled from 14th & 15th Dec 2026",
+   "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/103744/IpnEbV4cM7m9V2De6q/login.html",
+   "source": "delhi_dsssb",
+   "source_name": "DSSSB (Delhi)",
+   "group": "State",
+   "category": "admit_card",
+   "first_seen": "2026-12-11T06:20:11Z",
    "seeded": false
   },
   {
