@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T13:17:24Z",
+ "generated_at": "2026-12-11T15:07:26Z",
  "categories": [
   "job",
   "admit_card",
@@ -41,20 +41,42 @@
  ],
  "items": [
   {
-   "id": "f025e373194f44b7",
-   "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2026..",
-   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdT0mxBhStGXU",
+   "id": "e2bf7dd72e3ad527",
+   "title": "19 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2026, MEDICAL OFFICER COMMUNITY HEALTH (AYURVEDIC AND UNANI) (SCREENING) .....",
+   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdYJzrHu4vNjy",
    "source": "up_uppsc",
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-11T13:17:24Z",
+   "first_seen": "2026-12-11T15:07:26Z",
    "seeded": false
   },
   {
-   "id": "e2bf7dd72e3ad527",
-   "title": "19 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2026, MEDICAL OFFICER COMMUNITY HEALTH (AYURVEDIC AND UNANI) (SCREENING) .....",
-   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdYJzrHu4vNjy",
+   "id": "d1eee3bed4c53d7b",
+   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Schedule of Interview for the post of Scientist Engineer 'SC' Mechanical Read More",
+   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "exam_date",
+   "first_seen": "2026-12-11T15:07:26Z",
+   "seeded": false
+  },
+  {
+   "id": "05a801d93cd5d1f2",
+   "title": "NOTICE TO THE CANDIDATES FOR PROVISIONAL PHYSICAL MEASUREMENT TEST (PMT) FOR THE POST OF FOREST GUARD AGAINST ADVERTISEMENT NO. 04/2026 OF FOREST DEPARTMENT",
+   "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-65909ded0025/result",
+   "source": "haryana_hssc",
+   "source_name": "HSSC (Haryana)",
+   "group": "State",
+   "category": "job",
+   "first_seen": "2026-12-11T15:07:26Z",
+   "seeded": false
+  },
+  {
+   "id": "f025e373194f44b7",
+   "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2026..",
+   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdT0mxBhStGXU",
    "source": "up_uppsc",
    "source_name": "UPPSC (UP)",
    "group": "State",
@@ -70,17 +92,6 @@
    "source_name": "IBPS",
    "group": "Banking",
    "category": "result",
-   "first_seen": "2026-12-11T13:17:24Z",
-   "seeded": false
-  },
-  {
-   "id": "d1eee3bed4c53d7b",
-   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Schedule of Interview for the post of Scientist Engineer 'SC' Mechanical Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "exam_date",
    "first_seen": "2026-12-11T13:17:24Z",
    "seeded": false
   },
@@ -181,28 +192,6 @@
    "group": "State",
    "category": "admit_card",
    "first_seen": "2026-12-10T13:14:40Z",
-   "seeded": false
-  },
-  {
-   "id": "62fbe90e9578a908",
-   "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO: D-6/E-1/2025..",
-   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXTix3EUgE4v",
-   "source": "up_uppsc",
-   "source_name": "UPPSC (UP)",
-   "group": "State",
-   "category": "admit_card",
-   "first_seen": "2026-12-10T13:14:40Z",
-   "seeded": false
-  },
-  {
-   "id": "2ca33397ccbee9a6",
-   "title": "CLICK HERE TO DOWNLOAD EXAM DISTRICT SLIP FOR ADVT. NO.-D-2/E-1/2024, ASSISTANT ARCHITECT (PUBLIC WORKS DEPARTMENT)(SCREENING) EXAM-2024 DATED-17/12/2026....",
-   "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
-   "source": "up_uppsc",
-   "source_name": "UPPSC (UP)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-10T09:47:39Z",
    "seeded": false
   },
   {
