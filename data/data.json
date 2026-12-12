@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T15:07:26Z",
+ "generated_at": "2026-12-12T13:12:30Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,7 +48,7 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-11T15:07:26Z",
+   "first_seen": "2026-12-12T13:12:30Z",
    "seeded": false
   },
   {
@@ -59,7 +59,29 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-11T15:07:26Z",
+   "first_seen": "2026-12-12T13:12:30Z",
+   "seeded": false
+  },
+  {
+   "id": "ccbf46c9b062a71d",
+   "title": "NOTICE REGARDING ANSWER KEY FOR ADVT. NO. A-1/E-1/2026, COMBINED STATE / UPPER S..",
+   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdZ7bJ9EmQn9n",
+   "source": "up_uppsc",
+   "source_name": "UPPSC (UP)",
+   "group": "State",
+   "category": "answer_key",
+   "first_seen": "2026-12-12T13:12:30Z",
+   "seeded": false
+  },
+  {
+   "id": "041c88597e4d4f73",
+   "title": "Interview Call Letter for CRP-SPL-XVI",
+   "url": "http://ibpsreg.ibps.in/crpspxvimy26/intgcla_nove26/login.php?appid=48a41c41efd3752f87b2b53ff54c3f50",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "admit_card",
+   "first_seen": "2026-12-12T13:12:30Z",
    "seeded": false
   },
   {
