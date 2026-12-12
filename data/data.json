@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-12T13:12:30Z",
+ "generated_at": "2026-12-12T19:59:34Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,7 +48,7 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-12T13:12:30Z",
+   "first_seen": "2026-12-12T19:59:34Z",
    "seeded": false
   },
   {
@@ -59,7 +59,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-12T13:12:30Z",
+   "first_seen": "2026-12-12T19:59:34Z",
+   "seeded": false
+  },
+  {
+   "id": "9df35566e5e2f438",
+   "title": "Amendment of RRs for Group C Posts",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/may/doc2025529559801.pdf",
+   "source": "pib",
+   "source_name": "PIB (Press Info Bureau)",
+   "group": "General",
+   "category": "job",
+   "first_seen": "2026-12-12T19:59:34Z",
    "seeded": false
   },
   {
