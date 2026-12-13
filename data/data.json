@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-12T19:59:34Z",
+ "generated_at": "2026-12-13T06:17:20Z",
  "categories": [
   "job",
   "admit_card",
@@ -41,6 +41,17 @@
  ],
  "items": [
   {
+   "id": "f0e78693a1aa9373",
+   "title": "प्रधानमंत्री की कनाडा यात्रा : परिणामों की सूची",
+   "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2348977",
+   "source": "pib",
+   "source_name": "PIB (Press Info Bureau)",
+   "group": "General",
+   "category": "result",
+   "first_seen": "2026-12-13T06:17:20Z",
+   "seeded": false
+  },
+  {
    "id": "e2bf7dd72e3ad527",
    "title": "19 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2026, MEDICAL OFFICER COMMUNITY HEALTH (AYURVEDIC AND UNANI) (SCREENING) .....",
    "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdYJzrHu4vNjy",
@@ -48,7 +59,7 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-12T19:59:34Z",
+   "first_seen": "2026-12-13T06:17:20Z",
    "seeded": false
   },
   {
@@ -59,7 +70,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-12T19:59:34Z",
+   "first_seen": "2026-12-13T06:17:20Z",
    "seeded": false
   },
   {
