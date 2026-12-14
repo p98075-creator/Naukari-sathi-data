@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T09:45:16Z",
+ "generated_at": "2026-12-14T13:40:28Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,7 +48,7 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-14T09:45:16Z",
+   "first_seen": "2026-12-14T13:40:28Z",
    "seeded": false
   },
   {
@@ -59,7 +59,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "answer_key",
-   "first_seen": "2026-12-14T09:45:16Z",
+   "first_seen": "2026-12-14T13:40:28Z",
+   "seeded": false
+  },
+  {
+   "id": "59d3801954168bfd",
+   "title": "मा० उच्च न्यायालय नैनीताल,उत्तराखण्ड के अंतर्गत पदनाम-कनिष्ठ सहायक/आशुलिपिक ग्रेड-1(सिविल न्यायालय/कुटुंब न्यायालय) के प्रवेश पत्र(Admit Card) डाउनलोड करने",
+   "url": "https://admitcard.ukssscrecruitment.in/Home/AdmitCard/index/78",
+   "source": "uk_ukssc",
+   "source_name": "UKSSSC (Uttarakhand)",
+   "group": "State",
+   "category": "admit_card",
+   "first_seen": "2026-12-14T13:40:28Z",
    "seeded": false
   },
   {
