@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T04:57:58Z",
+ "generated_at": "2026-12-14T09:45:16Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,18 +48,29 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-14T04:57:58Z",
+   "first_seen": "2026-12-14T09:45:16Z",
    "seeded": false
   },
   {
-   "id": "d1eee3bed4c53d7b",
-   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Schedule of Interview for the post of Scientist Engineer 'SC' Mechanical Read More",
+   "id": "77b7827e6313ff3d",
+   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Final/Revised Response Sheets for the CBT Held on 29-10-2026 for Scientist/Engineers 'SC' (EMC) and Redressal of Objections Received Read More",
    "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
    "source": "isro",
    "source_name": "ISRO",
    "group": "Science",
-   "category": "exam_date",
-   "first_seen": "2026-12-14T04:57:58Z",
+   "category": "answer_key",
+   "first_seen": "2026-12-14T09:45:16Z",
+   "seeded": false
+  },
+  {
+   "id": "1084c9aaf9c72148",
+   "title": "भारत सरकार में विभिन्न पदों पर सीधी भर्ती",
+   "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2349308",
+   "source": "pib",
+   "source_name": "PIB (Press Info Bureau)",
+   "group": "General",
+   "category": "job",
+   "first_seen": "2026-12-14T09:45:16Z",
    "seeded": false
   },
   {
