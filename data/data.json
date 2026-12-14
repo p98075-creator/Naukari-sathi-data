@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T03:09:30Z",
+ "generated_at": "2026-12-14T04:57:58Z",
  "categories": [
   "job",
   "admit_card",
@@ -41,17 +41,6 @@
  ],
  "items": [
   {
-   "id": "fc8003614b7dd6ee",
-   "title": "Advertisement for filling up one post of Assistant Advisor (Information Technology) on deputation basis in NDMA.",
-   "url": "https://www.mha.gov.in/files/vacancies_documents/VacancyAsst_11122026.pdf",
-   "source": "capf",
-   "source_name": "CAPF / MHA",
-   "group": "Defence",
-   "category": "job",
-   "first_seen": "2026-12-14T03:09:30Z",
-   "seeded": false
-  },
-  {
    "id": "e2bf7dd72e3ad527",
    "title": "19 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2026, MEDICAL OFFICER COMMUNITY HEALTH (AYURVEDIC AND UNANI) (SCREENING) .....",
    "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdYJzrHu4vNjy",
@@ -59,7 +48,7 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-14T03:09:30Z",
+   "first_seen": "2026-12-14T04:57:58Z",
    "seeded": false
   },
   {
@@ -70,6 +59,17 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
+   "first_seen": "2026-12-14T04:57:58Z",
+   "seeded": false
+  },
+  {
+   "id": "fc8003614b7dd6ee",
+   "title": "Advertisement for filling up one post of Assistant Advisor (Information Technology) on deputation basis in NDMA.",
+   "url": "https://www.mha.gov.in/files/vacancies_documents/VacancyAsst_11122026.pdf",
+   "source": "capf",
+   "source_name": "CAPF / MHA",
+   "group": "Defence",
+   "category": "job",
    "first_seen": "2026-12-14T03:09:30Z",
    "seeded": false
   },
