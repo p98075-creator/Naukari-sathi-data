@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-13T08:32:22Z",
+ "generated_at": "2026-12-14T03:09:30Z",
  "categories": [
   "job",
   "admit_card",
@@ -41,6 +41,17 @@
  ],
  "items": [
   {
+   "id": "fc8003614b7dd6ee",
+   "title": "Advertisement for filling up one post of Assistant Advisor (Information Technology) on deputation basis in NDMA.",
+   "url": "https://www.mha.gov.in/files/vacancies_documents/VacancyAsst_11122026.pdf",
+   "source": "capf",
+   "source_name": "CAPF / MHA",
+   "group": "Defence",
+   "category": "job",
+   "first_seen": "2026-12-14T03:09:30Z",
+   "seeded": false
+  },
+  {
    "id": "e2bf7dd72e3ad527",
    "title": "19 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2026, MEDICAL OFFICER COMMUNITY HEALTH (AYURVEDIC AND UNANI) (SCREENING) .....",
    "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdYJzrHu4vNjy",
@@ -48,7 +59,7 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-13T08:32:22Z",
+   "first_seen": "2026-12-14T03:09:30Z",
    "seeded": false
   },
   {
@@ -59,7 +70,40 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-13T08:32:22Z",
+   "first_seen": "2026-12-14T03:09:30Z",
+   "seeded": false
+  },
+  {
+   "id": "50440c07791a3004",
+   "title": "Appointment to the Post of Member (Planning & Development) of the Land Ports Authority of India (LPAI) on Deputation Basis - Inviting Applications-reg.",
+   "url": "https://www.mha.gov.in/files/vacancies_documents/lpaiVacancyPD_10122026.pdf",
+   "source": "capf",
+   "source_name": "CAPF / MHA",
+   "group": "Defence",
+   "category": "job",
+   "first_seen": "2026-12-14T03:09:30Z",
+   "seeded": false
+  },
+  {
+   "id": "4b369510175f1f02",
+   "title": "Advertisement for filling up one post of Duty Officer (Operations Centre) on deputation basis in National Disaster Management Authority (NDMA).",
+   "url": "https://www.mha.gov.in/files/vacancies_documents/Vacancy_NDMA_09122026.pdf",
+   "source": "capf",
+   "source_name": "CAPF / MHA",
+   "group": "Defence",
+   "category": "job",
+   "first_seen": "2026-12-14T03:09:30Z",
+   "seeded": false
+  },
+  {
+   "id": "2cc58f80829303bd",
+   "title": "Appointment to the Post of Member (Finance) of the Land Ports Authority of India (LPAI) on Deputation Basis – Inviting Applications- reg",
+   "url": "https://www.mha.gov.in/files/vacancies_documents/LPAIFinanace_10122026.pdf",
+   "source": "capf",
+   "source_name": "CAPF / MHA",
+   "group": "Defence",
+   "category": "job",
+   "first_seen": "2026-12-14T03:09:30Z",
    "seeded": false
   },
   {
