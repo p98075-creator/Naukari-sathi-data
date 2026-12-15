@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-15T13:52:07Z",
+ "generated_at": "2026-12-15T15:29:40Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,7 +48,7 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-15T13:52:07Z",
+   "first_seen": "2026-12-15T15:29:40Z",
    "seeded": false
   },
   {
@@ -59,7 +59,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "answer_key",
-   "first_seen": "2026-12-15T13:52:07Z",
+   "first_seen": "2026-12-15T15:29:40Z",
+   "seeded": false
+  },
+  {
+   "id": "0c258180a9e05a63",
+   "title": "NOTICE TO THE CANDIDATES FOR PHYSICAL MEASUREMENT TEST (PMT) FOR VARIOUS POSTS AGAINST ADVERTISEMENT NO. 01/2026, CATEGORY NO. 01, 02 AND 03 OF POLICE DEPARTMENT, HARYANA",
+   "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-7a0502250030/result",
+   "source": "haryana_hssc",
+   "source_name": "HSSC (Haryana)",
+   "group": "State",
+   "category": "job",
+   "first_seen": "2026-12-15T15:29:40Z",
    "seeded": false
   },
   {
