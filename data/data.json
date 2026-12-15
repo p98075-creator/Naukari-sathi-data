@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-15T08:47:24Z",
+ "generated_at": "2026-12-15T10:35:17Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,7 +48,7 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-15T08:47:24Z",
+   "first_seen": "2026-12-15T10:35:17Z",
    "seeded": false
   },
   {
@@ -59,7 +59,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "answer_key",
-   "first_seen": "2026-12-15T08:47:24Z",
+   "first_seen": "2026-12-15T10:35:17Z",
+   "seeded": false
+  },
+  {
+   "id": "2aabe235bef81fac",
+   "title": "PUBLIC NOTICE TO THE MALE ABSENTEE CANDIDATES FOR PHYSICAL MEASUREMENT TEST (PMT) FOR THE POST OF FOREST GUARD OF FOREST DEPARTMENT AGAINST ADVT. NO. 04/2026 | 2026-12-15",
+   "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-792461460028/publicNotice",
+   "source": "haryana_hssc",
+   "source_name": "HSSC (Haryana)",
+   "group": "State",
+   "category": "job",
+   "first_seen": "2026-12-15T10:35:17Z",
    "seeded": false
   },
   {
@@ -214,17 +225,6 @@
    "group": "State",
    "category": "job",
    "first_seen": "2026-12-11T15:07:26Z",
-   "seeded": false
-  },
-  {
-   "id": "f025e373194f44b7",
-   "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2026..",
-   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdT0mxBhStGXU",
-   "source": "up_uppsc",
-   "source_name": "UPPSC (UP)",
-   "group": "State",
-   "category": "admit_card",
-   "first_seen": "2026-12-11T13:17:24Z",
    "seeded": false
   },
   {
