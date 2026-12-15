@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-15T10:35:17Z",
+ "generated_at": "2026-12-15T12:08:57Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,7 +48,18 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-15T10:35:17Z",
+   "first_seen": "2026-12-15T12:08:57Z",
+   "seeded": false
+  },
+  {
+   "id": "9b08c2051a270c3f",
+   "title": "PUBLIC NOTICE TO THE MALE ABSENTEE CANDIDATES FOR PHYSICAL MEASUREMENT TEST (PMT) FOR THE POST OF FOREST GUARD OF FOREST DEPARTMENT AGAINST ADVT. NO. 04/2026 | 2026-12-15",
+   "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-7997e56a002c/publicNotice",
+   "source": "haryana_hssc",
+   "source_name": "HSSC (Haryana)",
+   "group": "State",
+   "category": "job",
+   "first_seen": "2026-12-15T12:08:57Z",
    "seeded": false
   },
   {
@@ -59,7 +70,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "answer_key",
-   "first_seen": "2026-12-15T10:35:17Z",
+   "first_seen": "2026-12-15T12:08:57Z",
+   "seeded": false
+  },
+  {
+   "id": "3aacda033f6694f1",
+   "title": "Advt No. NESAC/RMT-TEMP/WI-03/2026 Dated: 15.12.2026: Recruitment to the temporary positions of Project Scientist-C, Research Scientist, Junior Research Fellow, Project Assocaite-II and Project Associate-I. Read More",
+   "url": "https://www.isro.gov.in/NESACRecruitment25.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "job",
+   "first_seen": "2026-12-15T12:08:57Z",
    "seeded": false
   },
   {
