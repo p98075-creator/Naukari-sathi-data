@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-15T12:08:57Z",
+ "generated_at": "2026-12-15T13:52:07Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,18 +48,7 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-15T12:08:57Z",
-   "seeded": false
-  },
-  {
-   "id": "9b08c2051a270c3f",
-   "title": "PUBLIC NOTICE TO THE MALE ABSENTEE CANDIDATES FOR PHYSICAL MEASUREMENT TEST (PMT) FOR THE POST OF FOREST GUARD OF FOREST DEPARTMENT AGAINST ADVT. NO. 04/2026 | 2026-12-15",
-   "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-7997e56a002c/publicNotice",
-   "source": "haryana_hssc",
-   "source_name": "HSSC (Haryana)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-15T12:08:57Z",
+   "first_seen": "2026-12-15T13:52:07Z",
    "seeded": false
   },
   {
@@ -70,6 +59,17 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "answer_key",
+   "first_seen": "2026-12-15T13:52:07Z",
+   "seeded": false
+  },
+  {
+   "id": "9b08c2051a270c3f",
+   "title": "PUBLIC NOTICE TO THE MALE ABSENTEE CANDIDATES FOR PHYSICAL MEASUREMENT TEST (PMT) FOR THE POST OF FOREST GUARD OF FOREST DEPARTMENT AGAINST ADVT. NO. 04/2026 | 2026-12-15",
+   "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-7997e56a002c/publicNotice",
+   "source": "haryana_hssc",
+   "source_name": "HSSC (Haryana)",
+   "group": "State",
+   "category": "job",
    "first_seen": "2026-12-15T12:08:57Z",
    "seeded": false
   },
