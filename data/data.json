@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T13:40:28Z",
+ "generated_at": "2026-12-15T06:30:43Z",
  "categories": [
   "job",
   "admit_card",
@@ -41,14 +41,25 @@
  ],
  "items": [
   {
+   "id": "ec86a20b7e3acb2a",
+   "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025..",
+   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXTix3EUgE4v",
+   "source": "up_uppsc",
+   "source_name": "UPPSC (UP)",
+   "group": "State",
+   "category": "admit_card",
+   "first_seen": "2026-12-15T06:30:43Z",
+   "seeded": false
+  },
+  {
    "id": "e2bf7dd72e3ad527",
-   "title": "19 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2026, MEDICAL OFFICER COMMUNITY HEALTH (AYURVEDIC AND UNANI) (SCREENING) .....",
+   "title": "19 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025, MEDICAL OFFICER COMMUNITY HEALTH (AYURVEDIC AND UNANI) (SCREENING) .....",
    "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdYJzrHu4vNjy",
    "source": "up_uppsc",
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-14T13:40:28Z",
+   "first_seen": "2026-12-15T06:30:43Z",
    "seeded": false
   },
   {
@@ -59,7 +70,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "answer_key",
-   "first_seen": "2026-12-14T13:40:28Z",
+   "first_seen": "2026-12-15T06:30:43Z",
+   "seeded": false
+  },
+  {
+   "id": "5541efa0f15dd2eb",
+   "title": "CLICK HERE TO DOWNLOAD EXAM DISTRICT SLIP FOR ADVT. NO.-D-6/E-1/2025, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025, DATED-20/12/2026....",
+   "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
+   "source": "up_uppsc",
+   "source_name": "UPPSC (UP)",
+   "group": "State",
+   "category": "job",
+   "first_seen": "2026-12-15T06:30:43Z",
    "seeded": false
   },
   {
