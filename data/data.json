@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-16T13:13:18Z",
+ "generated_at": "2026-12-16T14:57:57Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,7 +48,18 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-16T13:13:18Z",
+   "first_seen": "2026-12-16T14:57:57Z",
+   "seeded": false
+  },
+  {
+   "id": "8c681ad831793434",
+   "title": "Download e-Admit card for the Posts code 813/24 for Driving Skill Test",
+   "url": "https://dsssbonline.nic.in/AdmitCardEntry.aspx",
+   "source": "delhi_dsssb",
+   "source_name": "DSSSB (Delhi)",
+   "group": "State",
+   "category": "admit_card",
+   "first_seen": "2026-12-16T14:57:57Z",
    "seeded": false
   },
   {
@@ -59,7 +70,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "answer_key",
-   "first_seen": "2026-12-16T13:13:18Z",
+   "first_seen": "2026-12-16T14:57:57Z",
    "seeded": false
   },
   {
