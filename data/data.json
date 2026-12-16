@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-16T07:31:54Z",
+ "generated_at": "2026-12-16T08:35:03Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,18 +48,7 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-16T07:31:54Z",
-   "seeded": false
-  },
-  {
-   "id": "c6ae2d0b39721cdb",
-   "title": "Download e-Admit card for the Posts code 813/24 for Second Tier PET/Skill Test",
-   "url": "https://dsssbonline.nic.in/AdmitCardEntry.aspx",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
-   "group": "State",
-   "category": "admit_card",
-   "first_seen": "2026-12-16T07:31:54Z",
+   "first_seen": "2026-12-16T08:35:03Z",
    "seeded": false
   },
   {
@@ -70,6 +59,17 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "answer_key",
+   "first_seen": "2026-12-16T08:35:03Z",
+   "seeded": false
+  },
+  {
+   "id": "c6ae2d0b39721cdb",
+   "title": "Download e-Admit card for the Posts code 813/24 for Second Tier PET/Skill Test",
+   "url": "https://dsssbonline.nic.in/AdmitCardEntry.aspx",
+   "source": "delhi_dsssb",
+   "source_name": "DSSSB (Delhi)",
+   "group": "State",
+   "category": "admit_card",
    "first_seen": "2026-12-16T07:31:54Z",
    "seeded": false
   },
