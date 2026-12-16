@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-16T08:35:03Z",
+ "generated_at": "2026-12-16T12:13:15Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,7 +48,18 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-16T08:35:03Z",
+   "first_seen": "2026-12-16T12:13:15Z",
+   "seeded": false
+  },
+  {
+   "id": "c6495a7a8ca9faad",
+   "title": "पदनाम-सचिवालय रक्षक(Advt No.-84) के रिक्त पदों के संशोधित विज्ञप्ति",
+   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612161817547785.pdf",
+   "source": "uk_ukssc",
+   "source_name": "UKSSSC (Uttarakhand)",
+   "group": "State",
+   "category": "job",
+   "first_seen": "2026-12-16T12:13:15Z",
    "seeded": false
   },
   {
@@ -59,7 +70,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "answer_key",
-   "first_seen": "2026-12-16T08:35:03Z",
+   "first_seen": "2026-12-16T12:13:15Z",
+   "seeded": false
+  },
+  {
+   "id": "44a59fd98bbab545",
+   "title": "View Exam DetailsCBI (DSP) LDCE, 2027Examination Notice No. NADate of Commencement of Examination27 Feb 2027Last date for submission of Application5 Jan 2027, 06:00 PM",
+   "url": "https://www.upsc.gov.in/active-examinations/cbi-dsp-ldce-3/",
+   "source": "upsc_active",
+   "source_name": "UPSC Active Exams",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-16T12:13:15Z",
    "seeded": false
   },
   {
