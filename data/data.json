@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T20:15:23Z",
+ "generated_at": "2026-12-17T20:55:43Z",
  "categories": [
   "job",
   "admit_card",
@@ -41,6 +41,17 @@
  ],
  "items": [
   {
+   "id": "e2bf7dd72e3ad527",
+   "title": "19 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025, MEDICAL OFFICER COMMUNITY HEALTH (AYURVEDIC AND UNANI) (SCREENING) .....",
+   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdYJzrHu4vNjy",
+   "source": "up_uppsc",
+   "source_name": "UPPSC (UP)",
+   "group": "State",
+   "category": "admit_card",
+   "first_seen": "2026-12-17T20:55:43Z",
+   "seeded": false
+  },
+  {
    "id": "b781fd1696616aab",
    "title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
    "url": "https://www.isro.gov.in/DOSRecruitment10.html",
@@ -48,7 +59,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-17T20:15:23Z",
+   "first_seen": "2026-12-17T20:55:43Z",
    "seeded": false
   },
   {
@@ -59,7 +70,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-17T20:15:23Z",
+   "first_seen": "2026-12-17T20:55:43Z",
    "seeded": false
   },
   {
@@ -70,7 +81,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-17T20:15:23Z",
+   "first_seen": "2026-12-17T20:55:43Z",
    "seeded": false
   },
   {
@@ -81,7 +92,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-17T20:15:23Z",
+   "first_seen": "2026-12-17T20:55:43Z",
    "seeded": false
   },
   {
