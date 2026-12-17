@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T13:00:00Z",
+ "generated_at": "2026-12-17T13:55:53Z",
  "categories": [
   "job",
   "admit_card",
@@ -41,6 +41,17 @@
  ],
  "items": [
   {
+   "id": "f66f15f9e18a2f7e",
+   "title": "Result Status of Online Preliminary Examination for CRP-CSA-XVI",
+   "url": "http://ibpsreg.ibps.in/csaxvijul26/opresta_decr26/login.php?appid=de18468dfe13a1be466a9b57ee91ea3d",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "result",
+   "first_seen": "2026-12-17T13:55:53Z",
+   "seeded": false
+  },
+  {
    "id": "e2bf7dd72e3ad527",
    "title": "19 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025, MEDICAL OFFICER COMMUNITY HEALTH (AYURVEDIC AND UNANI) (SCREENING) .....",
    "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdYJzrHu4vNjy",
@@ -48,7 +59,7 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-17T13:00:00Z",
+   "first_seen": "2026-12-17T13:55:53Z",
    "seeded": false
   },
   {
@@ -59,7 +70,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-17T13:00:00Z",
+   "first_seen": "2026-12-17T13:55:53Z",
    "seeded": false
   },
   {
@@ -70,7 +81,51 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-17T13:00:00Z",
+   "first_seen": "2026-12-17T13:55:53Z",
+   "seeded": false
+  },
+  {
+   "id": "97c92e646a4e9a63",
+   "title": "Online Exam Call Letter for CRP-RRBs-XV-Officer Scale-I, II & III",
+   "url": "https://www.ibps.in/index.php/rural-bank-xv/",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "admit_card",
+   "first_seen": "2026-12-17T13:55:53Z",
+   "seeded": false
+  },
+  {
+   "id": "60a4e6b505ceefdf",
+   "title": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/nseclnove26/",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-17T13:55:53Z",
+   "seeded": false
+  },
+  {
+   "id": "559f5c250da5b615",
+   "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/crnssbloct26/",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-17T13:55:53Z",
+   "seeded": false
+  },
+  {
+   "id": "4732c66111e774aa",
+   "title": "Scores of Online Main Examination for CRP-SPL-XVI",
+   "url": "https://www.ibps.in/index.php/specialist-officers-xvi/",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-17T13:55:53Z",
    "seeded": false
   },
   {
@@ -81,7 +136,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-17T13:00:00Z",
+   "first_seen": "2026-12-17T13:55:53Z",
    "seeded": false
   },
   {
@@ -92,7 +147,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-17T13:00:00Z",
+   "first_seen": "2026-12-17T13:55:53Z",
    "seeded": false
   },
   {
