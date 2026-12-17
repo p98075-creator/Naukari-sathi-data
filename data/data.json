@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-16T15:37:30Z",
+ "generated_at": "2026-12-17T04:36:32Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,7 +48,7 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-16T15:37:30Z",
+   "first_seen": "2026-12-17T04:36:32Z",
    "seeded": false
   },
   {
@@ -59,7 +59,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "answer_key",
-   "first_seen": "2026-12-16T15:37:30Z",
+   "first_seen": "2026-12-17T04:36:32Z",
+   "seeded": false
+  },
+  {
+   "id": "201d151ad79413cd",
+   "title": "प्रधानमंत्री श्री नरेन्द्र मोदी की ब्रुसेल्स (यूरोपीय संघ) दौरे के परिणामों की सूची",
+   "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350750",
+   "source": "pib",
+   "source_name": "PIB (Press Info Bureau)",
+   "group": "General",
+   "category": "result",
+   "first_seen": "2026-12-17T04:36:32Z",
    "seeded": false
   },
   {
