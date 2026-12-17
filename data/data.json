@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T08:07:37Z",
+ "generated_at": "2026-12-17T08:58:55Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,18 +48,7 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-17T08:07:37Z",
-   "seeded": false
-  },
-  {
-   "id": "d16dd3490eafe9b9",
-   "title": "LATEST NOTICE: उत्तर प्रदेश पुलिस उपनिरीक्षक (गोपनीय), पुलिस सहायक उपनिरीक्षक (लिपिक) एवं पुलिस सहायक उपनिरीक्षक (लेखा) के पदों पर सीधी भर्ती -2026 की विज्ञप्ति का प्रकाशन",
-   "url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf",
-   "source": "up_police",
-   "source_name": "UP Police Board",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-17T08:07:37Z",
+   "first_seen": "2026-12-17T08:58:55Z",
    "seeded": false
   },
   {
@@ -70,7 +59,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "admit_card",
-   "first_seen": "2026-12-17T08:07:37Z",
+   "first_seen": "2026-12-17T08:58:55Z",
    "seeded": false
   },
   {
@@ -81,7 +70,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-17T08:07:37Z",
+   "first_seen": "2026-12-17T08:58:55Z",
    "seeded": false
   },
   {
@@ -92,6 +81,17 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "answer_key",
+   "first_seen": "2026-12-17T08:58:55Z",
+   "seeded": false
+  },
+  {
+   "id": "d16dd3490eafe9b9",
+   "title": "LATEST NOTICE: उत्तर प्रदेश पुलिस उपनिरीक्षक (गोपनीय), पुलिस सहायक उपनिरीक्षक (लिपिक) एवं पुलिस सहायक उपनिरीक्षक (लेखा) के पदों पर सीधी भर्ती -2026 की विज्ञप्ति का प्रकाशन",
+   "url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf",
+   "source": "up_police",
+   "source_name": "UP Police Board",
+   "group": "State",
+   "category": "job",
    "first_seen": "2026-12-17T08:07:37Z",
    "seeded": false
   },
@@ -434,17 +434,6 @@
    "group": "State",
    "category": "admit_card",
    "first_seen": "2026-12-10T13:14:40Z",
-   "seeded": false
-  },
-  {
-   "id": "66653c21b3d19fac",
-   "title": "LATEST NOTICE: उ०प्र० पुलिस में आरक्षी नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती-2026 के सम्बन्ध में सूचना / विज्ञप्ति",
-   "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
-   "source": "up_police",
-   "source_name": "UP Police Board",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-10T07:40:28Z",
    "seeded": false
   },
   {
