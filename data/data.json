@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T12:03:32Z",
+ "generated_at": "2026-12-17T13:00:00Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,7 +48,7 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-17T12:03:32Z",
+   "first_seen": "2026-12-17T13:00:00Z",
    "seeded": false
   },
   {
@@ -59,7 +59,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-17T12:03:32Z",
+   "first_seen": "2026-12-17T13:00:00Z",
    "seeded": false
   },
   {
@@ -70,18 +70,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-17T12:03:32Z",
-   "seeded": false
-  },
-  {
-   "id": "98b404fda059d720",
-   "title": "प्रधानमंत्री की बेल्जियम की राजधानी ब्रुसेल्स की सफल यात्रा के परिणाम",
-   "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351027",
-   "source": "pib",
-   "source_name": "PIB (Press Info Bureau)",
-   "group": "General",
-   "category": "result",
-   "first_seen": "2026-12-17T12:03:32Z",
+   "first_seen": "2026-12-17T13:00:00Z",
    "seeded": false
   },
   {
@@ -92,7 +81,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-17T12:03:32Z",
+   "first_seen": "2026-12-17T13:00:00Z",
    "seeded": false
   },
   {
@@ -103,6 +92,17 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
+   "first_seen": "2026-12-17T13:00:00Z",
+   "seeded": false
+  },
+  {
+   "id": "98b404fda059d720",
+   "title": "प्रधानमंत्री की बेल्जियम की राजधानी ब्रुसेल्स की सफल यात्रा के परिणाम",
+   "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351027",
+   "source": "pib",
+   "source_name": "PIB (Press Info Bureau)",
+   "group": "General",
+   "category": "result",
    "first_seen": "2026-12-17T12:03:32Z",
    "seeded": false
   },
