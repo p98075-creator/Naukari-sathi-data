@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T04:36:32Z",
+ "generated_at": "2026-12-17T07:08:58Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,7 +48,29 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-17T04:36:32Z",
+   "first_seen": "2026-12-17T07:08:58Z",
+   "seeded": false
+  },
+  {
+   "id": "b58d22cebd2f42e0",
+   "title": "Advt. No. ISTRAC:02:2026 dated 27.06.2026 - Download Admit Card for Computer Based Test (CBT) Read More",
+   "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "admit_card",
+   "first_seen": "2026-12-17T07:08:58Z",
+   "seeded": false
+  },
+  {
+   "id": "aa33faa9284ff973",
+   "title": "Schedule of Interview for the post of Sci/ Eng.- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026. Read More",
+   "url": "https://www.isro.gov.in/URSCRecruitment2026_1.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "exam_date",
+   "first_seen": "2026-12-17T07:08:58Z",
    "seeded": false
   },
   {
@@ -59,7 +81,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "answer_key",
-   "first_seen": "2026-12-17T04:36:32Z",
+   "first_seen": "2026-12-17T07:08:58Z",
    "seeded": false
   },
   {
