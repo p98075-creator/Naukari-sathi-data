@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T08:58:55Z",
+ "generated_at": "2026-12-17T12:03:32Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,18 +48,18 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-17T08:58:55Z",
+   "first_seen": "2026-12-17T12:03:32Z",
    "seeded": false
   },
   {
-   "id": "b58d22cebd2f42e0",
-   "title": "Advt. No. ISTRAC:02:2026 dated 27.06.2026 - Download Admit Card for Computer Based Test (CBT) Read More",
-   "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
+   "id": "b781fd1696616aab",
+   "title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
+   "url": "https://www.isro.gov.in/DOSRecruitment10.html",
    "source": "isro",
    "source_name": "ISRO",
    "group": "Science",
-   "category": "admit_card",
-   "first_seen": "2026-12-17T08:58:55Z",
+   "category": "job",
+   "first_seen": "2026-12-17T12:03:32Z",
    "seeded": false
   },
   {
@@ -70,18 +70,40 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-17T08:58:55Z",
+   "first_seen": "2026-12-17T12:03:32Z",
    "seeded": false
   },
   {
-   "id": "77b7827e6313ff3d",
-   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Final/Revised Response Sheets for the CBT Held on 29-10-2026 for Scientist/Engineers 'SC' (EMC) and Redressal of Objections Received Read More",
+   "id": "98b404fda059d720",
+   "title": "प्रधानमंत्री की बेल्जियम की राजधानी ब्रुसेल्स की सफल यात्रा के परिणाम",
+   "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351027",
+   "source": "pib",
+   "source_name": "PIB (Press Info Bureau)",
+   "group": "General",
+   "category": "result",
+   "first_seen": "2026-12-17T12:03:32Z",
+   "seeded": false
+  },
+  {
+   "id": "4602bdf499628b42",
+   "title": "Advt No.ISTRAC:02:2026 dated 27.06.2026,Date of conducting the Skill Test: 07-16 December 2026. Read More",
+   "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "job",
+   "first_seen": "2026-12-17T12:03:32Z",
+   "seeded": false
+  },
+  {
+   "id": "37873e4a54d1dc08",
+   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Documents to be submitted by the candidates shortlisted for attending the interview for Computer Science Read More",
    "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
    "source": "isro",
    "source_name": "ISRO",
    "group": "Science",
-   "category": "answer_key",
-   "first_seen": "2026-12-17T08:58:55Z",
+   "category": "job",
+   "first_seen": "2026-12-17T12:03:32Z",
    "seeded": false
   },
   {
