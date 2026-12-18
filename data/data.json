@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-18T12:03:45Z",
+ "generated_at": "2026-12-18T13:01:27Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,7 +48,7 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-18T12:03:45Z",
+   "first_seen": "2026-12-18T13:01:27Z",
    "seeded": false
   },
   {
@@ -59,7 +59,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-18T12:03:45Z",
+   "first_seen": "2026-12-18T13:01:27Z",
    "seeded": false
   },
   {
@@ -70,18 +70,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-18T12:03:45Z",
-   "seeded": false
-  },
-  {
-   "id": "8e30edd5952b9967",
-   "title": "पीएम सूर्य घर: मुफ्त बिजली योजना: नए आवेदनों पर अभी रोक, नवीन एवं नवीकरणीय ऊर्जा मंत्...",
-   "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351462",
-   "source": "pib",
-   "source_name": "PIB (Press Info Bureau)",
-   "group": "General",
-   "category": "job",
-   "first_seen": "2026-12-18T12:03:45Z",
+   "first_seen": "2026-12-18T13:01:27Z",
    "seeded": false
   },
   {
@@ -92,7 +81,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-18T12:03:45Z",
+   "first_seen": "2026-12-18T13:01:27Z",
    "seeded": false
   },
   {
@@ -102,6 +91,28 @@
    "source": "isro",
    "source_name": "ISRO",
    "group": "Science",
+   "category": "job",
+   "first_seen": "2026-12-18T13:01:27Z",
+   "seeded": false
+  },
+  {
+   "id": "374f979fa2ca4440",
+   "title": "Objection Link for DSSSB Exam Held on 14 and 15 Dec 2026",
+   "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/103744/IpnEbV4cM7m9V2De6q/login.html",
+   "source": "delhi_dsssb",
+   "source_name": "DSSSB (Delhi)",
+   "group": "State",
+   "category": "answer_key",
+   "first_seen": "2026-12-18T13:01:27Z",
+   "seeded": false
+  },
+  {
+   "id": "8e30edd5952b9967",
+   "title": "पीएम सूर्य घर: मुफ्त बिजली योजना: नए आवेदनों पर अभी रोक, नवीन एवं नवीकरणीय ऊर्जा मंत्...",
+   "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351462",
+   "source": "pib",
+   "source_name": "PIB (Press Info Bureau)",
+   "group": "General",
    "category": "job",
    "first_seen": "2026-12-18T12:03:45Z",
    "seeded": false
