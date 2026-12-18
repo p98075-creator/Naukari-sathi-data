@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-18T09:55:04Z",
- "sources_ok": 24,
+ "checked_at": "2026-12-18T10:35:12Z",
+ "sources_ok": 21,
  "sources_total": 49,
  "sources": {
   "upsc": {
@@ -8,7 +8,7 @@
    "ok": true,
    "error": "",
    "fails": 0,
-   "last_ok": "2026-12-18T09:55:04Z",
+   "last_ok": "2026-12-18T10:35:12Z",
    "found": 1,
    "new": 0,
    "note": ""
@@ -18,7 +18,7 @@
    "ok": true,
    "error": "",
    "fails": 0,
-   "last_ok": "2026-12-18T09:55:04Z",
+   "last_ok": "2026-12-18T10:35:12Z",
    "found": 12,
    "new": 0,
    "note": ""
@@ -28,7 +28,7 @@
    "ok": true,
    "error": "",
    "fails": 0,
-   "last_ok": "2026-12-18T09:55:04Z",
+   "last_ok": "2026-12-18T10:35:12Z",
    "found": 10,
    "new": 0,
    "note": ""
@@ -37,7 +37,7 @@
    "name": "SSC",
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "fails": 16,
+   "fails": 17,
    "last_ok": "2026-12-17T03:10:56Z",
    "found": 0
   },
@@ -46,8 +46,8 @@
    "ok": true,
    "error": "",
    "fails": 0,
-   "last_ok": "2026-12-18T09:55:04Z",
-   "found": 0,
+   "last_ok": "2026-12-18T10:35:12Z",
+   "found": 6,
    "new": 0,
    "note": ""
   },
@@ -56,17 +56,17 @@
    "ok": true,
    "error": "",
    "fails": 0,
-   "last_ok": "2026-12-18T09:55:04Z",
+   "last_ok": "2026-12-18T10:35:12Z",
    "found": 12,
    "new": 0,
-   "note": ""
+   "note": "ssl-fallback"
   },
   "sbi": {
    "name": "SBI Careers",
    "ok": true,
    "error": "",
    "fails": 0,
-   "last_ok": "2026-12-18T09:55:04Z",
+   "last_ok": "2026-12-18T10:35:12Z",
    "found": 0,
    "new": 0,
    "note": ""
@@ -76,7 +76,7 @@
    "ok": true,
    "error": "",
    "fails": 0,
-   "last_ok": "2026-12-18T09:55:04Z",
+   "last_ok": "2026-12-18T10:35:12Z",
    "found": 11,
    "new": 0,
    "note": ""
@@ -85,23 +85,25 @@
    "name": "NABARD",
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "fails": 79,
+   "fails": 80,
    "last_ok": null,
    "found": 0
   },
   "lic": {
    "name": "LIC India",
-   "ok": false,
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "fails": 1,
-   "last_ok": "2026-12-18T08:13:52Z",
-   "found": 0
+   "ok": true,
+   "error": "",
+   "fails": 0,
+   "last_ok": "2026-12-18T10:35:12Z",
+   "found": 2,
+   "new": 0,
+   "note": ""
   },
   "agniveer_air": {
    "name": "Agniveer Vayu (Air Force)",
    "ok": false,
    "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
-   "fails": 79,
+   "fails": 80,
    "last_ok": null,
    "found": 0
   },
@@ -109,7 +111,7 @@
    "name": "Indian Air Force",
    "ok": false,
    "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
-   "fails": 79,
+   "fails": 80,
    "last_ok": null,
    "found": 0
   },
@@ -117,7 +119,7 @@
    "name": "Indian Navy",
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "fails": 79,
+   "fails": 80,
    "last_ok": null,
    "found": 0
   },
@@ -125,7 +127,7 @@
    "name": "Join Indian Army",
    "ok": false,
    "error": "RemoteDisconnected: Remote end closed connection without response",
-   "fails": 79,
+   "fails": 80,
    "last_ok": null,
    "found": 0
   },
@@ -133,7 +135,7 @@
    "name": "Indian Coast Guard",
    "ok": false,
    "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-   "fails": 79,
+   "fails": 80,
    "last_ok": null,
    "found": 0
   },
@@ -141,7 +143,7 @@
    "name": "DRDO",
    "ok": false,
    "error": "URLError: <urlopen error [Errno 111] Connection refused>",
-   "fails": 79,
+   "fails": 80,
    "last_ok": null,
    "found": 0
   },
@@ -150,7 +152,7 @@
    "ok": true,
    "error": "",
    "fails": 0,
-   "last_ok": "2026-12-18T09:55:04Z",
+   "last_ok": "2026-12-18T10:35:12Z",
    "found": 1,
    "new": 0,
    "note": ""
@@ -160,7 +162,7 @@
    "ok": true,
    "error": "",
    "fails": 0,
-   "last_ok": "2026-12-18T09:55:04Z",
+   "last_ok": "2026-12-18T10:35:12Z",
    "found": 8,
    "new": 0,
    "note": ""
@@ -170,7 +172,7 @@
    "ok": true,
    "error": "",
    "fails": 0,
-   "last_ok": "2026-12-18T09:55:04Z",
+   "last_ok": "2026-12-18T10:35:12Z",
    "found": 15,
    "new": 4,
    "note": ""
@@ -179,7 +181,7 @@
    "name": "EPFO",
    "ok": false,
    "error": "HTTP 403",
-   "fails": 79,
+   "fails": 80,
    "last_ok": null,
    "found": 0
   },
@@ -187,7 +189,7 @@
    "name": "ESIC",
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "fails": 79,
+   "fails": 80,
    "last_ok": null,
    "found": 0
   },
@@ -196,26 +198,24 @@
    "ok": true,
    "error": "",
    "fails": 0,
-   "last_ok": "2026-12-18T09:55:04Z",
+   "last_ok": "2026-12-18T10:35:12Z",
    "found": 0,
    "new": 0,
    "note": ""
   },
   "indiapost": {
    "name": "India Post GDS",
-   "ok": true,
-   "error": "",
-   "fails": 0,
+   "ok": false,
+   "error": "HTTP 503",
+   "fails": 1,
    "last_ok": "2026-12-18T09:55:04Z",
-   "found": 0,
-   "new": 0,
-   "note": ""
+   "found": 0
   },
   "up_upsssc": {
    "name": "UPSSSC (UP)",
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "fails": 79,
+   "fails": 80,
    "last_ok": null,
    "found": 0
   },
@@ -224,7 +224,7 @@
    "ok": true,
    "error": "",
    "fails": 0,
-   "last_ok": "2026-12-18T09:55:04Z",
+   "last_ok": "2026-12-18T10:35:12Z",
    "found": 32,
    "new": 1,
    "note": ""
@@ -234,7 +234,7 @@
    "ok": true,
    "error": "",
    "fails": 0,
-   "last_ok": "2026-12-18T09:55:04Z",
+   "last_ok": "2026-12-18T10:35:12Z",
    "found": 4,
    "new": 0,
    "note": ""
@@ -243,35 +243,31 @@
    "name": "BPSC (Bihar)",
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "fails": 79,
+   "fails": 80,
    "last_ok": null,
    "found": 0
   },
   "bihar_bssc": {
    "name": "BSSC (Bihar)",
-   "ok": true,
-   "error": "",
-   "fails": 0,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+   "fails": 1,
    "last_ok": "2026-12-18T09:55:04Z",
-   "found": 0,
-   "new": 0,
-   "note": "ssl-fallback"
+   "found": 0
   },
   "bihar_police": {
    "name": "CSBC Bihar Police",
-   "ok": true,
-   "error": "",
-   "fails": 0,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+   "fails": 1,
    "last_ok": "2026-12-18T09:55:04Z",
-   "found": 61,
-   "new": 0,
-   "note": ""
+   "found": 0
   },
   "raj_rpsc": {
    "name": "RPSC (Rajasthan)",
    "ok": false,
    "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-   "fails": 79,
+   "fails": 80,
    "last_ok": null,
    "found": 0
   },
@@ -279,7 +275,7 @@
    "name": "RSSB (Rajasthan)",
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "fails": 79,
+   "fails": 80,
    "last_ok": null,
    "found": 0
   },
@@ -287,7 +283,7 @@
    "name": "MPESB (MP)",
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "fails": 79,
+   "fails": 80,
    "last_ok": null,
    "found": 0
   },
@@ -295,7 +291,7 @@
    "name": "MPPSC (MP)",
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "fails": 79,
+   "fails": 80,
    "last_ok": null,
    "found": 0
   },
@@ -304,7 +300,7 @@
    "ok": true,
    "error": "",
    "fails": 0,
-   "last_ok": "2026-12-18T09:55:04Z",
+   "last_ok": "2026-12-18T10:35:12Z",
    "found": 7,
    "new": 0,
    "note": ""
@@ -313,7 +309,7 @@
    "name": "HPSC (Haryana)",
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "fails": 79,
+   "fails": 80,
    "last_ok": null,
    "found": 0
   },
@@ -322,7 +318,7 @@
    "ok": true,
    "error": "",
    "fails": 0,
-   "last_ok": "2026-12-18T09:55:04Z",
+   "last_ok": "2026-12-18T10:35:12Z",
    "found": 6,
    "new": 0,
    "note": ""
@@ -331,7 +327,7 @@
    "name": "UKPSC (Uttarakhand)",
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "fails": 79,
+   "fails": 80,
    "last_ok": null,
    "found": 0
   },
@@ -340,7 +336,7 @@
    "ok": true,
    "error": "",
    "fails": 0,
-   "last_ok": "2026-12-18T09:55:04Z",
+   "last_ok": "2026-12-18T10:35:12Z",
    "found": 23,
    "new": 0,
    "note": ""
@@ -349,7 +345,7 @@
    "name": "JSSC (Jharkhand)",
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "fails": 79,
+   "fails": 80,
    "last_ok": null,
    "found": 0
   },
@@ -357,7 +353,7 @@
    "name": "CG Vyapam",
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "fails": 79,
+   "fails": 80,
    "last_ok": null,
    "found": 0
   },
@@ -365,7 +361,7 @@
    "name": "Punjab PSSSB",
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "fails": 79,
+   "fails": 80,
    "last_ok": null,
    "found": 0
   },
@@ -374,7 +370,7 @@
    "ok": true,
    "error": "",
    "fails": 0,
-   "last_ok": "2026-12-18T09:55:04Z",
+   "last_ok": "2026-12-18T10:35:12Z",
    "found": 6,
    "new": 0,
    "note": ""
@@ -384,7 +380,7 @@
    "ok": true,
    "error": "",
    "fails": 0,
-   "last_ok": "2026-12-18T09:55:04Z",
+   "last_ok": "2026-12-18T10:35:12Z",
    "found": 1,
    "new": 0,
    "note": ""
@@ -394,7 +390,7 @@
    "ok": true,
    "error": "",
    "fails": 0,
-   "last_ok": "2026-12-18T09:55:04Z",
+   "last_ok": "2026-12-18T10:35:12Z",
    "found": 0,
    "new": 0,
    "note": ""
@@ -404,7 +400,7 @@
    "ok": true,
    "error": "",
    "fails": 0,
-   "last_ok": "2026-12-18T09:55:04Z",
+   "last_ok": "2026-12-18T10:35:12Z",
    "found": 0,
    "new": 0,
    "note": ""
@@ -413,7 +409,7 @@
    "name": "Railway RRB (all regions)",
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "fails": 78,
+   "fails": 79,
    "last_ok": null,
    "found": 0
   },
@@ -421,25 +417,23 @@
    "name": "RRB Chandigarh",
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "fails": 79,
+   "fails": 80,
    "last_ok": null,
    "found": 0
   },
   "rrb_ald": {
    "name": "RRB Prayagraj",
-   "ok": true,
-   "error": "",
-   "fails": 0,
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 1,
    "last_ok": "2026-12-18T09:55:04Z",
-   "found": 0,
-   "new": 0,
-   "note": "ssl-fallback"
+   "found": 0
   },
   "rrb_patna": {
    "name": "RRB Patna",
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "fails": 78,
+   "fails": 79,
    "last_ok": null,
    "found": 0
   }
