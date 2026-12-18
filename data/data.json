@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-18T18:43:10Z",
+ "generated_at": "2026-12-18T19:28:26Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,7 +48,7 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-18T18:43:10Z",
+   "first_seen": "2026-12-18T19:28:26Z",
    "seeded": false
   },
   {
@@ -59,7 +59,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-18T18:43:10Z",
+   "first_seen": "2026-12-18T19:28:26Z",
    "seeded": false
   },
   {
@@ -70,7 +70,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-18T18:43:10Z",
+   "first_seen": "2026-12-18T19:28:26Z",
    "seeded": false
   },
   {
@@ -81,18 +81,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-18T18:43:10Z",
-   "seeded": false
-  },
-  {
-   "id": "39cddc1a4ad96175",
-   "title": "31 Dec 2026 UPPSC Exam Calendar 2026",
-   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagmIqec6cDg6Bagq4jCvO4Zt",
-   "source": "up_uppsc",
-   "source_name": "UPPSC (UP)",
-   "group": "State",
-   "category": "exam_date",
-   "first_seen": "2026-12-18T18:43:10Z",
+   "first_seen": "2026-12-18T19:28:26Z",
    "seeded": false
   },
   {
@@ -103,6 +92,17 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
+   "first_seen": "2026-12-18T19:28:26Z",
+   "seeded": false
+  },
+  {
+   "id": "39cddc1a4ad96175",
+   "title": "31 Dec 2026 UPPSC Exam Calendar 2026",
+   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagmIqec6cDg6Bagq4jCvO4Zt",
+   "source": "up_uppsc",
+   "source_name": "UPPSC (UP)",
+   "group": "State",
+   "category": "exam_date",
    "first_seen": "2026-12-18T18:43:10Z",
    "seeded": false
   },
