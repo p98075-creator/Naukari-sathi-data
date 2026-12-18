@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T20:55:43Z",
+ "generated_at": "2026-12-18T05:26:06Z",
  "categories": [
   "job",
   "admit_card",
@@ -41,6 +41,17 @@
  ],
  "items": [
   {
+   "id": "eda031d5e06593ee",
+   "title": "Provisional Answer Key: Combined Section Officers (Grade-'B') LDCE - 2026 and Combined Stenographers (Grade - 'B' - Grade - 'I') LDCE - 2022, 2023 and 2024",
+   "url": "https://www.upsc.gov.in/latest-updates/exam-documents/28838/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "answer_key",
+   "first_seen": "2026-12-18T05:26:06Z",
+   "seeded": false
+  },
+  {
    "id": "e2bf7dd72e3ad527",
    "title": "19 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025, MEDICAL OFFICER COMMUNITY HEALTH (AYURVEDIC AND UNANI) (SCREENING) .....",
    "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdYJzrHu4vNjy",
@@ -48,7 +59,40 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-17T20:55:43Z",
+   "first_seen": "2026-12-18T05:26:06Z",
+   "seeded": false
+  },
+  {
+   "id": "dac0f090b8553d8e",
+   "title": "articleCut-off MarksCut-off Marks page",
+   "url": "https://www.upsc.gov.in/exam-documents/cut-off-marks/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "result",
+   "first_seen": "2026-12-18T05:26:06Z",
+   "seeded": false
+  },
+  {
+   "id": "cd41a91ec0b3c6f6",
+   "title": "Final Result: Indian Economic Service - Indian Statistical Service Examination, 2026",
+   "url": "https://www.upsc.gov.in/latest-updates/exam-documents/28637/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "result",
+   "first_seen": "2026-12-18T05:26:06Z",
+   "seeded": false
+  },
+  {
+   "id": "ba2281401ebfc98a",
+   "title": "Examination Notification: National Defence Academy and Naval Academy Examination (I), 2027",
+   "url": "https://www.upsc.gov.in/latest-updates/examinations/22909/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-18T05:26:06Z",
    "seeded": false
   },
   {
@@ -59,7 +103,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-17T20:55:43Z",
+   "first_seen": "2026-12-18T05:26:06Z",
    "seeded": false
   },
   {
@@ -70,7 +114,73 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-17T20:55:43Z",
+   "first_seen": "2026-12-18T05:26:06Z",
+   "seeded": false
+  },
+  {
+   "id": "9be545a6e72891b6",
+   "title": "calendar_monthExam CalendarStay updated on key dates",
+   "url": "https://www.upsc.gov.in/examination-calendar/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "exam_date",
+   "first_seen": "2026-12-18T05:26:06Z",
+   "seeded": false
+  },
+  {
+   "id": "668bf59fba2d72bc",
+   "title": "assignment_indAdmit CardDownload your hall ticket",
+   "url": "https://upsconline.nic.in",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "admit_card",
+   "first_seen": "2026-12-18T05:26:06Z",
+   "seeded": false
+  },
+  {
+   "id": "5d6751265b716d87",
+   "title": "Examination Notification: CBI (DSP) LDCE, 2027",
+   "url": "https://www.upsc.gov.in/latest-updates/examinations/28234/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-18T05:26:06Z",
+   "seeded": false
+  },
+  {
+   "id": "589050ad56099d77",
+   "title": "military_techResultsCheck written & final results",
+   "url": "https://www.upsc.gov.in/results/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "result",
+   "first_seen": "2026-12-18T05:26:06Z",
+   "seeded": false
+  },
+  {
+   "id": "4845ac5cbf2e7790",
+   "title": "Examination Notification: Combined Defence Services Examination (I), 2027",
+   "url": "https://www.upsc.gov.in/latest-updates/examinations/22911/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-18T05:26:06Z",
+   "seeded": false
+  },
+  {
+   "id": "475196e48377ac19",
+   "title": "Marks of Recommended Candidates: Indian Economic Service - Indian Statistical Service Examination, 2026",
+   "url": "https://www.upsc.gov.in/latest-updates/exam-documents/28797/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-18T05:26:06Z",
    "seeded": false
   },
   {
@@ -81,7 +191,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-17T20:55:43Z",
+   "first_seen": "2026-12-18T05:26:06Z",
    "seeded": false
   },
   {
@@ -92,7 +202,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-17T20:55:43Z",
+   "first_seen": "2026-12-18T05:26:06Z",
+   "seeded": false
+  },
+  {
+   "id": "3014b9187ad95898",
+   "title": "Rectt Test : 80 Posts of Assistant Provident Fund Commissioner (APFC) in EPFO",
+   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/28654/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-18T05:26:06Z",
    "seeded": false
   },
   {
