@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-18T06:07:34Z",
+ "generated_at": "2026-12-18T12:03:45Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,7 +48,7 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-18T06:07:34Z",
+   "first_seen": "2026-12-18T12:03:45Z",
    "seeded": false
   },
   {
@@ -59,7 +59,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-18T06:07:34Z",
+   "first_seen": "2026-12-18T12:03:45Z",
    "seeded": false
   },
   {
@@ -70,7 +70,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-18T06:07:34Z",
+   "first_seen": "2026-12-18T12:03:45Z",
+   "seeded": false
+  },
+  {
+   "id": "8e30edd5952b9967",
+   "title": "पीएम सूर्य घर: मुफ्त बिजली योजना: नए आवेदनों पर अभी रोक, नवीन एवं नवीकरणीय ऊर्जा मंत्...",
+   "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351462",
+   "source": "pib",
+   "source_name": "PIB (Press Info Bureau)",
+   "group": "General",
+   "category": "job",
+   "first_seen": "2026-12-18T12:03:45Z",
    "seeded": false
   },
   {
@@ -81,7 +92,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-18T06:07:34Z",
+   "first_seen": "2026-12-18T12:03:45Z",
    "seeded": false
   },
   {
@@ -92,7 +103,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-18T06:07:34Z",
+   "first_seen": "2026-12-18T12:03:45Z",
    "seeded": false
   },
   {
