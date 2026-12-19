@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-18T19:28:26Z",
+ "generated_at": "2026-12-19T17:21:24Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,7 +48,7 @@
    "source_name": "UPPSC (UP)",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-18T19:28:26Z",
+   "first_seen": "2026-12-19T17:21:24Z",
    "seeded": false
   },
   {
@@ -59,7 +59,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-18T19:28:26Z",
+   "first_seen": "2026-12-19T17:21:24Z",
    "seeded": false
   },
   {
@@ -70,7 +70,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-18T19:28:26Z",
+   "first_seen": "2026-12-19T17:21:24Z",
+   "seeded": false
+  },
+  {
+   "id": "a9f8c03324f5064e",
+   "title": "Online Main Exam Call Letter for CRP-CSA-XVI",
+   "url": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "admit_card",
+   "first_seen": "2026-12-19T17:21:24Z",
    "seeded": false
   },
   {
@@ -81,7 +92,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-18T19:28:26Z",
+   "first_seen": "2026-12-19T17:21:24Z",
    "seeded": false
   },
   {
@@ -92,7 +103,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-18T19:28:26Z",
+   "first_seen": "2026-12-19T17:21:24Z",
    "seeded": false
   },
   {
