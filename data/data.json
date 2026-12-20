@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T19:11:47Z",
+ "generated_at": "2026-12-20T08:51:37Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,7 +48,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-19T19:11:47Z",
+   "first_seen": "2026-12-20T08:51:37Z",
+   "seeded": false
+  },
+  {
+   "id": "b36e986bf6099d95",
+   "title": "Appointment to the Post of Member (Planning & Development) of the Land Ports Authority of India (LPAI) on Deputation Basis - Inviting Applications-reg.",
+   "url": "https://www.mha.gov.in/files/vacancies_documents/Appointment-to-the-Post.pdf",
+   "source": "capf",
+   "source_name": "CAPF / MHA",
+   "group": "Defence",
+   "category": "job",
+   "first_seen": "2026-12-20T08:51:37Z",
    "seeded": false
   },
   {
@@ -59,7 +70,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-19T19:11:47Z",
+   "first_seen": "2026-12-20T08:51:37Z",
    "seeded": false
   },
   {
@@ -70,7 +81,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-19T19:11:47Z",
+   "first_seen": "2026-12-20T08:51:37Z",
    "seeded": false
   },
   {
@@ -81,7 +92,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-19T19:11:47Z",
+   "first_seen": "2026-12-20T08:51:37Z",
    "seeded": false
   },
   {
