@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-20T09:27:41Z",
+ "generated_at": "2026-12-20T19:57:44Z",
  "categories": [
   "job",
   "admit_card",
@@ -48,7 +48,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-20T09:27:41Z",
+   "first_seen": "2026-12-20T19:57:44Z",
    "seeded": false
   },
   {
@@ -59,7 +59,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-20T09:27:41Z",
+   "first_seen": "2026-12-20T19:57:44Z",
    "seeded": false
   },
   {
@@ -70,7 +70,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-20T09:27:41Z",
+   "first_seen": "2026-12-20T19:57:44Z",
    "seeded": false
   },
   {
@@ -81,7 +81,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-20T09:27:41Z",
+   "first_seen": "2026-12-20T19:57:44Z",
+   "seeded": false
+  },
+  {
+   "id": "29f6e122fae219a8",
+   "title": "Scores of Online Preliminary Examination for CRP-RRBs-XV - Officers Scale I",
+   "url": "https://www.ibps.in/index.php/rural-bank-xv/",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-20T19:57:44Z",
    "seeded": false
   },
   {
