@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-21T14:29:16Z",
+ "generated_at": "2026-12-21T18:17:38Z",
  "categories": [
   "job",
   "admit_card",
@@ -49,7 +49,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-21T14:29:16Z",
+   "first_seen": "2026-12-21T18:17:38Z",
    "seeded": false
   },
   {
@@ -60,7 +60,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-21T14:29:16Z",
+   "first_seen": "2026-12-21T18:17:38Z",
+   "seeded": false
+  },
+  {
+   "id": "9dd40e8c5f6248aa",
+   "title": "संसदीय प्रश्न: सरकारी स्कूलों और उच्च शिक्षण संस्थानों में शिक्षकों के रिक्त पद",
+   "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2352740",
+   "source": "pib",
+   "source_name": "PIB (Press Info Bureau)",
+   "group": "General",
+   "category": "job",
+   "first_seen": "2026-12-21T18:17:38Z",
    "seeded": false
   },
   {
@@ -71,7 +82,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-21T14:29:16Z",
+   "first_seen": "2026-12-21T18:17:38Z",
    "seeded": false
   },
   {
@@ -82,7 +93,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-21T14:29:16Z",
+   "first_seen": "2026-12-21T18:17:38Z",
    "seeded": false
   },
   {
@@ -93,7 +104,7 @@
    "source_name": "IBPS",
    "group": "Banking",
    "category": "job",
-   "first_seen": "2026-12-21T14:29:16Z",
+   "first_seen": "2026-12-21T18:17:38Z",
    "seeded": false
   },
   {
