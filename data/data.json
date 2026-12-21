@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-20T19:57:44Z",
+ "generated_at": "2026-12-21T00:49:58Z",
  "categories": [
   "job",
   "admit_card",
@@ -29,6 +29,7 @@
   "pib",
   "rbi",
   "rrb_ald",
+  "rrb_portal",
   "rrb_ranchi",
   "sbi",
   "ssc",
@@ -48,7 +49,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-20T19:57:44Z",
+   "first_seen": "2026-12-21T00:49:58Z",
    "seeded": false
   },
   {
@@ -59,8 +60,19 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-20T19:57:44Z",
+   "first_seen": "2026-12-21T00:49:58Z",
    "seeded": false
+  },
+  {
+   "id": "48626924f3749b71",
+   "title": "Government of India, Ministry of Railways Railway Recruitment Board",
+   "url": "https://rrb.indianrailways.gov.in/",
+   "source": "rrb_portal",
+   "source_name": "Railway RRB (all regions)",
+   "group": "Railways",
+   "category": "job",
+   "first_seen": "2026-12-21T00:49:58Z",
+   "seeded": true
   },
   {
    "id": "4602bdf499628b42",
@@ -70,7 +82,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-20T19:57:44Z",
+   "first_seen": "2026-12-21T00:49:58Z",
    "seeded": false
   },
   {
@@ -81,7 +93,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-20T19:57:44Z",
+   "first_seen": "2026-12-21T00:49:58Z",
    "seeded": false
   },
   {
@@ -92,8 +104,19 @@
    "source_name": "IBPS",
    "group": "Banking",
    "category": "job",
-   "first_seen": "2026-12-20T19:57:44Z",
+   "first_seen": "2026-12-21T00:49:58Z",
    "seeded": false
+  },
+  {
+   "id": "1ec4c519144b9133",
+   "title": "Welcome to the New Website of Railway Recruitment Boards.",
+   "url": "https://rrb.indianrailways.gov.in/-/image/1790253798904HeadLinesImages.pdf/HeadLinesImages",
+   "source": "rrb_portal",
+   "source_name": "Railway RRB (all regions)",
+   "group": "Railways",
+   "category": "job",
+   "first_seen": "2026-12-21T00:49:58Z",
+   "seeded": true
   },
   {
    "id": "b36e986bf6099d95",
