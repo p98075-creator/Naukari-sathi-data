@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-21T13:34:38Z",
+ "generated_at": "2026-12-21T14:29:16Z",
  "categories": [
   "job",
   "admit_card",
@@ -49,7 +49,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-21T13:34:38Z",
+   "first_seen": "2026-12-21T14:29:16Z",
    "seeded": false
   },
   {
@@ -60,18 +60,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-21T13:34:38Z",
-   "seeded": false
-  },
-  {
-   "id": "799468c8c9c6f6e0",
-   "title": "Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis",
-   "url": "https://www.ibps.in/index.php/careers/",
-   "source": "ibps",
-   "source_name": "IBPS",
-   "group": "Banking",
-   "category": "admit_card",
-   "first_seen": "2026-12-21T13:34:38Z",
+   "first_seen": "2026-12-21T14:29:16Z",
    "seeded": false
   },
   {
@@ -82,7 +71,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-21T13:34:38Z",
+   "first_seen": "2026-12-21T14:29:16Z",
    "seeded": false
   },
   {
@@ -93,7 +82,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-21T13:34:38Z",
+   "first_seen": "2026-12-21T14:29:16Z",
    "seeded": false
   },
   {
@@ -104,6 +93,17 @@
    "source_name": "IBPS",
    "group": "Banking",
    "category": "job",
+   "first_seen": "2026-12-21T14:29:16Z",
+   "seeded": false
+  },
+  {
+   "id": "799468c8c9c6f6e0",
+   "title": "Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis",
+   "url": "https://www.ibps.in/index.php/careers/",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "admit_card",
    "first_seen": "2026-12-21T13:34:38Z",
    "seeded": false
   },
