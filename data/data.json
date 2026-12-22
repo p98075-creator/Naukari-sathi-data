@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-22T13:44:47Z",
+ "generated_at": "2026-12-22T14:32:02Z",
  "categories": [
   "job",
   "admit_card",
@@ -42,6 +42,61 @@
  ],
  "items": [
   {
+   "id": "b781fd1696616aab",
+   "title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
+   "url": "https://www.isro.gov.in/DOSRecruitment10.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "job",
+   "first_seen": "2026-12-22T14:32:02Z",
+   "seeded": false
+  },
+  {
+   "id": "aa33faa9284ff973",
+   "title": "Schedule of Interview for the post of Sci/ Eng.- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026. Read More",
+   "url": "https://www.isro.gov.in/URSCRecruitment2026_1.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "exam_date",
+   "first_seen": "2026-12-22T14:32:02Z",
+   "seeded": false
+  },
+  {
+   "id": "4602bdf499628b42",
+   "title": "Advt No.ISTRAC:02:2026 dated 27.06.2026,Date of conducting the Skill Test: 07-16 December 2026. Read More",
+   "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "job",
+   "first_seen": "2026-12-22T14:32:02Z",
+   "seeded": false
+  },
+  {
+   "id": "37873e4a54d1dc08",
+   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Documents to be submitted by the candidates shortlisted for attending the interview for Computer Science and Mechanical disciplines Read More",
+   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "job",
+   "first_seen": "2026-12-22T14:32:02Z",
+   "seeded": false
+  },
+  {
+   "id": "29f6e122fae219a8",
+   "title": "Scores of Online Preliminary Examination for CRP-RRBs-XV - Officers Scale I",
+   "url": "https://www.ibps.in/index.php/rural-bank-xv/",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-22T14:32:02Z",
+   "seeded": false
+  },
+  {
    "id": "ea3c099abab6de5b",
    "title": "पदनाम-सहायक बोरिंग तकनीशियन(Advt-74)की चयन संस्तुति(Recommadation List) की सूची",
    "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612221592527810.pdf",
@@ -53,77 +108,11 @@
    "seeded": false
   },
   {
-   "id": "b781fd1696616aab",
-   "title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
-   "url": "https://www.isro.gov.in/DOSRecruitment10.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-22T13:44:47Z",
-   "seeded": false
-  },
-  {
-   "id": "aa33faa9284ff973",
-   "title": "Schedule of Interview for the post of Sci/ Eng.- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026. Read More",
-   "url": "https://www.isro.gov.in/URSCRecruitment2026_1.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "exam_date",
-   "first_seen": "2026-12-22T13:44:47Z",
-   "seeded": false
-  },
-  {
    "id": "7acc029644040362",
    "title": "APPLY ONLINE (22.12.2026 TO 11.01.2027)",
    "url": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-37/apply",
    "source": "sbi",
    "source_name": "SBI Careers",
-   "group": "Banking",
-   "category": "job",
-   "first_seen": "2026-12-22T13:44:47Z",
-   "seeded": false
-  },
-  {
-   "id": "736bc25b9a614d93",
-   "title": "APPLY ONLINE (Online Registration Extended till 30.12.2026)",
-   "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
-   "source": "sbi",
-   "source_name": "SBI Careers",
-   "group": "Banking",
-   "category": "job",
-   "first_seen": "2026-12-22T13:44:47Z",
-   "seeded": false
-  },
-  {
-   "id": "4602bdf499628b42",
-   "title": "Advt No.ISTRAC:02:2026 dated 27.06.2026,Date of conducting the Skill Test: 07-16 December 2026. Read More",
-   "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-22T13:44:47Z",
-   "seeded": false
-  },
-  {
-   "id": "37873e4a54d1dc08",
-   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Documents to be submitted by the candidates shortlisted for attending the interview for Computer Science and Mechanical disciplines Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-22T13:44:47Z",
-   "seeded": false
-  },
-  {
-   "id": "29f6e122fae219a8",
-   "title": "Scores of Online Preliminary Examination for CRP-RRBs-XV - Officers Scale I",
-   "url": "https://www.ibps.in/index.php/rural-bank-xv/",
-   "source": "ibps",
-   "source_name": "IBPS",
    "group": "Banking",
    "category": "job",
    "first_seen": "2026-12-22T13:44:47Z",
