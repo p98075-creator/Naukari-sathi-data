@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-22T02:43:11Z",
+ "generated_at": "2026-12-22T03:32:01Z",
  "categories": [
   "job",
   "admit_card",
@@ -42,6 +42,17 @@
  ],
  "items": [
   {
+   "id": "e90e41d0bea5e55e",
+   "title": "संसदीय प्रश्न: उच्च शिक्षण संस्थानों में संकाय के रिक्त पद और संविदा नियुक्तियां",
+   "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2352820",
+   "source": "pib",
+   "source_name": "PIB (Press Info Bureau)",
+   "group": "General",
+   "category": "job",
+   "first_seen": "2026-12-22T03:32:01Z",
+   "seeded": false
+  },
+  {
    "id": "b781fd1696616aab",
    "title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
    "url": "https://www.isro.gov.in/DOSRecruitment10.html",
@@ -49,7 +60,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-22T02:43:11Z",
+   "first_seen": "2026-12-22T03:32:01Z",
    "seeded": false
   },
   {
@@ -60,18 +71,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-22T02:43:11Z",
-   "seeded": false
-  },
-  {
-   "id": "736bc25b9a614d93",
-   "title": "APPLY ONLINE (Online Registration Extended till 30.12.2026)",
-   "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
-   "source": "sbi",
-   "source_name": "SBI Careers",
-   "group": "Banking",
-   "category": "job",
-   "first_seen": "2026-12-22T02:43:11Z",
+   "first_seen": "2026-12-22T03:32:01Z",
    "seeded": false
   },
   {
@@ -82,7 +82,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-22T02:43:11Z",
+   "first_seen": "2026-12-22T03:32:01Z",
    "seeded": false
   },
   {
@@ -93,7 +93,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-22T02:43:11Z",
+   "first_seen": "2026-12-22T03:32:01Z",
    "seeded": false
   },
   {
@@ -104,7 +104,7 @@
    "source_name": "IBPS",
    "group": "Banking",
    "category": "job",
-   "first_seen": "2026-12-22T02:43:11Z",
+   "first_seen": "2026-12-22T03:32:01Z",
    "seeded": false
   },
   {
