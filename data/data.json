@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-22T11:53:17Z",
+ "generated_at": "2026-12-22T12:42:33Z",
  "categories": [
   "job",
   "admit_card",
@@ -42,17 +42,6 @@
  ],
  "items": [
   {
-   "id": "e05501c841b77db1",
-   "title": "NOTICE TO THE CANDIDATES FOR PHYSICAL MEASUREMENT TEST (PMT) FOR MALE CONSTABLE (GD) AND MALE CONSTABLE (GOVERNMENT RAILWAY POLICE) AGAINST ADVERTISEMENT NO. 01/2026, CATEGORY NO. 01 AND 03 OF POLICE DEPARTMENT, HARYANA. | 2026-12-22",
-   "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-9d7a26790033/publicNotice",
-   "source": "haryana_hssc",
-   "source_name": "HSSC (Haryana)",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-22T11:53:17Z",
-   "seeded": false
-  },
-  {
    "id": "b781fd1696616aab",
    "title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
    "url": "https://www.isro.gov.in/DOSRecruitment10.html",
@@ -60,7 +49,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-22T11:53:17Z",
+   "first_seen": "2026-12-22T12:42:33Z",
    "seeded": false
   },
   {
@@ -71,7 +60,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-22T11:53:17Z",
+   "first_seen": "2026-12-22T12:42:33Z",
    "seeded": false
   },
   {
@@ -82,7 +71,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-22T11:53:17Z",
+   "first_seen": "2026-12-22T12:42:33Z",
    "seeded": false
   },
   {
@@ -93,7 +82,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-22T11:53:17Z",
+   "first_seen": "2026-12-22T12:42:33Z",
+   "seeded": false
+  },
+  {
+   "id": "34f25f57c22ef13f",
+   "title": "मा० उच्च न्यायालय नैनीताल,उत्तराखण्ड के अंतर्गत पदनाम-कनिष्ठ सहायक/आशुलिपिक ग्रेड-1(सिविल न्यायालय/कुटुंब न्यायालय) के उत्तरकुंजी(Answer Keys)",
+   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612221435002682.pdf",
+   "source": "uk_ukssc",
+   "source_name": "UKSSSC (Uttarakhand)",
+   "group": "State",
+   "category": "answer_key",
+   "first_seen": "2026-12-22T12:42:33Z",
    "seeded": false
   },
   {
@@ -103,6 +103,17 @@
    "source": "ibps",
    "source_name": "IBPS",
    "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-22T12:42:33Z",
+   "seeded": false
+  },
+  {
+   "id": "e05501c841b77db1",
+   "title": "NOTICE TO THE CANDIDATES FOR PHYSICAL MEASUREMENT TEST (PMT) FOR MALE CONSTABLE (GD) AND MALE CONSTABLE (GOVERNMENT RAILWAY POLICE) AGAINST ADVERTISEMENT NO. 01/2026, CATEGORY NO. 01 AND 03 OF POLICE DEPARTMENT, HARYANA. | 2026-12-22",
+   "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-9d7a26790033/publicNotice",
+   "source": "haryana_hssc",
+   "source_name": "HSSC (Haryana)",
+   "group": "State",
    "category": "job",
    "first_seen": "2026-12-22T11:53:17Z",
    "seeded": false
