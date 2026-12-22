@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-22T12:42:33Z",
+ "generated_at": "2026-12-22T13:44:47Z",
  "categories": [
   "job",
   "admit_card",
@@ -42,6 +42,17 @@
  ],
  "items": [
   {
+   "id": "ea3c099abab6de5b",
+   "title": "पदनाम-सहायक बोरिंग तकनीशियन(Advt-74)की चयन संस्तुति(Recommadation List) की सूची",
+   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612221592527810.pdf",
+   "source": "uk_ukssc",
+   "source_name": "UKSSSC (Uttarakhand)",
+   "group": "State",
+   "category": "job",
+   "first_seen": "2026-12-22T13:44:47Z",
+   "seeded": false
+  },
+  {
    "id": "b781fd1696616aab",
    "title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
    "url": "https://www.isro.gov.in/DOSRecruitment10.html",
@@ -49,7 +60,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-22T12:42:33Z",
+   "first_seen": "2026-12-22T13:44:47Z",
    "seeded": false
   },
   {
@@ -60,7 +71,29 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-22T12:42:33Z",
+   "first_seen": "2026-12-22T13:44:47Z",
+   "seeded": false
+  },
+  {
+   "id": "7acc029644040362",
+   "title": "APPLY ONLINE (22.12.2026 TO 11.01.2027)",
+   "url": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-37/apply",
+   "source": "sbi",
+   "source_name": "SBI Careers",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-22T13:44:47Z",
+   "seeded": false
+  },
+  {
+   "id": "736bc25b9a614d93",
+   "title": "APPLY ONLINE (Online Registration Extended till 30.12.2026)",
+   "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
+   "source": "sbi",
+   "source_name": "SBI Careers",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-22T13:44:47Z",
    "seeded": false
   },
   {
@@ -71,7 +104,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-22T12:42:33Z",
+   "first_seen": "2026-12-22T13:44:47Z",
    "seeded": false
   },
   {
@@ -82,18 +115,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-22T12:42:33Z",
-   "seeded": false
-  },
-  {
-   "id": "34f25f57c22ef13f",
-   "title": "मा० उच्च न्यायालय नैनीताल,उत्तराखण्ड के अंतर्गत पदनाम-कनिष्ठ सहायक/आशुलिपिक ग्रेड-1(सिविल न्यायालय/कुटुंब न्यायालय) के उत्तरकुंजी(Answer Keys)",
-   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612221435002682.pdf",
-   "source": "uk_ukssc",
-   "source_name": "UKSSSC (Uttarakhand)",
-   "group": "State",
-   "category": "answer_key",
-   "first_seen": "2026-12-22T12:42:33Z",
+   "first_seen": "2026-12-22T13:44:47Z",
    "seeded": false
   },
   {
@@ -104,6 +126,17 @@
    "source_name": "IBPS",
    "group": "Banking",
    "category": "job",
+   "first_seen": "2026-12-22T13:44:47Z",
+   "seeded": false
+  },
+  {
+   "id": "34f25f57c22ef13f",
+   "title": "मा० उच्च न्यायालय नैनीताल,उत्तराखण्ड के अंतर्गत पदनाम-कनिष्ठ सहायक/आशुलिपिक ग्रेड-1(सिविल न्यायालय/कुटुंब न्यायालय) के उत्तरकुंजी(Answer Keys)",
+   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612221435002682.pdf",
+   "source": "uk_ukssc",
+   "source_name": "UKSSSC (Uttarakhand)",
+   "group": "State",
+   "category": "answer_key",
    "first_seen": "2026-12-22T12:42:33Z",
    "seeded": false
   },
