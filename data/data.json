@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-23T05:18:23Z",
+ "generated_at": "2026-12-23T06:14:19Z",
  "categories": [
   "job",
   "admit_card",
@@ -49,7 +49,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-23T05:18:23Z",
+   "first_seen": "2026-12-23T06:14:19Z",
    "seeded": false
   },
   {
@@ -60,7 +60,40 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-23T05:18:23Z",
+   "first_seen": "2026-12-23T06:14:19Z",
+   "seeded": false
+  },
+  {
+   "id": "a87135a7c9873976",
+   "title": "RCF Recruitment of Various Posts Registration From 19-Dec-26",
+   "url": "https://ibpsreg.ibps.in/rcflvapdec26/",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-23T06:14:19Z",
+   "seeded": false
+  },
+  {
+   "id": "8d992f9dfcb90deb",
+   "title": "IPPBL Recruitment of Junior Associate (No Scale) and Assistant Manager (Scale-I) Registration From 21-Dec-26",
+   "url": "https://ibpsreg.ibps.in/ippblmay26/",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-23T06:14:19Z",
+   "seeded": false
+  },
+  {
+   "id": "815e955824a60590",
+   "title": "RCF Recruitment of Operator (Chemical) Trainee Registration From 23-Dec-26",
+   "url": "https://ibpsreg.ibps.in/rcflocedec26/",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-23T06:14:19Z",
    "seeded": false
   },
   {
@@ -71,7 +104,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-23T05:18:23Z",
+   "first_seen": "2026-12-23T06:14:19Z",
    "seeded": false
   },
   {
@@ -82,7 +115,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-23T05:18:23Z",
+   "first_seen": "2026-12-23T06:14:19Z",
+   "seeded": false
+  },
+  {
+   "id": "2e65108e1d9aac2d",
+   "title": "BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26",
+   "url": "https://ibpsreg.ibps.in/bomgeooct26/",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-23T06:14:19Z",
    "seeded": false
   },
   {
@@ -93,7 +137,18 @@
    "source_name": "IBPS",
    "group": "Banking",
    "category": "job",
-   "first_seen": "2026-12-23T05:18:23Z",
+   "first_seen": "2026-12-23T06:14:19Z",
+   "seeded": false
+  },
+  {
+   "id": "1428d3e3b9155ae0",
+   "title": "NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26",
+   "url": "https://ibpsreg.ibps.in/nabrdamdec26/",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-23T06:14:19Z",
    "seeded": false
   },
   {
