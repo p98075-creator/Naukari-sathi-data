@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-23T08:29:08Z",
+ "generated_at": "2026-12-23T09:19:57Z",
  "categories": [
   "job",
   "admit_card",
@@ -49,18 +49,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-23T08:29:08Z",
-   "seeded": false
-  },
-  {
-   "id": "afc606f8e6e3c4c6",
-   "title": "final answer keys live for the post code 802/26(Assistant Engineer Civil)",
-   "url": "https://www.digialm.com/EForms/configuredHtml/1258/101323/login.html",
-   "source": "delhi_dsssb",
-   "source_name": "DSSSB (Delhi)",
-   "group": "State",
-   "category": "answer_key",
-   "first_seen": "2026-12-23T08:29:08Z",
+   "first_seen": "2026-12-23T09:19:57Z",
    "seeded": false
   },
   {
@@ -71,7 +60,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-23T08:29:08Z",
+   "first_seen": "2026-12-23T09:19:57Z",
    "seeded": false
   },
   {
@@ -82,7 +71,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-23T08:29:08Z",
+   "first_seen": "2026-12-23T09:19:57Z",
    "seeded": false
   },
   {
@@ -93,7 +82,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-23T08:29:08Z",
+   "first_seen": "2026-12-23T09:19:57Z",
    "seeded": false
   },
   {
@@ -104,6 +93,17 @@
    "source_name": "IBPS",
    "group": "Banking",
    "category": "job",
+   "first_seen": "2026-12-23T09:19:57Z",
+   "seeded": false
+  },
+  {
+   "id": "afc606f8e6e3c4c6",
+   "title": "final answer keys live for the post code 802/26(Assistant Engineer Civil)",
+   "url": "https://www.digialm.com/EForms/configuredHtml/1258/101323/login.html",
+   "source": "delhi_dsssb",
+   "source_name": "DSSSB (Delhi)",
+   "group": "State",
+   "category": "answer_key",
    "first_seen": "2026-12-23T08:29:08Z",
    "seeded": false
   },
