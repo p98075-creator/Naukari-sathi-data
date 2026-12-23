@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-23T15:29:12Z",
+ "generated_at": "2026-12-23T16:21:46Z",
  "categories": [
   "job",
   "admit_card",
@@ -42,17 +42,6 @@
  ],
  "items": [
   {
-   "id": "e376744e216b47b7",
-   "title": "सामाजिक न्याय और अधिकारिता मंत्रालय ने पोस्ट-मैट्रिक छात्रवृत्ति योजना के माध्यम से अ...",
-   "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2354205",
-   "source": "pib",
-   "source_name": "PIB (Press Info Bureau)",
-   "group": "General",
-   "category": "scholarship",
-   "first_seen": "2026-12-23T15:29:12Z",
-   "seeded": false
-  },
-  {
    "id": "b9efe358a6f6401c",
    "title": "Scores of Online Preliminary Examination for CRP-CSA-XVI",
    "url": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
@@ -60,7 +49,7 @@
    "source_name": "IBPS",
    "group": "Banking",
    "category": "job",
-   "first_seen": "2026-12-23T15:29:12Z",
+   "first_seen": "2026-12-23T16:21:46Z",
    "seeded": false
   },
   {
@@ -71,7 +60,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-23T15:29:12Z",
+   "first_seen": "2026-12-23T16:21:46Z",
    "seeded": false
   },
   {
@@ -82,7 +71,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-23T15:29:12Z",
+   "first_seen": "2026-12-23T16:21:46Z",
    "seeded": false
   },
   {
@@ -93,7 +82,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-23T15:29:12Z",
+   "first_seen": "2026-12-23T16:21:46Z",
    "seeded": false
   },
   {
@@ -104,6 +93,17 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
+   "first_seen": "2026-12-23T16:21:46Z",
+   "seeded": false
+  },
+  {
+   "id": "e376744e216b47b7",
+   "title": "सामाजिक न्याय और अधिकारिता मंत्रालय ने पोस्ट-मैट्रिक छात्रवृत्ति योजना के माध्यम से अ...",
+   "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2354205",
+   "source": "pib",
+   "source_name": "PIB (Press Info Bureau)",
+   "group": "General",
+   "category": "scholarship",
    "first_seen": "2026-12-23T15:29:12Z",
    "seeded": false
   },
