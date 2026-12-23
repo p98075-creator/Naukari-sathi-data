@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-23T09:19:57Z",
+ "generated_at": "2026-12-23T11:53:43Z",
  "categories": [
   "job",
   "admit_card",
@@ -49,7 +49,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-23T09:19:57Z",
+   "first_seen": "2026-12-23T11:53:43Z",
    "seeded": false
   },
   {
@@ -60,7 +60,29 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-23T09:19:57Z",
+   "first_seen": "2026-12-23T11:53:43Z",
+   "seeded": false
+  },
+  {
+   "id": "7757b188c6fa620d",
+   "title": "Rectt Test : 704 Posts of Vice-Principal in Education department, GNCTD",
+   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/27094/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-23T11:53:43Z",
+   "seeded": false
+  },
+  {
+   "id": "682be3ed07e54902",
+   "title": "Rectt Test : 124 Posts of Principal in Education Department, GNCTD",
+   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/27090/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-23T11:53:43Z",
    "seeded": false
   },
   {
@@ -71,7 +93,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-23T09:19:57Z",
+   "first_seen": "2026-12-23T11:53:43Z",
    "seeded": false
   },
   {
@@ -82,7 +104,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-23T09:19:57Z",
+   "first_seen": "2026-12-23T11:53:43Z",
    "seeded": false
   },
   {
@@ -93,7 +115,7 @@
    "source_name": "IBPS",
    "group": "Banking",
    "category": "job",
-   "first_seen": "2026-12-23T09:19:57Z",
+   "first_seen": "2026-12-23T11:53:43Z",
    "seeded": false
   },
   {
