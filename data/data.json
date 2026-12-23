@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-23T06:14:19Z",
+ "generated_at": "2026-12-23T07:28:01Z",
  "categories": [
   "job",
   "admit_card",
@@ -49,7 +49,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-23T06:14:19Z",
+   "first_seen": "2026-12-23T07:28:01Z",
    "seeded": false
   },
   {
@@ -60,7 +60,40 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-23T06:14:19Z",
+   "first_seen": "2026-12-23T07:28:01Z",
+   "seeded": false
+  },
+  {
+   "id": "4602bdf499628b42",
+   "title": "Advt No.ISTRAC:02:2026 dated 27.06.2026,Date of conducting the Skill Test: 07-16 December 2026. Read More",
+   "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "job",
+   "first_seen": "2026-12-23T07:28:01Z",
+   "seeded": false
+  },
+  {
+   "id": "37873e4a54d1dc08",
+   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Documents to be submitted by the candidates shortlisted for attending the interview for Computer Science and Mechanical disciplines Read More",
+   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "job",
+   "first_seen": "2026-12-23T07:28:01Z",
+   "seeded": false
+  },
+  {
+   "id": "29f6e122fae219a8",
+   "title": "Scores of Online Preliminary Examination for CRP-RRBs-XV - Officers Scale I",
+   "url": "https://www.ibps.in/index.php/rural-bank-xv/",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-23T07:28:01Z",
    "seeded": false
   },
   {
@@ -97,42 +130,9 @@
    "seeded": false
   },
   {
-   "id": "4602bdf499628b42",
-   "title": "Advt No.ISTRAC:02:2026 dated 27.06.2026,Date of conducting the Skill Test: 07-16 December 2026. Read More",
-   "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-23T06:14:19Z",
-   "seeded": false
-  },
-  {
-   "id": "37873e4a54d1dc08",
-   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Documents to be submitted by the candidates shortlisted for attending the interview for Computer Science and Mechanical disciplines Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-23T06:14:19Z",
-   "seeded": false
-  },
-  {
    "id": "2e65108e1d9aac2d",
    "title": "BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26",
    "url": "https://ibpsreg.ibps.in/bomgeooct26/",
-   "source": "ibps",
-   "source_name": "IBPS",
-   "group": "Banking",
-   "category": "job",
-   "first_seen": "2026-12-23T06:14:19Z",
-   "seeded": false
-  },
-  {
-   "id": "29f6e122fae219a8",
-   "title": "Scores of Online Preliminary Examination for CRP-RRBs-XV - Officers Scale I",
-   "url": "https://www.ibps.in/index.php/rural-bank-xv/",
    "source": "ibps",
    "source_name": "IBPS",
    "group": "Banking",
