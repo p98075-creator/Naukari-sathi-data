@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-23T11:53:43Z",
+ "generated_at": "2026-12-23T12:43:09Z",
  "categories": [
   "job",
   "admit_card",
@@ -42,6 +42,50 @@
  ],
  "items": [
   {
+   "id": "fc0c955ea739a9e8",
+   "title": "08 Jan 2027 NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUDICIAL SERVICE CIVIL JUDGE (JUNIOR DIVISION) EXAMINATION-2026",
+   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYded7A36E6G0R",
+   "source": "up_uppsc",
+   "source_name": "UPPSC (UP)",
+   "group": "State",
+   "category": "job",
+   "first_seen": "2026-12-23T12:43:09Z",
+   "seeded": false
+  },
+  {
+   "id": "dece701bcfd77b5b",
+   "title": "Rectt Test : 01 Post of Superintendent (Legal), Ministry of Law and Justice",
+   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/27582/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-23T12:43:09Z",
+   "seeded": false
+  },
+  {
+   "id": "cbcd3f9e84c63174",
+   "title": "Rectt Test : 05 Posts of Assistant Public Prosecutor in Central Bureau of Investigation",
+   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/27585/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-23T12:43:09Z",
+   "seeded": false
+  },
+  {
+   "id": "c922232bd1dd7322",
+   "title": "Rectt Test : 01 Post of Assistant Government Advocate, Ministry of Law and Justice",
+   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/6198/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-23T12:43:09Z",
+   "seeded": false
+  },
+  {
    "id": "b781fd1696616aab",
    "title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
    "url": "https://www.isro.gov.in/DOSRecruitment10.html",
@@ -49,7 +93,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-23T11:53:43Z",
+   "first_seen": "2026-12-23T12:43:09Z",
    "seeded": false
   },
   {
@@ -60,7 +104,205 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-23T11:53:43Z",
+   "first_seen": "2026-12-23T12:43:09Z",
+   "seeded": false
+  },
+  {
+   "id": "a2562263fab876df",
+   "title": "Rectt Test : 02 Post of Additional Legal Adviser, Ministry of Law and Justice",
+   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/6242/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-23T12:43:09Z",
+   "seeded": false
+  },
+  {
+   "id": "9a2b1d949572f17d",
+   "title": "Rectt Test : 05 Posts of Additional Government Advocate, Ministry of Law and Justice",
+   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/6244/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-23T12:43:09Z",
+   "seeded": false
+  },
+  {
+   "id": "847984922f6e898e",
+   "title": "Rectt Test : 18 Posts of Company Prosecutor, Ministry of Corporate Affairs",
+   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/27574/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-23T12:43:09Z",
+   "seeded": false
+  },
+  {
+   "id": "736bc25b9a614d93",
+   "title": "APPLY ONLINE (Online Registration Extended till 30.12.2026)",
+   "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
+   "source": "sbi",
+   "source_name": "SBI Careers",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-23T12:43:09Z",
+   "seeded": false
+  },
+  {
+   "id": "7284437662fa2787",
+   "title": "Rectt Test : 100 Posts of Examiner of Trade Marks & Geographical Indications",
+   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/27568/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-23T12:43:09Z",
+   "seeded": false
+  },
+  {
+   "id": "63e6af0025974d07",
+   "title": "Rectt Test : 12 Posts of Deputy Legal Adviser, Ministry of Law and Justice",
+   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/23467/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-23T12:43:09Z",
+   "seeded": false
+  },
+  {
+   "id": "628dd7c68f8ca2f9",
+   "title": "Rectt Test : 12 Posts of Legal Officer, Ministry of Civil Aviation",
+   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/27576/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-23T12:43:09Z",
+   "seeded": false
+  },
+  {
+   "id": "57185dfaa5d76e71",
+   "title": "Rectt Test : 140 Posts of Assistant Public Prosecutor, Government of NCT of Delhi",
+   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/27587/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-23T12:43:09Z",
+   "seeded": false
+  },
+  {
+   "id": "56e5cd00bbe0546f",
+   "title": "Rectt Test : 03 Posts of Law Officer, Government of NCT of Delhi",
+   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/27589/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-23T12:43:09Z",
+   "seeded": false
+  },
+  {
+   "id": "49d404aa6df31ce1",
+   "title": "Rectt Test : 01 Post of Prosecutor in Serious Fraud Investigation Office (SFIO)",
+   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/27570/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-23T12:43:09Z",
+   "seeded": false
+  },
+  {
+   "id": "4602bdf499628b42",
+   "title": "Advt No.ISTRAC:02:2026 dated 27.06.2026,Date of conducting the Skill Test: 07-16 December 2026. Read More",
+   "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "job",
+   "first_seen": "2026-12-23T12:43:09Z",
+   "seeded": false
+  },
+  {
+   "id": "41a996b03cde4bf2",
+   "title": "Rectt Test : 02 Posts of Deputy Government Advocate, Ministry of Law and Justice",
+   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/6233/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-23T12:43:09Z",
+   "seeded": false
+  },
+  {
+   "id": "3fbffcb8dd185b34",
+   "title": "Rectt Test : 12 Posts of Assistant Legal Adviser, Ministry of Finance",
+   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/27572/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-23T12:43:09Z",
+   "seeded": false
+  },
+  {
+   "id": "3bc0258b2cdfe056",
+   "title": "Rectt Test : 16 Posts of Assistant Legal Adviser, Ministry of Law and Justice",
+   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/22415/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-23T12:43:09Z",
+   "seeded": false
+  },
+  {
+   "id": "37873e4a54d1dc08",
+   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Documents to be submitted by the candidates shortlisted for attending the interview for Computer Science and Mechanical disciplines Read More",
+   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "job",
+   "first_seen": "2026-12-23T12:43:09Z",
+   "seeded": false
+  },
+  {
+   "id": "2c7317c9b870b44f",
+   "title": "NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUD..",
+   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE",
+   "source": "up_uppsc",
+   "source_name": "UPPSC (UP)",
+   "group": "State",
+   "category": "job",
+   "first_seen": "2026-12-23T12:43:09Z",
+   "seeded": false
+  },
+  {
+   "id": "2bfe41bc3d688e9c",
+   "title": "Rectt Test : 05 Posts of Assistant Public Prosecutor, Government of Puducherry",
+   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/27578/",
+   "source": "upsc_whatsnew",
+   "source_name": "UPSC What's New",
+   "group": "UPSC",
+   "category": "job",
+   "first_seen": "2026-12-23T12:43:09Z",
+   "seeded": false
+  },
+  {
+   "id": "29f6e122fae219a8",
+   "title": "Scores of Online Preliminary Examination for CRP-RRBs-XV - Officers Scale I",
+   "url": "https://www.ibps.in/index.php/rural-bank-xv/",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-23T12:43:09Z",
    "seeded": false
   },
   {
@@ -81,39 +323,6 @@
    "source": "upsc_whatsnew",
    "source_name": "UPSC What's New",
    "group": "UPSC",
-   "category": "job",
-   "first_seen": "2026-12-23T11:53:43Z",
-   "seeded": false
-  },
-  {
-   "id": "4602bdf499628b42",
-   "title": "Advt No.ISTRAC:02:2026 dated 27.06.2026,Date of conducting the Skill Test: 07-16 December 2026. Read More",
-   "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-23T11:53:43Z",
-   "seeded": false
-  },
-  {
-   "id": "37873e4a54d1dc08",
-   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Documents to be submitted by the candidates shortlisted for attending the interview for Computer Science and Mechanical disciplines Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-23T11:53:43Z",
-   "seeded": false
-  },
-  {
-   "id": "29f6e122fae219a8",
-   "title": "Scores of Online Preliminary Examination for CRP-RRBs-XV - Officers Scale I",
-   "url": "https://www.ibps.in/index.php/rural-bank-xv/",
-   "source": "ibps",
-   "source_name": "IBPS",
-   "group": "Banking",
    "category": "job",
    "first_seen": "2026-12-23T11:53:43Z",
    "seeded": false
