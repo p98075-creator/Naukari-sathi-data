@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-23T03:18:50Z",
+ "generated_at": "2026-12-23T04:20:04Z",
  "categories": [
   "job",
   "admit_card",
@@ -42,17 +42,6 @@
  ],
  "items": [
   {
-   "id": "e26ac19d3c974a4b",
-   "title": "एमओएसजेई ने पोस्ट-मैट्रिक छात्रवृत्ति योजना के माध्यम से अनुसूचित जाति के विद्यार्थिय...",
-   "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2353591",
-   "source": "pib",
-   "source_name": "PIB (Press Info Bureau)",
-   "group": "General",
-   "category": "scholarship",
-   "first_seen": "2026-12-23T03:18:50Z",
-   "seeded": false
-  },
-  {
    "id": "b781fd1696616aab",
    "title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
    "url": "https://www.isro.gov.in/DOSRecruitment10.html",
@@ -60,7 +49,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-23T03:18:50Z",
+   "first_seen": "2026-12-23T04:20:04Z",
    "seeded": false
   },
   {
@@ -71,7 +60,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-23T03:18:50Z",
+   "first_seen": "2026-12-23T04:20:04Z",
+   "seeded": false
+  },
+  {
+   "id": "736bc25b9a614d93",
+   "title": "APPLY ONLINE (Online Registration Extended till 30.12.2026)",
+   "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
+   "source": "sbi",
+   "source_name": "SBI Careers",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-23T04:20:04Z",
    "seeded": false
   },
   {
@@ -82,7 +82,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-23T03:18:50Z",
+   "first_seen": "2026-12-23T04:20:04Z",
    "seeded": false
   },
   {
@@ -93,7 +93,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-23T03:18:50Z",
+   "first_seen": "2026-12-23T04:20:04Z",
    "seeded": false
   },
   {
@@ -104,6 +104,17 @@
    "source_name": "IBPS",
    "group": "Banking",
    "category": "job",
+   "first_seen": "2026-12-23T04:20:04Z",
+   "seeded": false
+  },
+  {
+   "id": "e26ac19d3c974a4b",
+   "title": "एमओएसजेई ने पोस्ट-मैट्रिक छात्रवृत्ति योजना के माध्यम से अनुसूचित जाति के विद्यार्थिय...",
+   "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2353591",
+   "source": "pib",
+   "source_name": "PIB (Press Info Bureau)",
+   "group": "General",
+   "category": "scholarship",
    "first_seen": "2026-12-23T03:18:50Z",
    "seeded": false
   },
