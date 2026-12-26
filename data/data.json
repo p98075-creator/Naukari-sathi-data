@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-24T23:47:08Z",
+ "generated_at": "2026-12-26T09:39:48Z",
  "categories": [
   "job",
   "admit_card",
@@ -49,7 +49,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-24T23:47:08Z",
+   "first_seen": "2026-12-26T09:39:48Z",
    "seeded": false
   },
   {
@@ -60,7 +60,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-24T23:47:08Z",
+   "first_seen": "2026-12-26T09:39:48Z",
+   "seeded": false
+  },
+  {
+   "id": "736bc25b9a614d93",
+   "title": "APPLY ONLINE (Online Registration Extended till 30.12.2026)",
+   "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
+   "source": "sbi",
+   "source_name": "SBI Careers",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-26T09:39:48Z",
    "seeded": false
   },
   {
@@ -71,7 +82,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-24T23:47:08Z",
+   "first_seen": "2026-12-26T09:39:48Z",
    "seeded": false
   },
   {
@@ -82,7 +93,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-24T23:47:08Z",
+   "first_seen": "2026-12-26T09:39:48Z",
    "seeded": false
   },
   {
