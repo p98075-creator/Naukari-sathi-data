@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-26T15:55:16Z",
+ "generated_at": "2026-12-26T19:55:08Z",
  "categories": [
   "job",
   "admit_card",
@@ -42,6 +42,17 @@
  ],
  "items": [
   {
+   "id": "fedb9110da410dc5",
+   "title": "13 Dec 2027 RESULT OF ADVT. NO. D-1/E-1/2026,MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)/ASSISTANT PROFESSOR EMERGENCY MEDICINE, S-08/43",
+   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagn3Lnqaz4gdqx9TZEVjD3pj",
+   "source": "up_uppsc",
+   "source_name": "UPPSC (UP)",
+   "group": "State",
+   "category": "result",
+   "first_seen": "2026-12-26T19:55:08Z",
+   "seeded": false
+  },
+  {
    "id": "b781fd1696616aab",
    "title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
    "url": "https://www.isro.gov.in/DOSRecruitment10.html",
@@ -49,7 +60,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-26T15:55:16Z",
+   "first_seen": "2026-12-26T19:55:08Z",
    "seeded": false
   },
   {
@@ -60,7 +71,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-26T15:55:16Z",
+   "first_seen": "2026-12-26T19:55:08Z",
+   "seeded": false
+  },
+  {
+   "id": "81bb0d84bf8505e4",
+   "title": "E-Gazetted Notification in r/o Awardees of Medal for Gallantry (GM), President Medal for Distinguished Service (PSM) and (MSM) awarded on the occasion of Independence Day-2026 -reg.",
+   "url": "https://www.mha.gov.in/files/whats_new_documents/EGazetteID_23122026.pdf",
+   "source": "capf",
+   "source_name": "CAPF / MHA",
+   "group": "Defence",
+   "category": "job",
+   "first_seen": "2026-12-26T19:55:08Z",
    "seeded": false
   },
   {
@@ -71,7 +93,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-26T15:55:16Z",
+   "first_seen": "2026-12-26T19:55:08Z",
+   "seeded": false
+  },
+  {
+   "id": "39cd9442bd85cac5",
+   "title": "Vacancy announcement for the post of Deputy Police Commissioner, D-1 in MINUSCA – reg.",
+   "url": "https://www.mha.gov.in/files/whats_new_documents/Police2__22092026.pdf",
+   "source": "capf",
+   "source_name": "CAPF / MHA",
+   "group": "Defence",
+   "category": "job",
+   "first_seen": "2026-12-26T19:55:08Z",
    "seeded": false
   },
   {
@@ -82,7 +115,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-26T15:55:16Z",
+   "first_seen": "2026-12-26T19:55:08Z",
    "seeded": false
   },
   {
