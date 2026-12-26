@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-26T19:55:08Z",
+ "generated_at": "2026-12-26T23:22:50Z",
  "categories": [
   "job",
   "admit_card",
@@ -42,17 +42,6 @@
  ],
  "items": [
   {
-   "id": "fedb9110da410dc5",
-   "title": "13 Dec 2027 RESULT OF ADVT. NO. D-1/E-1/2026,MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)/ASSISTANT PROFESSOR EMERGENCY MEDICINE, S-08/43",
-   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagn3Lnqaz4gdqx9TZEVjD3pj",
-   "source": "up_uppsc",
-   "source_name": "UPPSC (UP)",
-   "group": "State",
-   "category": "result",
-   "first_seen": "2026-12-26T19:55:08Z",
-   "seeded": false
-  },
-  {
    "id": "b781fd1696616aab",
    "title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
    "url": "https://www.isro.gov.in/DOSRecruitment10.html",
@@ -60,7 +49,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-26T19:55:08Z",
+   "first_seen": "2026-12-26T23:22:50Z",
    "seeded": false
   },
   {
@@ -71,6 +60,39 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
+   "first_seen": "2026-12-26T23:22:50Z",
+   "seeded": false
+  },
+  {
+   "id": "4602bdf499628b42",
+   "title": "Advt No.ISTRAC:02:2026 dated 27.06.2026,Date of conducting the Skill Test: 07-16 December 2026. Read More",
+   "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "job",
+   "first_seen": "2026-12-26T23:22:50Z",
+   "seeded": false
+  },
+  {
+   "id": "37873e4a54d1dc08",
+   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Documents to be submitted by the candidates shortlisted for attending the interview for Computer Science and Mechanical disciplines Read More",
+   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "job",
+   "first_seen": "2026-12-26T23:22:50Z",
+   "seeded": false
+  },
+  {
+   "id": "fedb9110da410dc5",
+   "title": "13 Dec 2027 RESULT OF ADVT. NO. D-1/E-1/2026,MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)/ASSISTANT PROFESSOR EMERGENCY MEDICINE, S-08/43",
+   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagn3Lnqaz4gdqx9TZEVjD3pj",
+   "source": "up_uppsc",
+   "source_name": "UPPSC (UP)",
+   "group": "State",
+   "category": "result",
    "first_seen": "2026-12-26T19:55:08Z",
    "seeded": false
   },
@@ -86,34 +108,12 @@
    "seeded": false
   },
   {
-   "id": "4602bdf499628b42",
-   "title": "Advt No.ISTRAC:02:2026 dated 27.06.2026,Date of conducting the Skill Test: 07-16 December 2026. Read More",
-   "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-26T19:55:08Z",
-   "seeded": false
-  },
-  {
    "id": "39cd9442bd85cac5",
    "title": "Vacancy announcement for the post of Deputy Police Commissioner, D-1 in MINUSCA – reg.",
    "url": "https://www.mha.gov.in/files/whats_new_documents/Police2__22092026.pdf",
    "source": "capf",
    "source_name": "CAPF / MHA",
    "group": "Defence",
-   "category": "job",
-   "first_seen": "2026-12-26T19:55:08Z",
-   "seeded": false
-  },
-  {
-   "id": "37873e4a54d1dc08",
-   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Documents to be submitted by the candidates shortlisted for attending the interview for Computer Science and Mechanical disciplines Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
    "category": "job",
    "first_seen": "2026-12-26T19:55:08Z",
    "seeded": false
