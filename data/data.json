@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-27T09:28:51Z",
+ "generated_at": "2026-12-28T18:59:38Z",
  "categories": [
   "job",
   "admit_card",
@@ -49,7 +49,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-27T09:28:51Z",
+   "first_seen": "2026-12-28T18:59:38Z",
    "seeded": false
   },
   {
@@ -60,7 +60,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-27T09:28:51Z",
+   "first_seen": "2026-12-28T18:59:38Z",
    "seeded": false
   },
   {
@@ -71,18 +71,29 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-27T09:28:51Z",
+   "first_seen": "2026-12-28T18:59:38Z",
    "seeded": false
   },
   {
-   "id": "37873e4a54d1dc08",
-   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Documents to be submitted by the candidates shortlisted for attending the interview for Computer Science and Mechanical disciplines Read More",
+   "id": "328d83d65e6136e7",
+   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Electronics Discipline - No candidates are qualified as per the guidelines stipulated in the advertisement. Read More",
    "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
    "source": "isro",
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-27T09:28:51Z",
+   "first_seen": "2026-12-28T18:59:38Z",
+   "seeded": false
+  },
+  {
+   "id": "121ece06eed88a0f",
+   "title": "Engagement of Part-Time Medical Consultant (MC) in the Bank on Contract Basis with Fixed Hourly Remuneration, Kolkata",
+   "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5269",
+   "source": "rbi",
+   "source_name": "RBI Recruitment",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-28T18:59:38Z",
    "seeded": false
   },
   {
