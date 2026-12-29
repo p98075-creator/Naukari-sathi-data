@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T17:42:39Z",
+ "generated_at": "2026-12-29T22:51:57Z",
  "categories": [
   "job",
   "admit_card",
@@ -42,6 +42,50 @@
  ],
  "items": [
   {
+   "id": "b781fd1696616aab",
+   "title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
+   "url": "https://www.isro.gov.in/DOSRecruitment10.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "job",
+   "first_seen": "2026-12-29T22:51:57Z",
+   "seeded": false
+  },
+  {
+   "id": "aa33faa9284ff973",
+   "title": "Schedule of Interview for the post of Sci/ Eng.- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026. Read More",
+   "url": "https://www.isro.gov.in/URSCRecruitment2026_1.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "exam_date",
+   "first_seen": "2026-12-29T22:51:57Z",
+   "seeded": false
+  },
+  {
+   "id": "736bc25b9a614d93",
+   "title": "APPLY ONLINE (Online Registration Extended till 30.12.2026)",
+   "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
+   "source": "sbi",
+   "source_name": "SBI Careers",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-29T22:51:57Z",
+   "seeded": false
+  },
+  {
+   "id": "328d83d65e6136e7",
+   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Electronics Discipline - No candidates are qualified as per the guidelines stipulated in the advertisement. Read More",
+   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "job",
+   "first_seen": "2026-12-29T22:51:57Z",
+   "seeded": false
+  },
+  {
    "id": "c956492334bfac58",
    "title": "NOTICE TO THE CANDIDATES FOR PHYSICAL SCREENING TEST (PST) FOR THE POSTS OF MALE CONSTABLE (GD) AND MALE CONSTABLE (GOVERNMENT RAILWAY POLICE) AGAINST ADVERTISEMENT NO. 01/2026, CATEGORY NO. 01 AND 03 OF POLICE DEPARTMENT, HARYANA. | 2026-12-29",
    "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-c259a107003b/publicNotice",
@@ -64,39 +108,6 @@
    "seeded": false
   },
   {
-   "id": "b781fd1696616aab",
-   "title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
-   "url": "https://www.isro.gov.in/DOSRecruitment10.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-29T17:42:39Z",
-   "seeded": false
-  },
-  {
-   "id": "aa33faa9284ff973",
-   "title": "Schedule of Interview for the post of Sci/ Eng.- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026. Read More",
-   "url": "https://www.isro.gov.in/URSCRecruitment2026_1.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "exam_date",
-   "first_seen": "2026-12-29T17:42:39Z",
-   "seeded": false
-  },
-  {
-   "id": "736bc25b9a614d93",
-   "title": "APPLY ONLINE (Online Registration Extended till 30.12.2026)",
-   "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
-   "source": "sbi",
-   "source_name": "SBI Careers",
-   "group": "Banking",
-   "category": "job",
-   "first_seen": "2026-12-29T17:42:39Z",
-   "seeded": false
-  },
-  {
    "id": "58163730f93de9b3",
    "title": "Advt No.ISTRAC:02:2026 dated 27.06.2026 - Selection results Read More",
    "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
@@ -104,17 +115,6 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "result",
-   "first_seen": "2026-12-29T17:42:39Z",
-   "seeded": false
-  },
-  {
-   "id": "328d83d65e6136e7",
-   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Electronics Discipline - No candidates are qualified as per the guidelines stipulated in the advertisement. Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
    "first_seen": "2026-12-29T17:42:39Z",
    "seeded": false
   },
@@ -3800,17 +3800,6 @@
    "source_name": "CSBC Bihar Police",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2026-12-09T11:05:23Z",
-   "seeded": true
-  },
-  {
-   "id": "2974d2bd6f2568a5",
-   "title": "Advt. No. ISTRAC:02:2026 dated 27.06.2026 - The Computer Based Test (CBT) is scheduled on 25.09.2026.",
-   "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
    "first_seen": "2026-12-09T11:05:23Z",
    "seeded": true
   },
