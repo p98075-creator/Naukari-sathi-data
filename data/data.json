@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T09:52:24Z",
+ "generated_at": "2026-12-29T17:42:39Z",
  "categories": [
   "job",
   "admit_card",
@@ -42,14 +42,25 @@
  ],
  "items": [
   {
-   "id": "bb25f1b7c25a4ba7",
-   "title": "उत्तर प्रदेश पुलिस उपनिरीक्षक (गोपनीय), पुलिस सहायक उपनिरीक्षक (लिपिक) एवं पुलिस सहायक उपनिरीक्षक (लेखा) के पदों पर सीधी भर्ती -2026 की विज्ञप्ति का प्रकाशन",
-   "url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf",
-   "source": "up_police",
-   "source_name": "UP Police Board",
+   "id": "c956492334bfac58",
+   "title": "NOTICE TO THE CANDIDATES FOR PHYSICAL SCREENING TEST (PST) FOR THE POSTS OF MALE CONSTABLE (GD) AND MALE CONSTABLE (GOVERNMENT RAILWAY POLICE) AGAINST ADVERTISEMENT NO. 01/2026, CATEGORY NO. 01 AND 03 OF POLICE DEPARTMENT, HARYANA. | 2026-12-29",
+   "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-c259a107003b/publicNotice",
+   "source": "haryana_hssc",
+   "source_name": "HSSC (Haryana)",
    "group": "State",
    "category": "job",
-   "first_seen": "2026-12-29T09:52:24Z",
+   "first_seen": "2026-12-29T17:42:39Z",
+   "seeded": false
+  },
+  {
+   "id": "be4c61e4a8fe8055",
+   "title": "पदनाम-पशुधन प्रसार अधिकारी(Advt-76) के अभिलेख सन्निरीक्षा की तिथि",
+   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261229410051751.pdf",
+   "source": "uk_ukssc",
+   "source_name": "UKSSSC (Uttarakhand)",
+   "group": "State",
+   "category": "job",
+   "first_seen": "2026-12-29T17:42:39Z",
    "seeded": false
   },
   {
@@ -60,7 +71,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-29T09:52:24Z",
+   "first_seen": "2026-12-29T17:42:39Z",
    "seeded": false
   },
   {
@@ -71,18 +82,29 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-29T09:52:24Z",
+   "first_seen": "2026-12-29T17:42:39Z",
    "seeded": false
   },
   {
-   "id": "4602bdf499628b42",
-   "title": "Advt No.ISTRAC:02:2026 dated 27.06.2026,Date of conducting the Skill Test: 07-16 December 2026. Read More",
+   "id": "736bc25b9a614d93",
+   "title": "APPLY ONLINE (Online Registration Extended till 30.12.2026)",
+   "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
+   "source": "sbi",
+   "source_name": "SBI Careers",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-29T17:42:39Z",
+   "seeded": false
+  },
+  {
+   "id": "58163730f93de9b3",
+   "title": "Advt No.ISTRAC:02:2026 dated 27.06.2026 - Selection results Read More",
    "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
    "source": "isro",
    "source_name": "ISRO",
    "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-29T09:52:24Z",
+   "category": "result",
+   "first_seen": "2026-12-29T17:42:39Z",
    "seeded": false
   },
   {
@@ -92,6 +114,17 @@
    "source": "isro",
    "source_name": "ISRO",
    "group": "Science",
+   "category": "job",
+   "first_seen": "2026-12-29T17:42:39Z",
+   "seeded": false
+  },
+  {
+   "id": "bb25f1b7c25a4ba7",
+   "title": "उत्तर प्रदेश पुलिस उपनिरीक्षक (गोपनीय), पुलिस सहायक उपनिरीक्षक (लिपिक) एवं पुलिस सहायक उपनिरीक्षक (लेखा) के पदों पर सीधी भर्ती -2026 की विज्ञप्ति का प्रकाशन",
+   "url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf",
+   "source": "up_police",
+   "source_name": "UP Police Board",
+   "group": "State",
    "category": "job",
    "first_seen": "2026-12-29T09:52:24Z",
    "seeded": false
@@ -919,17 +952,6 @@
    "group": "General",
    "category": "result",
    "first_seen": "2026-12-17T12:03:32Z",
-   "seeded": false
-  },
-  {
-   "id": "d16dd3490eafe9b9",
-   "title": "LATEST NOTICE: उत्तर प्रदेश पुलिस उपनिरीक्षक (गोपनीय), पुलिस सहायक उपनिरीक्षक (लिपिक) एवं पुलिस सहायक उपनिरीक्षक (लेखा) के पदों पर सीधी भर्ती -2026 की विज्ञप्ति का प्रकाशन",
-   "url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf",
-   "source": "up_police",
-   "source_name": "UP Police Board",
-   "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-17T08:07:37Z",
    "seeded": false
   },
   {
