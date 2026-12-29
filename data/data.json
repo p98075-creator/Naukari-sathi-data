@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-28T18:59:38Z",
+ "generated_at": "2026-12-29T09:52:24Z",
  "categories": [
   "job",
   "admit_card",
@@ -42,6 +42,17 @@
  ],
  "items": [
   {
+   "id": "bb25f1b7c25a4ba7",
+   "title": "उत्तर प्रदेश पुलिस उपनिरीक्षक (गोपनीय), पुलिस सहायक उपनिरीक्षक (लिपिक) एवं पुलिस सहायक उपनिरीक्षक (लेखा) के पदों पर सीधी भर्ती -2026 की विज्ञप्ति का प्रकाशन",
+   "url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf",
+   "source": "up_police",
+   "source_name": "UP Police Board",
+   "group": "State",
+   "category": "job",
+   "first_seen": "2026-12-29T09:52:24Z",
+   "seeded": false
+  },
+  {
    "id": "b781fd1696616aab",
    "title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
    "url": "https://www.isro.gov.in/DOSRecruitment10.html",
@@ -49,7 +60,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-28T18:59:38Z",
+   "first_seen": "2026-12-29T09:52:24Z",
    "seeded": false
   },
   {
@@ -60,7 +71,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-28T18:59:38Z",
+   "first_seen": "2026-12-29T09:52:24Z",
    "seeded": false
   },
   {
@@ -71,7 +82,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-28T18:59:38Z",
+   "first_seen": "2026-12-29T09:52:24Z",
    "seeded": false
   },
   {
@@ -82,7 +93,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-28T18:59:38Z",
+   "first_seen": "2026-12-29T09:52:24Z",
    "seeded": false
   },
   {
