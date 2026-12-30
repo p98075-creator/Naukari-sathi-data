@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-30T03:14:51Z",
+ "generated_at": "2026-12-30T10:53:29Z",
  "categories": [
   "job",
   "admit_card",
@@ -49,7 +49,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-30T03:14:51Z",
+   "first_seen": "2026-12-30T10:53:29Z",
+   "seeded": false
+  },
+  {
+   "id": "ad3d3c84ee0349cb",
+   "title": "अनुसंधान एवं सांख्यिकी अनुभाग भर्ती परीक्षा के परिणाम",
+   "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2357057",
+   "source": "pib",
+   "source_name": "PIB (Press Info Bureau)",
+   "group": "General",
+   "category": "result",
+   "first_seen": "2026-12-30T10:53:29Z",
    "seeded": false
   },
   {
@@ -60,7 +71,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-30T03:14:51Z",
+   "first_seen": "2026-12-30T10:53:29Z",
+   "seeded": false
+  },
+  {
+   "id": "6dc2f2da2605f68d",
+   "title": "सरकार ने वस्त्र क्षेत्र में पीएलआई योजना के तहत नए आवेदन जमा करने की समय-सीमा 28 फरवर...",
+   "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2357042",
+   "source": "pib",
+   "source_name": "PIB (Press Info Bureau)",
+   "group": "General",
+   "category": "job",
+   "first_seen": "2026-12-30T10:53:29Z",
    "seeded": false
   },
   {
@@ -71,7 +93,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-30T03:14:51Z",
+   "first_seen": "2026-12-30T10:53:29Z",
    "seeded": false
   },
   {
