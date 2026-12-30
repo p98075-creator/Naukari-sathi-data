@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-30T18:15:43Z",
+ "generated_at": "2026-12-30T23:52:56Z",
  "categories": [
   "job",
   "admit_card",
@@ -42,6 +42,50 @@
  ],
  "items": [
   {
+   "id": "b781fd1696616aab",
+   "title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
+   "url": "https://www.isro.gov.in/DOSRecruitment10.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "job",
+   "first_seen": "2026-12-30T23:52:56Z",
+   "seeded": false
+  },
+  {
+   "id": "b33bcd3afb2cafbd",
+   "title": "Notification for Common Recruitment Process for CRP- PO/MTs-XVI",
+   "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-30T23:52:56Z",
+   "seeded": false
+  },
+  {
+   "id": "aa33faa9284ff973",
+   "title": "Schedule of Interview for the post of Sci/ Eng.- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026. Read More",
+   "url": "https://www.isro.gov.in/URSCRecruitment2026_1.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "exam_date",
+   "first_seen": "2026-12-30T23:52:56Z",
+   "seeded": false
+  },
+  {
+   "id": "328d83d65e6136e7",
+   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Electronics Discipline - No candidates are qualified as per the guidelines stipulated in the advertisement. Read More",
+   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "job",
+   "first_seen": "2026-12-30T23:52:56Z",
+   "seeded": false
+  },
+  {
    "id": "b78844bad6edc842",
    "title": "संसदीय प्रश्न : राष्ट्रीय साधन-सह-योग्यता छात्रवृत्ति के अंतर्गत निधियों का उपयोग",
    "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2357464",
@@ -53,45 +97,12 @@
    "seeded": false
   },
   {
-   "id": "b781fd1696616aab",
-   "title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
-   "url": "https://www.isro.gov.in/DOSRecruitment10.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2026-12-30T18:15:43Z",
-   "seeded": false
-  },
-  {
-   "id": "aa33faa9284ff973",
-   "title": "Schedule of Interview for the post of Sci/ Eng.- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026. Read More",
-   "url": "https://www.isro.gov.in/URSCRecruitment2026_1.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "exam_date",
-   "first_seen": "2026-12-30T18:15:43Z",
-   "seeded": false
-  },
-  {
    "id": "9b99ea30ba09b2f5",
    "title": "NOTICE TO THE CANDIDATES FOR PHYSICAL MEASUREMENT TEST (PMT) FOR MALE CONSTABLE (GD) AND MALE CONSTABLE (GOVERNMENT RAILWAY POLICE) AGAINST ADVERTISEMENT NO. 01/2026, CATEGORY NO. 01 AND 03 OF POLICE DEPARTMENT, HARYANA. | 2026-12-30",
    "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-c6c316cd003e/publicNotice",
    "source": "haryana_hssc",
    "source_name": "HSSC (Haryana)",
    "group": "State",
-   "category": "job",
-   "first_seen": "2026-12-30T18:15:43Z",
-   "seeded": false
-  },
-  {
-   "id": "328d83d65e6136e7",
-   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Electronics Discipline - No candidates are qualified as per the guidelines stipulated in the advertisement. Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
    "category": "job",
    "first_seen": "2026-12-30T18:15:43Z",
    "seeded": false
