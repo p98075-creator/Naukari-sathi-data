@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-30T23:52:56Z",
+ "generated_at": "2026-12-31T04:57:55Z",
  "categories": [
   "job",
   "admit_card",
@@ -49,18 +49,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-30T23:52:56Z",
+   "first_seen": "2026-12-31T04:57:55Z",
    "seeded": false
   },
   {
-   "id": "b33bcd3afb2cafbd",
-   "title": "Notification for Common Recruitment Process for CRP- PO/MTs-XVI",
-   "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
-   "source": "ibps",
-   "source_name": "IBPS",
+   "id": "b2d10421518807be",
+   "title": "Edit Window for Candidates to Modify/ Rectify Application Form - Recruitment for the Post of Officers in Grade ‘A’ (Direct Recruit-DR) (On Probation-OP) (General) in Combined Seniority Group (CSG) Cadre - Panel Year (PY) - 2026 in Reserve Bank of India (RBI)",
+   "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5272",
+   "source": "rbi",
+   "source_name": "RBI Recruitment",
    "group": "Banking",
    "category": "job",
-   "first_seen": "2026-12-30T23:52:56Z",
+   "first_seen": "2026-12-31T04:57:55Z",
    "seeded": false
   },
   {
@@ -71,7 +71,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-30T23:52:56Z",
+   "first_seen": "2026-12-31T04:57:55Z",
    "seeded": false
   },
   {
@@ -81,6 +81,17 @@
    "source": "isro",
    "source_name": "ISRO",
    "group": "Science",
+   "category": "job",
+   "first_seen": "2026-12-31T04:57:55Z",
+   "seeded": false
+  },
+  {
+   "id": "b33bcd3afb2cafbd",
+   "title": "Notification for Common Recruitment Process for CRP- PO/MTs-XVI",
+   "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
    "category": "job",
    "first_seen": "2026-12-30T23:52:56Z",
    "seeded": false
