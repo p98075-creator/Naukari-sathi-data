@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-31T04:57:55Z",
+ "generated_at": "2026-12-31T12:55:39Z",
  "categories": [
   "job",
   "admit_card",
@@ -42,6 +42,17 @@
  ],
  "items": [
   {
+   "id": "e4b87c83ebb4baa3",
+   "title": "NABFID Recruitment of Officers (Senior Analyst Grade) On Full Term (Regular Basis) Registration From 31-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/nabsagnov26/",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-31T12:55:39Z",
+   "seeded": false
+  },
+  {
    "id": "b781fd1696616aab",
    "title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
    "url": "https://www.isro.gov.in/DOSRecruitment10.html",
@@ -49,18 +60,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-31T04:57:55Z",
-   "seeded": false
-  },
-  {
-   "id": "b2d10421518807be",
-   "title": "Edit Window for Candidates to Modify/ Rectify Application Form - Recruitment for the Post of Officers in Grade ‘A’ (Direct Recruit-DR) (On Probation-OP) (General) in Combined Seniority Group (CSG) Cadre - Panel Year (PY) - 2026 in Reserve Bank of India (RBI)",
-   "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5272",
-   "source": "rbi",
-   "source_name": "RBI Recruitment",
-   "group": "Banking",
-   "category": "job",
-   "first_seen": "2026-12-31T04:57:55Z",
+   "first_seen": "2026-12-31T12:55:39Z",
    "seeded": false
   },
   {
@@ -71,7 +71,40 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2026-12-31T04:57:55Z",
+   "first_seen": "2026-12-31T12:55:39Z",
+   "seeded": false
+  },
+  {
+   "id": "9b0f378d12e6299a",
+   "title": "UIICL Recruitment of Assistant Registration From 26-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/uiiclajul26/",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-31T12:55:39Z",
+   "seeded": false
+  },
+  {
+   "id": "812c4edc6a6766dd",
+   "title": "पदनाम-लेखाकार/सहायक लेखाकार/कार्यालय सहायक तृतीय(लेखा)/कैशियर कम सहायक लेखाकार(Advt-79) के विज्ञापित पदों से सम्बंधित संशोधन",
+   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612311133965333.pdf",
+   "source": "uk_ukssc",
+   "source_name": "UKSSSC (Uttarakhand)",
+   "group": "State",
+   "category": "job",
+   "first_seen": "2026-12-31T12:55:39Z",
+   "seeded": false
+  },
+  {
+   "id": "642860cede0ea8c3",
+   "title": "NABFID Recruitment of Officers (Senior Analyst Grade) on Fixed Term Basis (On Contract) Registration From 31-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/naboftnov26/",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-31T12:55:39Z",
    "seeded": false
   },
   {
@@ -81,6 +114,28 @@
    "source": "isro",
    "source_name": "ISRO",
    "group": "Science",
+   "category": "job",
+   "first_seen": "2026-12-31T12:55:39Z",
+   "seeded": false
+  },
+  {
+   "id": "1008e1df63490d07",
+   "title": "OICL Recruitment of 596 Administrative Officers (Scale-I) Registration From 29-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/oiclaoapr26/",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2026-12-31T12:55:39Z",
+   "seeded": false
+  },
+  {
+   "id": "b2d10421518807be",
+   "title": "Edit Window for Candidates to Modify/ Rectify Application Form - Recruitment for the Post of Officers in Grade ‘A’ (Direct Recruit-DR) (On Probation-OP) (General) in Combined Seniority Group (CSG) Cadre - Panel Year (PY) - 2026 in Reserve Bank of India (RBI)",
+   "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5272",
+   "source": "rbi",
+   "source_name": "RBI Recruitment",
+   "group": "Banking",
    "category": "job",
    "first_seen": "2026-12-31T04:57:55Z",
    "seeded": false
