@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-31T12:55:39Z",
+ "generated_at": "2026-12-31T20:25:10Z",
  "categories": [
   "job",
   "admit_card",
@@ -42,14 +42,14 @@
  ],
  "items": [
   {
-   "id": "e4b87c83ebb4baa3",
-   "title": "NABFID Recruitment of Officers (Senior Analyst Grade) On Full Term (Regular Basis) Registration From 31-Dec-2026",
-   "url": "https://ibpsreg.ibps.in/nabsagnov26/",
+   "id": "c8176aa380c295fc",
+   "title": "Notification for Common Recruitment Process for CRP- SPL-XVI",
+   "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf",
    "source": "ibps",
    "source_name": "IBPS",
    "group": "Banking",
    "category": "job",
-   "first_seen": "2026-12-31T12:55:39Z",
+   "first_seen": "2026-12-31T20:25:10Z",
    "seeded": false
   },
   {
@@ -60,7 +60,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2026-12-31T12:55:39Z",
+   "first_seen": "2026-12-31T20:25:10Z",
    "seeded": false
   },
   {
@@ -71,6 +71,61 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
+   "first_seen": "2026-12-31T20:25:10Z",
+   "seeded": false
+  },
+  {
+   "id": "a3abeb056a1d9336",
+   "title": "आयोग द्वारा सीधी भर्ती के माध्यम से प्रशिक्षण एवं सेवायोजन निदेशालय, उत्तराखण्ड के अंतर्गत राजकीय औद्योगिक प्रशिक्षण संस्थानों में अनुदेशक संवर्ग (समूह ‘ग’) के रिक्त पदों पर चयन हेतु विज्ञापन",
+   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261231556416573.pdf",
+   "source": "uk_ukssc",
+   "source_name": "UKSSSC (Uttarakhand)",
+   "group": "State",
+   "category": "job",
+   "first_seen": "2026-12-31T20:25:10Z",
+   "seeded": false
+  },
+  {
+   "id": "637680e9999183eb",
+   "title": "आईआईएमसी ने शैक्षणिक सत्र 2026-27 के लिए पीएचडी प्रवेश की घोषणा की; आवेदन 1 जनवरी से ...",
+   "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2357862",
+   "source": "pib",
+   "source_name": "PIB (Press Info Bureau)",
+   "group": "General",
+   "category": "job",
+   "first_seen": "2026-12-31T20:25:10Z",
+   "seeded": false
+  },
+  {
+   "id": "328d83d65e6136e7",
+   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Electronics Discipline - No candidates are qualified as per the guidelines stipulated in the advertisement. Read More",
+   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "job",
+   "first_seen": "2026-12-31T20:25:10Z",
+   "seeded": false
+  },
+  {
+   "id": "2839d1ce2e0e6a2c",
+   "title": "उत्तराखण्ड के डॉ. रघुनन्दन सिंह टोलिया उत्तराखण्ड प्रशासन अकादमी,एवं उच्च शिक्षा निदेशालय,उत्तराखण्ड के अंतर्गत उप पुस्तकालयाध्यक्ष एवं पुस्तकालय लिपिक (समूह ‘ग’) के रिक्त पदों पर चयन हेतु विज्ञापन।",
+   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261231578648772.pdf",
+   "source": "uk_ukssc",
+   "source_name": "UKSSSC (Uttarakhand)",
+   "group": "State",
+   "category": "job",
+   "first_seen": "2026-12-31T20:25:10Z",
+   "seeded": false
+  },
+  {
+   "id": "e4b87c83ebb4baa3",
+   "title": "NABFID Recruitment of Officers (Senior Analyst Grade) On Full Term (Regular Basis) Registration From 31-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/nabsagnov26/",
+   "source": "ibps",
+   "source_name": "IBPS",
+   "group": "Banking",
+   "category": "job",
    "first_seen": "2026-12-31T12:55:39Z",
    "seeded": false
   },
@@ -103,17 +158,6 @@
    "source": "ibps",
    "source_name": "IBPS",
    "group": "Banking",
-   "category": "job",
-   "first_seen": "2026-12-31T12:55:39Z",
-   "seeded": false
-  },
-  {
-   "id": "328d83d65e6136e7",
-   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Electronics Discipline - No candidates are qualified as per the guidelines stipulated in the advertisement. Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
    "category": "job",
    "first_seen": "2026-12-31T12:55:39Z",
    "seeded": false
