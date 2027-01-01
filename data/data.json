@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2027-01-01T01:30:16Z",
+ "generated_at": "2027-01-01T08:55:08Z",
  "categories": [
   "job",
   "admit_card",
@@ -42,6 +42,83 @@
  ],
  "items": [
   {
+   "id": "e9c6e1be23dde07a",
+   "title": "Lateral Recruitment of Liaison Officers on Full-Time Contract Basis in Reserve Bank of India",
+   "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5273",
+   "source": "rbi",
+   "source_name": "RBI Recruitment",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2027-01-01T08:55:08Z",
+   "seeded": false
+  },
+  {
+   "id": "b781fd1696616aab",
+   "title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
+   "url": "https://www.isro.gov.in/DOSRecruitment10.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "job",
+   "first_seen": "2027-01-01T08:55:08Z",
+   "seeded": false
+  },
+  {
+   "id": "aa33faa9284ff973",
+   "title": "Schedule of Interview for the post of Sci/ Eng.- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026. Read More",
+   "url": "https://www.isro.gov.in/URSCRecruitment2026_1.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "exam_date",
+   "first_seen": "2027-01-01T08:55:08Z",
+   "seeded": false
+  },
+  {
+   "id": "760125c534200742",
+   "title": "LATEST NOTICE: उ0प्र0 सेवाकाल में दिवंगत पुलिस कर्मियों के आश्रितों को मृतक आश्रित के रूप में विभिन्न पदों (उपनिरीक्षक ना0पु0, प्लाटून कमाण्डर, आरक्षी ना0पु0/आरक्षी पी0ए0सी0 आदि) पर सेवायोजन प्रदान करने हेतु अर्हकारी प्रकृति की शारीरिक दक्षता परीक्षा हेतु प्रवेश पत्र डाउनलोड किये जाने हेतु लिंक ।",
+   "url": "https://admitcards.iroams.com/AdmitCards/upprpbpeteventadmitcards1920jan2027/",
+   "source": "up_police",
+   "source_name": "UP Police Board",
+   "group": "State",
+   "category": "admit_card",
+   "first_seen": "2027-01-01T08:55:08Z",
+   "seeded": false
+  },
+  {
+   "id": "457b14105d8c8cdb",
+   "title": "ADVT NO. ISRO:ICRB:01(A-JPA):2026 Dated 27.07.2026: - Zone-wise selection Panels with written test scores Read More",
+   "url": "https://www.isro.gov.in/ICRB_Recruitment11.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "job",
+   "first_seen": "2027-01-01T08:55:08Z",
+   "seeded": false
+  },
+  {
+   "id": "328d83d65e6136e7",
+   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Electronics Discipline - No candidates are qualified as per the guidelines stipulated in the advertisement. Read More",
+   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "job",
+   "first_seen": "2027-01-01T08:55:08Z",
+   "seeded": false
+  },
+  {
+   "id": "1086014261239653",
+   "title": "दिल्ली रेलवे नेटवर्क के व्यापक विस्तार की तैयारी; अगले चार वर्षों में 200 अतिरिक्त ट्...",
+   "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2358086",
+   "source": "pib",
+   "source_name": "PIB (Press Info Bureau)",
+   "group": "General",
+   "category": "job",
+   "first_seen": "2027-01-01T08:55:08Z",
+   "seeded": false
+  },
+  {
    "id": "fa1eb8d755f422be",
    "title": "Advertisement for Direct Recruitment of Professor & Deputy Manager - AI Application Developer on Regular Basis in IBPS",
    "url": "https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf",
@@ -59,39 +136,6 @@
    "source": "ibps",
    "source_name": "IBPS",
    "group": "Banking",
-   "category": "job",
-   "first_seen": "2027-01-01T01:30:16Z",
-   "seeded": false
-  },
-  {
-   "id": "b781fd1696616aab",
-   "title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
-   "url": "https://www.isro.gov.in/DOSRecruitment10.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2027-01-01T01:30:16Z",
-   "seeded": false
-  },
-  {
-   "id": "aa33faa9284ff973",
-   "title": "Schedule of Interview for the post of Sci/ Eng.- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026. Read More",
-   "url": "https://www.isro.gov.in/URSCRecruitment2026_1.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "exam_date",
-   "first_seen": "2027-01-01T01:30:16Z",
-   "seeded": false
-  },
-  {
-   "id": "328d83d65e6136e7",
-   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Electronics Discipline - No candidates are qualified as per the guidelines stipulated in the advertisement. Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
    "category": "job",
    "first_seen": "2027-01-01T01:30:16Z",
    "seeded": false
