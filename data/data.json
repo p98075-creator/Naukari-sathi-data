@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2027-01-01T08:55:08Z",
+ "generated_at": "2027-01-01T17:05:54Z",
  "categories": [
   "job",
   "admit_card",
@@ -42,6 +42,94 @@
  ],
  "items": [
   {
+   "id": "df692d4d777f0d1c",
+   "title": "पदनाम-सहायक बोरिंग तकनीशियन(Advt-74)की चयन संस्तुति(Recommadation 2nd List) की सूची",
+   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2027/01/20270101583220667.pdf",
+   "source": "uk_ukssc",
+   "source_name": "UKSSSC (Uttarakhand)",
+   "group": "State",
+   "category": "job",
+   "first_seen": "2027-01-01T17:05:54Z",
+   "seeded": false
+  },
+  {
+   "id": "b781fd1696616aab",
+   "title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
+   "url": "https://www.isro.gov.in/DOSRecruitment10.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "job",
+   "first_seen": "2027-01-01T17:05:54Z",
+   "seeded": false
+  },
+  {
+   "id": "adfa6148a507c9e6",
+   "title": "Lateral Recruitment of Chief Technology Officer (CTO), Chief Artificial Intelligence Officer (CAIO), Chief FinTech Officer (CFTO) and Chief Information Security Officer (CISO) on a Full-time Contract Basis",
+   "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5275",
+   "source": "rbi",
+   "source_name": "RBI Recruitment",
+   "group": "Banking",
+   "category": "job",
+   "first_seen": "2027-01-01T17:05:54Z",
+   "seeded": false
+  },
+  {
+   "id": "aa33faa9284ff973",
+   "title": "Schedule of Interview for the post of Sci/ Eng.- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026. Read More",
+   "url": "https://www.isro.gov.in/URSCRecruitment2026_1.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "exam_date",
+   "first_seen": "2027-01-01T17:05:54Z",
+   "seeded": false
+  },
+  {
+   "id": "457b14105d8c8cdb",
+   "title": "ADVT NO. ISRO:ICRB:01(A-JPA):2026 Dated 27.07.2026: - Zone-wise selection Panels with written test scores Read More",
+   "url": "https://www.isro.gov.in/ICRB_Recruitment11.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "job",
+   "first_seen": "2027-01-01T17:05:54Z",
+   "seeded": false
+  },
+  {
+   "id": "3ab3a9f03cdc1135",
+   "title": "01 Feb 2027 RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) / ASSISTANT PROFESSOR GENERAL SURGERY, S-08/56...",
+   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagniDokPPNHWOKnAAF/ocbLu",
+   "source": "up_uppsc",
+   "source_name": "UPPSC (UP)",
+   "group": "State",
+   "category": "result",
+   "first_seen": "2027-01-01T17:05:54Z",
+   "seeded": false
+  },
+  {
+   "id": "328d83d65e6136e7",
+   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Electronics Discipline - No candidates are qualified as per the guidelines stipulated in the advertisement. Read More",
+   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
+   "source": "isro",
+   "source_name": "ISRO",
+   "group": "Science",
+   "category": "job",
+   "first_seen": "2027-01-01T17:05:54Z",
+   "seeded": false
+  },
+  {
+   "id": "1a3b99fe9eb79edb",
+   "title": "RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) ..",
+   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagniDokPPNHWOFyIMVRiUUwS",
+   "source": "up_uppsc",
+   "source_name": "UPPSC (UP)",
+   "group": "State",
+   "category": "result",
+   "first_seen": "2027-01-01T17:05:54Z",
+   "seeded": false
+  },
+  {
    "id": "e9c6e1be23dde07a",
    "title": "Lateral Recruitment of Liaison Officers on Full-Time Contract Basis in Reserve Bank of India",
    "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5273",
@@ -53,28 +141,6 @@
    "seeded": false
   },
   {
-   "id": "b781fd1696616aab",
-   "title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
-   "url": "https://www.isro.gov.in/DOSRecruitment10.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2027-01-01T08:55:08Z",
-   "seeded": false
-  },
-  {
-   "id": "aa33faa9284ff973",
-   "title": "Schedule of Interview for the post of Sci/ Eng.- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026. Read More",
-   "url": "https://www.isro.gov.in/URSCRecruitment2026_1.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "exam_date",
-   "first_seen": "2027-01-01T08:55:08Z",
-   "seeded": false
-  },
-  {
    "id": "760125c534200742",
    "title": "LATEST NOTICE: उ0प्र0 सेवाकाल में दिवंगत पुलिस कर्मियों के आश्रितों को मृतक आश्रित के रूप में विभिन्न पदों (उपनिरीक्षक ना0पु0, प्लाटून कमाण्डर, आरक्षी ना0पु0/आरक्षी पी0ए0सी0 आदि) पर सेवायोजन प्रदान करने हेतु अर्हकारी प्रकृति की शारीरिक दक्षता परीक्षा हेतु प्रवेश पत्र डाउनलोड किये जाने हेतु लिंक ।",
    "url": "https://admitcards.iroams.com/AdmitCards/upprpbpeteventadmitcards1920jan2027/",
@@ -82,28 +148,6 @@
    "source_name": "UP Police Board",
    "group": "State",
    "category": "admit_card",
-   "first_seen": "2027-01-01T08:55:08Z",
-   "seeded": false
-  },
-  {
-   "id": "457b14105d8c8cdb",
-   "title": "ADVT NO. ISRO:ICRB:01(A-JPA):2026 Dated 27.07.2026: - Zone-wise selection Panels with written test scores Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment11.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
-   "first_seen": "2027-01-01T08:55:08Z",
-   "seeded": false
-  },
-  {
-   "id": "328d83d65e6136e7",
-   "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Electronics Discipline - No candidates are qualified as per the guidelines stipulated in the advertisement. Read More",
-   "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
-   "source": "isro",
-   "source_name": "ISRO",
-   "group": "Science",
-   "category": "job",
    "first_seen": "2027-01-01T08:55:08Z",
    "seeded": false
   },
