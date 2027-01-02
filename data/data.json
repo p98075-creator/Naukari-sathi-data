@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2027-01-01T22:45:09Z",
+ "generated_at": "2027-01-02T16:59:39Z",
  "categories": [
   "job",
   "admit_card",
@@ -42,6 +42,17 @@
  ],
  "items": [
   {
+   "id": "c690f2293fb64e6f",
+   "title": "Vacancy announcement by the United Nations post of Police Reform Coordinator, P-5 in the United Nations Multidimensional Integrated Stabilization Mission in the Central African Republic (MINUSCA), atBangui - reg.",
+   "url": "https://www.mha.gov.in/files/whats_new_documents/SecondmentPolice2_25112026_compressed.pdf",
+   "source": "capf",
+   "source_name": "CAPF / MHA",
+   "group": "Defence",
+   "category": "job",
+   "first_seen": "2027-01-02T16:59:39Z",
+   "seeded": false
+  },
+  {
    "id": "b781fd1696616aab",
    "title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
    "url": "https://www.isro.gov.in/DOSRecruitment10.html",
@@ -49,7 +60,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2027-01-01T22:45:09Z",
+   "first_seen": "2027-01-02T16:59:39Z",
+   "seeded": false
+  },
+  {
+   "id": "b3db3103812f07f5",
+   "title": "Filling up of the 12 vacant posts of Staff Car Driver (Grade-I) in Ministry of Home Affairs (Proper), New Delhi on deputation basis.",
+   "url": "https://www.mha.gov.in/files/vacancies_documents/VacancyCircularSCDGrade1_29122026.pdf",
+   "source": "capf",
+   "source_name": "CAPF / MHA",
+   "group": "Defence",
+   "category": "job",
+   "first_seen": "2027-01-02T16:59:39Z",
    "seeded": false
   },
   {
@@ -60,7 +82,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "exam_date",
-   "first_seen": "2027-01-01T22:45:09Z",
+   "first_seen": "2027-01-02T16:59:39Z",
+   "seeded": false
+  },
+  {
+   "id": "7ef90951199de5c3",
+   "title": "Uploading of the Vacancy Circular for Filling Up One (01) Post of Deputy Director in I4C, MHA – reg.",
+   "url": "https://www.mha.gov.in/files/vacancies_documents/VacancyCircular_28122026.pdf",
+   "source": "capf",
+   "source_name": "CAPF / MHA",
+   "group": "Defence",
+   "category": "job",
+   "first_seen": "2027-01-02T16:59:39Z",
    "seeded": false
   },
   {
@@ -71,7 +104,7 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2027-01-01T22:45:09Z",
+   "first_seen": "2027-01-02T16:59:39Z",
    "seeded": false
   },
   {
@@ -82,7 +115,18 @@
    "source_name": "ISRO",
    "group": "Science",
    "category": "job",
-   "first_seen": "2027-01-01T22:45:09Z",
+   "first_seen": "2027-01-02T16:59:39Z",
+   "seeded": false
+  },
+  {
+   "id": "08afb013b8dae3db",
+   "title": "Filling up of the 07 vacant posts of Staff Car Driver (Grade-ll) in Ministry of Home Affairs (Proper), New Delhi on deputation basis.",
+   "url": "https://www.mha.gov.in/files/vacancies_documents/VacancyCircularSCDGrade2_29122026.pdf",
+   "source": "capf",
+   "source_name": "CAPF / MHA",
+   "group": "Defence",
+   "category": "job",
+   "first_seen": "2027-01-02T16:59:39Z",
    "seeded": false
   },
   {
